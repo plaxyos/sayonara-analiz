@@ -1,1 +1,65 @@
-.github/workflows/yayinla.yml
+# Siteyi GitHub Pages'e yayınlar. Her 30 dakikada bir Telegram kanalındaki
+# en yeni gönderileri bulup posts.json'a yazar; Google için site haritası üretir.
+name: Siteyi yayınla
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  KANAL: SayonaraAnaliz
+
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Son gönderileri bul
+        run: bash guncelle.sh
+
+      - name: Değiştiyse posts.json'u kaydet
+        run: |
+          if ! git diff --quiet -- posts.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Telegram gönderileri güncellendi" -- posts.json
+            git push || echo "Kaydedilemedi; bir sonraki çalışmada tekrar denenecek."
+          fi
+
+      - name: Site dosyalarını hazırla
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          SITE_URL="${SITE_URL%/}"
+          mkdir -p _site
+          cp index.html posts.json favicon.svg _site/
+          for f in google*.html; do [ -f "$f" ] && cp "$f" _site/; done
+          sed -i "s#__SITE_URL__#$SITE_URL#g" _site/index.html
+          printf 'User-agent: *\nAllow: /\n\nSitemap: %s/sitemap.xml\n' "$SITE_URL" > _site/robots.txt
+          printf '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>%s/</loc><lastmod>%s</lastmod></url>\n</urlset>\n' "$SITE_URL" "$(date -u +%F)" > _site/sitemap.xml
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - id: deploy
+        uses: actions/deploy-pages@v4
