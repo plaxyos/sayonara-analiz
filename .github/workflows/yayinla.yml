@@ -51,7 +51,7 @@ jobs:
         run: |
           SITE_URL="${SITE_URL%/}"
           mkdir -p _site
-          cp index.html posts.json favicon.svg _site/
+          cp index.html posts.json coupons.json logo.png icon.png _site/
           for f in google*.html; do [ -f "$f" ] && cp "$f" _site/; done
           sed -i "s#__SITE_URL__#$SITE_URL#g" _site/index.html
           printf 'User-agent: *\nAllow: /\n\nSitemap: %s/sitemap.xml\n' "$SITE_URL" > _site/robots.txt
