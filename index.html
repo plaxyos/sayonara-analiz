@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sayonara Analiz | Maç Analizi ve Günlük Kupon Tahminleri</title>
+<meta name="description" content="Sayonara Analiz: maç analizleri, günlük kupon tahminleri ve oran yorumları. Ücretsiz Telegram kanalına katıl.">
+<link rel="canonical" href="__SITE_URL__/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0b0a10">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Sayonara Analiz">
+<meta property="og:title" content="Sayonara Analiz | Şans değil, analiz.">
+<meta property="og:description" content="Maç analizleri, günlük kupon tahminleri ve oran yorumları. Ücretsiz Telegram kanalı.">
+<meta property="og:url" content="__SITE_URL__/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"WebSite","name":"Sayonara Analiz","url":"__SITE_URL__/","inLanguage":"tr"},
+ {"@type":"Organization","name":"Sayonara Analiz","url":"__SITE_URL__/","sameAs":["https://t.me/SayonaraAnaliz"]}
+]}
+</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Sade, tek tema: siyah zemin, mor vurgu. */
+:root{color-scheme:dark;
+--bg:#0b0a10;--panel:#14121c;--line:#262233;--ink:#eeecf3;--mute:#9a95aa;
+--purple:#6b4fc8;--purpleHover:#7759d3;--purple2:#b8a4f0;--purpleSoft:#1f1932}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0;text-wrap:balance;letter-spacing:-.02em}
+h1{font-size:clamp(40px,7vw,68px);font-weight:700}
+h2{font-size:clamp(26px,3.6vw,34px);font-weight:600}
+h3{font-size:18px;font-weight:600}
+p{margin:0}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.band{padding-block:clamp(48px,7vw,88px);border-top:1px solid var(--line)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:22px}
+.logo{font-weight:700;font-size:19px}
+.logo span{color:var(--purple2)}
+.age{font-size:13px;font-weight:600;color:var(--mute);border:1px solid var(--line);border-radius:6px;padding:2px 8px}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,6vw,72px);align-items:center;padding-block:clamp(28px,5vw,64px) clamp(56px,8vw,96px)}
+h1 em{font-style:normal;color:var(--purple2)}
+.lead{font-size:18px;color:var(--mute);max-width:32em;margin-top:20px}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:10px;background:var(--purple);color:#fff;font:600 16px Inter,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .15s}
+.btn:hover{background:var(--purpleHover)}
+.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.ghost:hover{background:var(--panel)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--purple2);outline-offset:3px}
+#toast{min-height:1.5em;margin-top:10px;font-size:15px;color:var(--mute)}
+.ticket{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.thead{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--line);font-size:14px;color:var(--mute)}
+.thead b{color:var(--ink);font-size:16px}
+.m{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:13px 18px;border-bottom:1px solid var(--line)}
+.m .t{font-weight:500;line-height:1.3}
+.m small{display:block;color:var(--mute);font-size:13px;font-weight:400}
+.pick{background:var(--purpleSoft);color:var(--purple2);font-weight:600;font-size:14px;padding:4px 10px;border-radius:6px;white-space:nowrap}
+.odd{font-variant-numeric:tabular-nums;font-weight:600;width:3.2em;text-align:right}
+.tfoot{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;font-weight:600}
+.tfoot span:last-child{font-variant-numeric:tabular-nums;font-size:20px;color:var(--purple2)}
+.tnote{padding:0 18px 14px;color:var(--mute);font-size:13px}
+.latest{display:flex;flex-direction:column;gap:10px}
+.latest .lab{font-size:14px;color:var(--mute);display:flex;justify-content:space-between;gap:12px}
+.latest .lab b{color:var(--ink);font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.f{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.f p,.s p{color:var(--mute);font-size:16px}
+.posts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:20px;align-items:start;margin-top:28px}
+.posts>div{min-height:120px}
+.empty{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px;max-width:560px}
+.empty p{color:var(--mute);margin-bottom:16px}
+.more{display:inline-block;margin-top:22px;color:var(--purple2);font-weight:600;text-decoration:none}
+.more:hover{text-decoration:underline}
+.slist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:28px}
+.s h3{margin-bottom:6px}
+dl{margin:28px 0 0;max-width:720px}
+dt{font-weight:600;margin-top:22px}
+dt:first-child{margin-top:0}
+dd{margin:4px 0 0;color:var(--mute)}
+.join{text-align:center}
+.join h2 em{font-style:normal;color:var(--purple2)}
+.join p{color:var(--mute);margin-top:10px}
+.join .cta{justify-content:center}
+footer{padding-block:26px;font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:760px){.hgrid{grid-template-columns:minmax(0,1fr)}.grid,.slist{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav><span class="logo">Sayonara <span>Analiz</span></span><span class="age">18+</span></nav>
+    <div class="hgrid">
+      <div>
+        <h1>Şans değil, <em>analiz.</em></h1>
+        <p class="lead">Maç analizleri, günlük kupon tahminleri ve oran yorumları Telegram kanalımızda. Form durumu, sakat ve cezalılar, son karşılaşmalar; her tahminin arkasında bir gerekçe var.</p>
+        <div class="cta">
+          <a class="btn" href="https://t.me/SayonaraAnaliz" target="_blank" rel="noopener">Kanala katıl</a>
+          <button class="btn ghost" type="button" id="copy">Bağlantıyı kopyala</button>
+        </div>
+        <p id="toast" role="status" aria-live="polite"></p>
+      </div>
+      <div id="hero-card">
+        <div class="latest" id="latest" hidden>
+          <div class="lab"><b>Günün kuponu</b><span>Kanaldaki son gönderi</span></div>
+          <div id="latest-post"></div>
+        </div>
+        <div class="ticket" id="sample" aria-label="Örnek kupon">
+          <div class="thead"><b>Günün kuponu</b><span>Örnek</span></div>
+          <div id="matches"></div>
+          <div class="tfoot"><span>Toplam oran</span><span id="total"></span></div>
+          <p class="tnote">Kanalda gönderi olduğunda burada son gönderi görünür.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="band">
+    <div class="wrap">
+      <h2>Kanalda neler var</h2>
+      <div class="grid">
+        <div class="f"><h3>Günlük kuponlar</h3><p>Her gün, o günün maçlarından seçilmiş tekli ve kombine kuponlar.</p></div>
+        <div class="f"><h3>Maç analizleri</h3><p>Form, kadro durumu, ev-deplasman performansı ve geçmiş karşılaşmalar.</p></div>
+        <div class="f"><h3>Oran yorumları</h3><p>Hangi oranın değerli, hangisinin riskli olduğuna dair kısa notlar.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="gonderiler">
+    <div class="wrap">
+      <h2>Önceki gönderiler</h2>
+      <div class="posts" id="posts"></div>
+      <a class="more" href="https://t.me/SayonaraAnaliz" target="_blank" rel="noopener">Tüm gönderiler Telegram'da →</a>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2>Nasıl takip edilir</h2>
+      <div class="slist">
+        <div class="s"><h3>Kanala katıl</h3><p>Bağlantıya dokun, Telegram açılınca “Katıl” de.</p></div>
+        <div class="s"><h3>Bildirimi aç</h3><p>Kuponlar maç saatinden önce paylaşılır, kaçırmamak için bildirimleri açık tut.</p></div>
+        <div class="s"><h3>Analizi oku</h3><p>Kupona körü körüne değil, gerekçesine bakarak karar ver.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <h2>Sorular</h2>
+      <dl>
+        <dt>Kanal ücretli mi?</dt><dd>Hayır, katılmak ücretsiz. Bir Telegram hesabı yeterli.</dd>
+        <dt>Tahminler kesin mi?</dt><dd>Hayır. Hiçbir tahmin kesin değildir; paylaşımlar analiz ve görüş niteliğindedir.</dd>
+        <dt>Numaram görünür mü?</dt><dd>Hayır. Kanal üyeleri birbirini göremez, yöneticiler de numaranı görmez.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section class="band join">
+    <div class="wrap">
+      <h2>Bir sonraki kupon <em>kanalda.</em></h2>
+      <p>t.me/SayonaraAnaliz</p>
+      <div class="cta"><a class="btn" href="https://t.me/SayonaraAnaliz" target="_blank" rel="noopener">Telegram'da aç</a></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Sayonara Analiz</span>
+    <span>18 yaş altı kişiler bahis oynayamaz. Paylaşımlar yatırım ya da kazanç tavsiyesi değildir. Sorumlu oyna.</span>
+  </div>
+</footer>
+
+<script>
+{
+const MATCHES = [
+  ["Galatasaray – Kasımpaşa", "Süper Lig · 20:00", "MS 1", 1.45],
+  ["Arsenal – Brentford", "Premier Lig · 22:00", "2.5 Üst", 1.62],
+  ["Real Sociedad – Getafe", "La Liga · 23:00", "KG Yok", 1.78]
+];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById("matches").innerHTML = MATCHES.map(m =>
+  `<div class="m"><span class="t">${esc(m[0])}<small>${esc(m[1])}</small></span><span class="pick">${esc(m[2])}</span><span class="odd">${m[3].toFixed(2)}</span></div>`).join("");
+document.getElementById("total").textContent = MATCHES.reduce((a, m) => a * m[3], 1).toFixed(2);
+
+/* posts.json: en yeni gönderi üstteki kartta, sonraki 4 gönderi "Son gönderiler" bölümünde.
+   Gösterim Telegram'ın resmi gömme aracıyla yapılır. */
+const box = document.getElementById("posts");
+const empty = () => {
+  box.innerHTML = `<div class="empty"><p>Önceki gönderiler burada otomatik görünecek. Şimdilik tüm kuponlar için kanala göz at.</p><a class="btn" href="https://t.me/SayonaraAnaliz" target="_blank" rel="noopener">Kanalı aç</a></div>`;
+};
+const embed = (target, ch, id) => {
+  const slot = document.createElement("div");
+  const s = document.createElement("script");
+  s.async = true;
+  s.src = "https://telegram.org/js/telegram-widget.js?22";
+  s.dataset.telegramPost = ch + "/" + id;
+  s.dataset.width = "100%";
+  s.dataset.userpic = "false";
+  s.dataset.dark = "1";
+  s.dataset.color = "b8a4f0";
+  slot.appendChild(s);
+  const a = document.createElement("a");
+  a.className = "more";
+  a.href = "https://t.me/" + ch + "/" + id;
+  a.target = "_blank";
+  a.rel = "noopener";
+  a.textContent = "Gönderiyi Telegram'da aç →";
+  a.style.marginTop = "10px";
+  slot.appendChild(a);
+  target.appendChild(slot);
+};
+fetch("posts.json", {cache: "no-store"})
+  .then(r => r.ok ? r.json() : Promise.reject())
+  .then(d => {
+    const ch = /^[A-Za-z0-9_]{4,32}$/.test(d.channel) ? d.channel : "SayonaraAnaliz";
+    const ids = (Array.isArray(d.posts) ? d.posts : []).map(Number).filter(n => Number.isInteger(n) && n > 0).slice(0, 5);
+    if (!ids.length) return empty();
+    embed(document.getElementById("latest-post"), ch, ids[0]);
+    document.getElementById("latest").hidden = false;
+    document.getElementById("sample").hidden = true;
+    const rest = ids.slice(1);
+    if (!rest.length) return empty();
+    box.innerHTML = "";
+    for (const id of rest) embed(box, ch, id);
+  })
+  .catch(empty);
+
+const url = "https://t.me/SayonaraAnaliz";
+const toast = document.getElementById("toast");
+document.getElementById("copy").addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText(url); toast.textContent = "Kopyalandı: " + url; }
+  catch (e) { toast.textContent = url; }
+});
+}
+</script>
+</body>
+</html>
