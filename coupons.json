@@ -1,0 +1,221 @@
+{
+  "kuponlar": [
+    {
+      "tarih": "2026-12-09",
+      "saat": "23:00",
+      "maclar": [
+        {
+          "mac": "Liverpool – Porto",
+          "lig": "Şampiyonlar Ligi",
+          "tahmin": "MS 1 & 1,5 Üst",
+          "oran": 1.58,
+          "detay": {
+            "notlar": [
+              "Tercih: Liverpool kazanır ve maçta en az 2 gol olur (MS 1 & 1,5 Üst, 1,58).",
+              "Neden MS 1: Maç Anfield’da. Liverpool lig aşamasında 5., Porto 22. sırada; Porto Avrupa’da ilk 5 maçında 3 kez kaybetti.",
+              "Neden 1,5 Üst: Ön değerlendirmelerin çoğu 2-1 Liverpool galibiyeti bekliyor.",
+              "Risk: Liverpool son maçında Chelsea’ye 3-0 yenildi ve rotasyon bekleniyor (Van Dijk, Szoboszlai, Isak yedek olabilir). Porto son 2 Avrupa maçını kazandı."
+            ],
+            "kaynak": "https://www.football365.com/match-preview/liverpool-vs-porto-prediction-reds-to-outscore-visitors-in-bounceback-win"
+          }
+        },
+        {
+          "mac": "Granada – Tenerife",
+          "lig": "Segunda División",
+          "tahmin": "MS 1",
+          "oran": 1.67,
+          "detay": {
+            "notlar": [
+              "Tercih: Granada kazanır (MS 1, 1,67).",
+              "Neden: Granada bir kaynağa göre 11 maçtır yenilmiyor ve iç sahada oynuyor.",
+              "Geçmiş: Aralarındaki 11 maçta Granada 6, Tenerife 2 kez kazandı; 3 beraberlik.",
+              "Risk: Tenerife son 10 maçında sadece 1 kez kaybetti ama 6 beraberliği var. Beraberlik ihtimali bu tercihin en büyük riski."
+            ],
+            "kaynak": "https://dailysports.net/predictions/the-hosts-will-look-to-return-to-winning-ways-after-a-stumble-in-gijon-granada-vs-tenerife-prediction/"
+          }
+        },
+        {
+          "mac": "Castellón – Eibar",
+          "lig": "Segunda División",
+          "tahmin": "MS 1 & 1,5 Üst",
+          "oran": 1.57,
+          "detay": {
+            "notlar": [
+              "Tercih: Castellón kazanır ve maçta en az 2 gol olur (MS 1 & 1,5 Üst, 1,57).",
+              "Neden: Castellón puan tablosunda Eibar’ın 7 puan önünde ve iç sahada güçlü.",
+              "Geçmiş: Aralarındaki son 4 maçta Castellón 2, Eibar 1 galibiyet aldı; son maç Castellón 2-1.",
+              "Risk: Eibar 15 hafta sonunda 27 puanla 5. sırada ve deplasman formu iyi değerlendiriliyor."
+            ],
+            "kaynak": "https://statz.ai/h2h/castellon-vs-eibar/19744997"
+          }
+        }
+      ],
+      "sonuc": "bekliyor",
+      "kaynak": "https://x.com/sayonaranaliz/status/2130739762093076900"
+    },
+    {
+      "tarih": "2026-11-03",
+      "saat": "20:45",
+      "maclar": [
+        {
+          "mac": "Galatasaray – Stuttgart",
+          "lig": "Şampiyonlar Ligi",
+          "tahmin": "MS 1 & 1,5 Üst",
+          "oran": 1.94
+        }
+      ],
+      "sonuc": "tuttu",
+      "kaynak": "https://x.com/sayonaranaliz/status/2117601862346297842",
+      "skor": "İY 2-0, MS 2-0"
+    },
+    {
+      "tarih": "2026-11-03",
+      "saat": "20:45",
+      "maclar": [
+        {
+          "mac": "Galatasaray – Stuttgart",
+          "lig": "Şampiyonlar Ligi",
+          "tahmin": "İY 1,5 Üst",
+          "oran": 1.67
+        }
+      ],
+      "sonuc": "tuttu",
+      "kaynak": "https://x.com/sayonaranaliz/status/2117564172099780933",
+      "skor": "İY 2-0, MS 2-0"
+    },
+    {
+      "tarih": "2026-10-25",
+      "saat": "19:30",
+      "maclar": [
+        {
+          "mac": "Freiburg – Bayern Münih",
+          "lig": "Bundesliga",
+          "tahmin": "İY/MS 2/2",
+          "oran": 1.77
+        }
+      ],
+      "sonuc": "tuttu",
+      "kaynak": "https://x.com/sayonaranaliz/status/2114430535434916070",
+      "skor": "İY 0-2, MS 1-3"
+    }
+  ],
+  "gunun_maclari": {
+    "tarih": "2026-12-09",
+    "baslik": "Şampiyonlar Ligi · Lig aşaması 6. hafta",
+    "maclar": [
+      {
+        "saat": "20:45",
+        "mac": "Real Betis – Como",
+        "lig": "Şampiyonlar Ligi",
+        "notlar": [
+          "Betis son 5 maç: Sevilla 1-1 (D), Slovan Bratislava 2-0 (G, dep.), Rayo Vallecano 0-1 (M, iç saha), Extremadura 3-1 (G, kupa, dep.), Atlético Madrid 6-5 (G, dep.). 5 maçta 12 gol attı, 8 gol yedi.",
+          "Como son 5 maç: Cagliari 2-0 (G), AEK 1-0 (G, ŞL), Juventus 3-0 (G), Cremonese 0-2 (M, kupa), Monza 0-2 (M, dep.). Son 2 maçta gol atamadı.",
+          "Şampiyonlar Ligi: İki takım da 5 maçta 12 puan. Como Avrupa'da son 3 maçını kazandı.",
+          "LaLiga'da Betis 15 maçta 30 puanla 4., Serie A'da Como 14 maçta 29 puanla 5.",
+          "Kadro: Betis'te Lo Celso sakat. Como'da Kean, Jesús Rodríguez ve Milla'nın oynaması beklenmiyor."
+        ],
+        "yorum": "Betis formda ve iç sahada, ancak savunması son maçlarda çok gol yiyor. Como Avrupa'da iyi gidiyor ama son iki maçta gol atamadı ve eksikleri var. Betis kaybetmez (1X) tarafı daha mantıklı. İki takım da gol bulabilir.",
+        "kaynak": [
+          "https://www.fotmob.com/teams/8603/fixtures/real-betis",
+          "https://www.fotmob.com/teams/10171/overview/como"
+        ]
+      },
+      {
+        "saat": "20:45",
+        "mac": "Slovan Bratislava – Shakhtar Donetsk",
+        "lig": "Şampiyonlar Ligi",
+        "notlar": [
+          "Slovan’ın bilinen son maçları: Trenčín deplasmanında 2-0 G, Podbrezová deplasmanında 2-1 G, LASK deplasmanında 0-4 M, Trenčín ile 2-2 B, Ružomberok deplasmanında 1-0 G.",
+          "Slovan Şampiyonlar Ligi’nde son 2 maçında LASK’a 0-4 ve Betis’e 0-2 yenildi.",
+          "Shakhtar son Avrupa maçında evinde Fenerbahçe’ye 0-1 yenildi.",
+          "Shakhtar’ın aralık ayına ait güncel lig sonuçları bulunamadı."
+        ],
+        "yorum": "Slovan ligde iyi gidiyor ama Avrupa’da son 2 maçta gol atamadan 6 gol yedi. Shakhtar’ın güncel form verisi eksik olduğu için net bir taraf yazmıyoruz.",
+        "kaynak": "https://www.fotmob.com/teams/6019"
+      },
+      {
+        "saat": "23:00",
+        "mac": "LASK Linz – Fenerbahçe",
+        "lig": "Şampiyonlar Ligi",
+        "notlar": [
+          "Fenerbahçe 5 maçta 8 puan, LASK 6 puan.",
+          "Fenerbahçe son maçında Shakhtar deplasmanında 1-0 kazandı. LASK, Bodø/Glimt deplasmanında 0-1 yenildi.",
+          "LASK son 5 maç: G M M G G. Son maçında Slovan’ı 4-0 yendi.",
+          "Fenerbahçe’de Greenwood bu sezon 4 gol, 2 asist ile öne çıkıyor.",
+          "Maç TRT 1’de şifresiz."
+        ],
+        "yorum": "Puan ve deplasman formu Fenerbahçe’den yana. LASK ise iç sahada son haftalarda gol buluyor. Fenerbahçe kaybetmez tarafı daha mantıklı duruyor.",
+        "kaynak": "https://www.squawka.com/ca/news/champions-league/match-preview-lask-vs-fenerbahce-09-12-26-champions-league/"
+      },
+      {
+        "saat": "23:00",
+        "mac": "Liverpool – Porto",
+        "lig": "Şampiyonlar Ligi",
+        "notlar": [
+          "Liverpool lig aşamasında 5., Porto 22. sırada.",
+          "Liverpool son maçında Chelsea’ye 3-0 yenildi.",
+          "Porto son 2 Avrupa maçını kazandı, Portekiz liginde lider.",
+          "Liverpool’un rotasyona gitmesi bekleniyor."
+        ],
+        "yorum": "Anfield’da Liverpool favori. Rotasyon riski var ama iki takım da gol bulabilir. Liverpool galibiyeti ve 1,5 üst mantıklı.",
+        "kaynak": "https://www.football365.com/match-preview/liverpool-vs-porto-prediction-reds-to-outscore-visitors-in-bounceback-win"
+      },
+      {
+        "saat": "23:00",
+        "mac": "Borussia Dortmund – Inter",
+        "lig": "Şampiyonlar Ligi",
+        "notlar": [
+          "Dortmund Bundesliga’da 12 maçta 27 puanla lider, ancak son haftalarda form düştü.",
+          "Dortmund son 5 maç: G B M M G. Inter: B G G G B.",
+          "Dortmund Avrupa’da üst üste 4. iç saha galibiyetini arıyor.",
+          "Son karşılaşmayı Inter kazandı."
+        ],
+        "yorum": "Inter daha istikrarlı, Dortmund iç sahada güçlü. Dengeli bir maç bekliyoruz. Taraf yerine gol tarafı (KG Var) daha mantıklı.",
+        "kaynak": "https://www.inter.it/en/news/borussia-dortmund-inter-opposition-analysis-champions-league-2026-27"
+      },
+      {
+        "saat": "23:00",
+        "mac": "Stuttgart – Lille",
+        "lig": "Şampiyonlar Ligi",
+        "notlar": [
+          "Stuttgart 5 maçta 7 puan, Lille 4 puan.",
+          "Lille son haftalarda Betis’e 2-3, Arsenal’e 0-3 ve Galatasaray’a 2-4 yenildi.",
+          "Ön değerlendirmeler Stuttgart’ı önde görüyor, iki tarafın da gol atmasını bekliyor."
+        ],
+        "yorum": "Lille savunması çok gol yiyor. Stuttgart iç sahada favori. Stuttgart kazanır ve 1,5 üst mantıklı.",
+        "kaynak": "https://www.thestatszone.com/stuttgart-vs-lille-preview-team-news-prediction-2026-27-uefa-champions-league-league-phase-249057"
+      },
+      {
+        "saat": "23:00",
+        "mac": "PSV – Atlético Madrid",
+        "lig": "Şampiyonlar Ligi",
+        "notlar": [
+          "PSV ligde son 5 maçı kazandı, 22 gol attı. Ancak Avrupa’da son 8 maçta 1 galibiyeti var.",
+          "Atlético, PSV’ye karşı oynadığı resmi maçlarda hiç yenilmedi."
+        ],
+        "yorum": "PSV iç sahada formda, Atlético ise bu eşleşmede hiç kaybetmedi. Net taraf yok. Uzak durulacak maç.",
+        "kaynak": "https://www.flashscore.de/spiel/fussball/atletico-madrid-jaarqpLQ/psv-eindhoven-M9UEHJWi/"
+      },
+      {
+        "saat": "23:00",
+        "mac": "Arsenal – Real Madrid",
+        "lig": "Şampiyonlar Ligi",
+        "notlar": [
+          "Haftanın en büyük maçı."
+        ],
+        "yorum": "Bu maç için güvenilir güncel veri bulamadık. Yorum yazmıyoruz.",
+        "kaynak": ""
+      },
+      {
+        "saat": "23:00",
+        "mac": "Lens – Bodø/Glimt",
+        "lig": "Şampiyonlar Ligi",
+        "notlar": [
+          "Maç önü güvenilir veri bulunamadı."
+        ],
+        "yorum": "Veri az. Yorum yazmıyoruz.",
+        "kaynak": ""
+      }
+    ]
+  }
+}

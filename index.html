@@ -3,90 +3,211 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sayonara Analiz | Maç Analizi ve Günlük Kupon Tahminleri</title>
-<meta name="description" content="Sayonara Analiz: maç analizleri, günlük kupon tahminleri ve oran yorumları. Ücretsiz Telegram kanalına katıl.">
+<title>Sayonara Analiz</title>
+<meta name="description" content="Sayonara Analiz: maç analizleri, günlük kupon tahminleri, geçmiş kupon sonuçları ve istatistikler. Ücretsiz Telegram kanalına katıl.">
 <link rel="canonical" href="__SITE_URL__/">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#0b0a10">
+<link rel="icon" href="icon.png" type="image/png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="theme-color" content="#070a14">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:site_name" content="Sayonara Analiz">
 <meta property="og:title" content="Sayonara Analiz | Şans değil, analiz.">
-<meta property="og:description" content="Maç analizleri, günlük kupon tahminleri ve oran yorumları. Ücretsiz Telegram kanalı.">
+<meta property="og:description" content="Maç analizleri, günlük kuponlar ve şeffaf sonuç istatistikleri. Ücretsiz Telegram kanalı.">
 <meta property="og:url" content="__SITE_URL__/">
+<meta property="og:image" content="__SITE_URL__/logo.png">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
  {"@type":"WebSite","name":"Sayonara Analiz","url":"__SITE_URL__/","inLanguage":"tr"},
- {"@type":"Organization","name":"Sayonara Analiz","url":"__SITE_URL__/","sameAs":["https://t.me/SayonaraAnaliz"]}
+ {"@type":"Organization","name":"Sayonara Analiz","url":"__SITE_URL__/","logo":"__SITE_URL__/logo.png","sameAs":["https://t.me/SayonaraAnaliz"]}
 ]}
 </script>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
 <style>
-/* Sade, tek tema: siyah zemin, mor vurgu. */
+/* Logo renkleri: gece mavisi zemin, kraliyet mavisi, sakura pembesi, zeytin altını.
+   Düzen: veri ekranı gibi; önce son kupon, sonra sayılar, sonra geçmiş tablo. */
 :root{color-scheme:dark;
---bg:#0b0a10;--panel:#14121c;--line:#262233;--ink:#eeecf3;--mute:#9a95aa;
---purple:#6b4fc8;--purpleHover:#7759d3;--purple2:#b8a4f0;--purpleSoft:#1f1932}
+--bg:#070a14;--panel:#0d1322;--panel2:#111a2d;--line:#1d2842;--ink:#eef1f8;--mute:#8d98b2;
+--blue:#2f62e0;--blueHover:#3b6eea;--blue2:#7fa3ff;--sakura:#f2a9c6;--gold:#b6a46a;
+--win:#3fbf82;--loss:#e5586d;--pend:#b6a46a}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
-h1,h2,h3{line-height:1.1;margin:0;text-wrap:balance;letter-spacing:-.02em}
-h1{font-size:clamp(40px,7vw,68px);font-weight:700}
-h2{font-size:clamp(26px,3.6vw,34px);font-weight:600}
-h3{font-size:18px;font-weight:600}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Saira,Inter,system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,6vw,60px);font-weight:700}
+h2{font-size:clamp(24px,3.2vw,32px);font-weight:600}
+h3{font-size:17px;font-weight:600}
 p{margin:0}
-.wrap{max-width:1040px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
-.band{padding-block:clamp(48px,7vw,88px);border-top:1px solid var(--line)}
-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:22px}
-.logo{font-weight:700;font-size:19px}
-.logo span{color:var(--purple2)}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.band{padding-block:clamp(44px,6vw,80px);border-top:1px solid var(--line)}
+.sub{color:var(--mute);margin-top:8px;max-width:46em}
+
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-block:18px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+.word{font-family:Saira,sans-serif;font-weight:600;letter-spacing:.14em;font-size:17px;line-height:1.1}
+.word small{display:block;color:var(--blue2);font-size:11px;letter-spacing:.42em;font-weight:500}
+.links{display:flex;gap:22px;align-items:center;flex-wrap:wrap;font-size:15px}
+.links a{color:var(--mute);text-decoration:none}
+.links a:hover{color:var(--ink)}
 .age{font-size:13px;font-weight:600;color:var(--mute);border:1px solid var(--line);border-radius:6px;padding:2px 8px}
-.hgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,6vw,72px);align-items:center;padding-block:clamp(28px,5vw,64px) clamp(56px,8vw,96px)}
-h1 em{font-style:normal;color:var(--purple2)}
-.lead{font-size:18px;color:var(--mute);max-width:32em;margin-top:20px}
-.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:30px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:10px;background:var(--purple);color:#fff;font:600 16px Inter,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .15s}
-.btn:hover{background:var(--purpleHover)}
+
+.hgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,64px);align-items:center;padding-block:clamp(24px,4vw,56px) clamp(48px,7vw,80px)}
+.mark{width:clamp(110px,14vw,150px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;margin-bottom:22px;box-shadow:0 0 0 1px var(--line),0 20px 60px rgba(47,98,224,.18)}
+h1 em{font-style:normal;color:var(--blue2)}
+.lead{font-size:18px;color:var(--mute);max-width:32em;margin-top:18px}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;background:var(--blue);color:#fff;font:600 16px Inter,sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .15s}
+.btn:hover{background:var(--blueHover)}
 .ghost{background:transparent;color:var(--ink);border-color:var(--line)}
 .ghost:hover{background:var(--panel)}
-a:focus-visible,button:focus-visible{outline:2px solid var(--purple2);outline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--sakura);outline-offset:3px}
 #toast{min-height:1.5em;margin-top:10px;font-size:15px;color:var(--mute)}
-.ticket{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.thead{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--line);font-size:14px;color:var(--mute)}
-.thead b{color:var(--ink);font-size:16px}
-.m{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:13px 18px;border-bottom:1px solid var(--line)}
-.m .t{font-weight:500;line-height:1.3}
-.m small{display:block;color:var(--mute);font-size:13px;font-weight:400}
-.pick{background:var(--purpleSoft);color:var(--purple2);font-weight:600;font-size:14px;padding:4px 10px;border-radius:6px;white-space:nowrap}
-.odd{font-variant-numeric:tabular-nums;font-weight:600;width:3.2em;text-align:right}
-.tfoot{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;font-weight:600}
-.tfoot span:last-child{font-variant-numeric:tabular-nums;font-size:20px;color:var(--purple2)}
-.tnote{padding:0 18px 14px;color:var(--mute);font-size:13px}
-.latest{display:flex;flex-direction:column;gap:10px}
-.latest .lab{font-size:14px;color:var(--mute);display:flex;justify-content:space-between;gap:12px}
-.latest .lab b{color:var(--ink);font-size:16px}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
-.f{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:8px}
-.f p,.s p{color:var(--mute);font-size:16px}
-.posts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:20px;align-items:start;margin-top:28px}
-.posts>div{min-height:120px}
-.empty{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px;max-width:560px}
-.empty p{color:var(--mute);margin-bottom:16px}
-.more{display:inline-block;margin-top:22px;color:var(--purple2);font-weight:600;text-decoration:none}
-.more:hover{text-decoration:underline}
-.slist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:28px}
-.s h3{margin-bottom:6px}
-dl{margin:28px 0 0;max-width:720px}
-dt{font-weight:600;margin-top:22px}
+
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px}
+.chead{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 18px;border-bottom:1px solid var(--line);font-size:14px;color:var(--mute)}
+.chead b{color:var(--ink);font-size:16px;font-family:Saira,sans-serif;font-weight:600}
+.live{display:inline-flex;align-items:center;gap:6px}
+.live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--sakura)}
+#latest-post{padding:14px}
+.waiting{padding:28px 18px;color:var(--mute)}
+.waiting .btn{margin-top:14px}
+.tk{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.tm{display:grid;grid-template-columns:minmax(0,1fr) auto 3.4em;gap:12px;align-items:center;padding:12px 14px;border-bottom:1px solid var(--line)}
+.tm b{display:block;font-weight:600;line-height:1.3}
+.tmd{border-bottom:1px solid var(--line)}
+.tmd>summary{list-style:none;cursor:pointer;border-bottom:0}
+.tmd>summary::-webkit-details-marker{display:none}
+.tmd>summary:hover{background:var(--panel2)}
+.tmd>summary b::after{content:" ▸";color:var(--mute);font-weight:400;font-size:12px}
+.tmd[open]>summary b::after{content:" ▾"}
+.tmd[open]>summary{background:var(--panel2)}
+.dt{padding:4px 14px 14px;background:var(--panel2);font-size:14px}
+.dt ul{margin:0;padding-left:1.1em;display:grid;gap:6px;color:var(--mute)}
+.warn{color:#f1c36b;background:rgba(241,195,107,.1);border-radius:8px;padding:8px 10px;margin-bottom:10px;font-weight:500}
+.src{display:inline-block;margin-top:8px;color:var(--blue2);font-size:13px;text-decoration:none}
+.src:hover{text-decoration:underline}
+.srcs{display:flex;gap:16px;flex-wrap:wrap}
+.hint{font-size:15px;color:var(--blue2);font-weight:600;margin-top:10px}
+.ld{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:8px;vertical-align:1px;background:currentColor}
+.ld.r{color:var(--loss)}
+.ld.g{color:var(--win)}
+.ld.n{color:var(--mute)}
+.ld:not(.fin){animation:pulse 1.6s ease-out infinite}
+@keyframes pulse{from{box-shadow:0 0 0 0 currentColor}to{box-shadow:0 0 0 7px transparent}}
+@media (prefers-reduced-motion:reduce){.ld,.lv::before{animation:none!important}}
+.lc{color:var(--loss);font-weight:700;font-variant-numeric:tabular-nums}
+.ls{color:var(--ink);font-weight:700;margin-left:10px;font-variant-numeric:tabular-nums}
+.cd{color:var(--blue2);font-weight:600;font-variant-numeric:tabular-nums}
+.fin{color:var(--mute);font-weight:600;font-variant-numeric:tabular-nums}
+.lv{display:inline-flex;align-items:center;gap:5px;margin-left:8px;padding:2px 8px;border-radius:999px;background:rgba(229,88,109,.15);color:var(--loss);font:700 11px Inter,sans-serif;letter-spacing:.06em;vertical-align:2px}
+.lv::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;animation:pulse 1.6s ease-out infinite}
+.lv[hidden]{display:none}
+.tm small{color:var(--mute);font-size:13px}
+.pick{background:rgba(47,98,224,.16);color:var(--blue2);font-weight:600;font-size:13px;padding:4px 9px;border-radius:6px;white-space:nowrap}
+.odd{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.tf{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;background:var(--panel2)}
+.tf b{font-family:Saira,sans-serif;font-size:24px;font-variant-numeric:tabular-nums;color:var(--blue2)}
+.tf .pill{margin-left:6px}
+.tg{display:inline-block;margin-top:10px;color:var(--blue2);font-weight:600;text-decoration:none;font-size:15px}
+.tg:hover{text-decoration:underline}
+
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
+.kpi{padding:18px 20px;display:flex;flex-direction:column;gap:6px}
+.kpi span{color:var(--mute);font-size:14px}
+.kpi b{font-family:Saira,sans-serif;font-size:clamp(30px,4vw,40px);font-weight:600;line-height:1;font-variant-numeric:tabular-nums}
+.kpi small{color:var(--mute);font-size:13px}
+.dots{display:flex;gap:6px;flex-wrap:wrap;min-height:40px;align-items:center}
+.dot{width:20px;height:20px;border-radius:5px;background:var(--line)}
+.dot.w{background:var(--win)}.dot.l{background:var(--loss)}
+.sgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:14px}
+.leagues{padding:18px 20px}
+.lrow{display:grid;grid-template-columns:9em minmax(0,1fr) 2.5em;gap:12px;align-items:center;padding:7px 0;font-size:15px}
+.lrow .bar{height:10px;border-radius:5px;background:var(--panel2);overflow:hidden}
+.lrow .bar i{display:block;height:100%;background:var(--blue);border-radius:5px}
+.lrow .n{text-align:right;font-variant-numeric:tabular-nums;color:var(--mute)}
+.lrow .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.method{padding:18px 20px;display:grid;gap:14px}
+.method div{display:grid;gap:2px}
+.method p{color:var(--mute);font-size:15px}
+.method h3{display:flex;align-items:center;gap:8px}
+.method h3::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--gold)}
+.empty{color:var(--mute);font-size:15px;padding:6px 0}
+
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
+.gm{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:14px;margin-top:22px;align-items:start}
+.gmc{overflow:hidden}
+.gmc>summary{list-style:none;cursor:pointer;padding:16px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.gmc>summary::-webkit-details-marker{display:none}
+.gmc>summary:hover{background:var(--panel2)}
+.gmc>summary b{font-weight:600;line-height:1.3}
+.gmc>summary small{display:block;color:var(--mute);font-size:13px;margin-top:2px}
+.gmc>summary .t{font:600 14px Saira,sans-serif;color:var(--blue2);white-space:nowrap}
+.gmc>summary .t::after{content:" ▸";color:var(--mute)}
+.gmc[open]>summary .t::after{content:" ▾"}
+.gmc .body{padding:0 18px 16px;font-size:14px}
+.gmc ul{margin:0 0 12px;padding-left:1.1em;display:grid;gap:6px;color:var(--mute)}
+.gmc .yorum{background:var(--panel2);border-left:3px solid var(--sakura);border-radius:8px;padding:10px 12px}
+.gmc .yorum span{display:block;font-size:12px;color:var(--sakura);font-weight:600;margin-bottom:4px;letter-spacing:.04em;text-transform:uppercase}
+.gm-note{font-size:13px;color:var(--mute);margin-top:16px}
+.chip{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mute);font:500 15px Inter,sans-serif;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--panel2);color:var(--ink);border-color:var(--blue)}
+.tablebox{margin-top:16px;overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;color:var(--mute);font-weight:500;font-size:13px;padding:12px 16px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.date{white-space:nowrap;color:var(--mute);font-variant-numeric:tabular-nums}
+.ml{display:block;line-height:1.4}
+.ml + .ml{margin-top:6px}
+.ml small{color:var(--mute)}
+.pill{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;white-space:nowrap}
+.pill.w{background:rgba(63,191,130,.14);color:var(--win)}
+.pill.l{background:rgba(229,88,109,.14);color:var(--loss)}
+.pill.p{background:rgba(182,164,106,.14);color:var(--pend)}
+
+dl{margin:24px 0 0;max-width:720px}
+dt{font-weight:600;margin-top:20px}
 dt:first-child{margin-top:0}
 dd{margin:4px 0 0;color:var(--mute)}
+
 .join{text-align:center}
-.join h2 em{font-style:normal;color:var(--purple2)}
-.join p{color:var(--mute);margin-top:10px}
+.join h2 em{font-style:normal;color:var(--blue2)}
 .join .cta{justify-content:center}
-footer{padding-block:26px;font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
-footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
-@media(max-width:760px){.hgrid{grid-template-columns:minmax(0,1fr)}.grid,.slist{grid-template-columns:minmax(0,1fr)}}
+.socials{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:16px}
+.socials a{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border:1px solid var(--line);border-radius:10px;color:var(--mute);text-decoration:none;font-size:15px}
+.socials a:hover{color:var(--ink);border-color:var(--blue)}
+footer{padding-block:clamp(36px,5vw,56px) 28px;font-size:14px;color:var(--mute);border-top:1px solid var(--line);background:var(--panel)}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
+footer h3{color:var(--ink);margin-bottom:12px}
+.legal ul{margin:0;padding-left:1.1em;display:grid;gap:8px;line-height:1.55}
+.legal b{color:var(--ink)}
+.contact{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.contact a{color:var(--blue2);font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+.contact a:hover{text-decoration:underline}
+#mail-toast{min-height:1.4em;font-size:13px}
+.tgline{margin-top:6px}
+footer .copy{margin-top:32px;padding-top:18px;border-top:1px solid var(--line);font-size:13px}
+@media(max-width:760px){.fgrid{grid-template-columns:minmax(0,1fr)}}
+
+@media(max-width:900px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.sgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.hgrid{grid-template-columns:minmax(0,1fr)}.links a{display:none}}
+@media(max-width:600px){
+  table{font-size:14px}
+  thead{display:none}
+  tr{display:grid;padding:12px 0;border-bottom:1px solid var(--line)}
+  tr:last-child{border-bottom:0}
+  td{display:flex;justify-content:space-between;gap:16px;border:0;padding:4px 14px;text-align:right}
+  td::before{content:attr(data-l);color:var(--mute);font-size:13px;text-align:left;flex:none}
+  td.matches{display:block;text-align:left}
+  td.matches::before{display:block;margin-bottom:4px}
+  td.num{text-align:right}
+  .lrow{grid-template-columns:7em minmax(0,1fr) 2em}
+}
 @media(prefers-reduced-motion:reduce){.btn{transition:none}}
 </style>
 </head>
@@ -94,70 +215,98 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
 
 <header>
   <div class="wrap">
-    <nav><span class="logo">Sayonara <span>Analiz</span></span><span class="age">18+</span></nav>
+    <nav>
+      <a class="brand" href="#">
+        <img src="icon.png" alt="" width="44" height="44">
+        <span class="word">SAYONARA<small>ANALİZ</small></span>
+      </a>
+      <div class="links">
+        <a href="#maclar">Günün maçları</a>
+        <a href="#istatistik">İstatistik</a>
+        <a href="#gecmis">Geçmiş kuponlar</a>
+        <a href="#sss">Sorular</a>
+        <span class="age">18+</span>
+      </div>
+    </nav>
     <div class="hgrid">
       <div>
+        <img class="mark" src="logo.png" alt="Sayonara Analiz logosu" width="150" height="150">
         <h1>Şans değil, <em>analiz.</em></h1>
-        <p class="lead">Maç analizleri, günlük kupon tahminleri ve oran yorumları Telegram kanalımızda. Form durumu, sakat ve cezalılar, son karşılaşmalar; her tahminin arkasında bir gerekçe var.</p>
+        <p class="lead">Form, kadro, geçmiş karşılaşmalar ve oran değeri. Her kupon bir gerekçeyle paylaşılır, her sonuç burada kayda geçer.</p>
         <div class="cta">
-          <a class="btn" href="https://t.me/SayonaraAnaliz" target="_blank" rel="noopener">Kanala katıl</a>
+          <a class="btn" href="https://t.me/SayonaraAnaliz" target="_blank" rel="noopener">Telegram kanalına katıl</a>
           <button class="btn ghost" type="button" id="copy">Bağlantıyı kopyala</button>
         </div>
         <p id="toast" role="status" aria-live="polite"></p>
       </div>
-      <div id="hero-card">
-        <div class="latest" id="latest" hidden>
-          <div class="lab"><b>Günün kuponu</b><span>Kanaldaki son gönderi</span></div>
-          <div id="latest-post"></div>
-        </div>
-        <div class="ticket" id="sample" aria-label="Örnek kupon">
-          <div class="thead"><b>Günün kuponu</b><span>Örnek</span></div>
-          <div id="matches"></div>
-          <div class="tfoot"><span>Toplam oran</span><span id="total"></span></div>
-          <p class="tnote">Kanalda gönderi olduğunda burada son gönderi görünür.</p>
-        </div>
+      <div class="card">
+        <div class="chead"><b>Günün kuponu <span class="lv" id="live-badge" hidden>CANLI</span></b><span class="live" id="latest-label">Son kupon</span></div>
+        <div id="latest-post"><div class="waiting">Son gönderi yükleniyor…</div></div>
       </div>
     </div>
   </div>
 </header>
 
 <main>
-  <section class="band">
+  <section class="band" id="maclar" hidden>
     <div class="wrap">
-      <h2>Kanalda neler var</h2>
-      <div class="grid">
-        <div class="f"><h3>Günlük kuponlar</h3><p>Her gün, o günün maçlarından seçilmiş tekli ve kombine kuponlar.</p></div>
-        <div class="f"><h3>Maç analizleri</h3><p>Form, kadro durumu, ev-deplasman performansı ve geçmiş karşılaşmalar.</p></div>
-        <div class="f"><h3>Oran yorumları</h3><p>Hangi oranın değerli, hangisinin riskli olduğuna dair kısa notlar.</p></div>
+      <h2>Günün maçları</h2>
+      <p class="sub" id="gm-sub"></p>
+      <div class="gm" id="gm"></div>
+      <p class="gm-note">Bu yorumlar kupon değildir. Sadece maç önü verilere dayanan görüşlerdir, hiçbir sonuç kesin değildir.</p>
+    </div>
+  </section>
+
+  <section class="band" id="istatistik">
+    <div class="wrap">
+      <h2>Sonuçlar ortada</h2>
+      <p class="sub">Tüm sayılar aşağıdaki geçmiş kupon tablosundan hesaplanır. Tutan da yatan da kayda girer.</p>
+      <div class="kpis">
+        <div class="card kpi"><span>Tutma oranı</span><b id="k-rate">—</b><small id="k-rate-n">Sonuçlanan kupon yok</small></div>
+        <div class="card kpi"><span>Ortalama oran</span><b id="k-odds">—</b><small id="k-odds-n">Kupon başına toplam oran</small></div>
+        <div class="card kpi"><span>Toplam kupon</span><b id="k-total">0</b><small id="k-total-n">Kayıtlı kupon</small></div>
+        <div class="card kpi"><span>Son 10 kupon</span><div class="dots" id="k-streak"></div></div>
+      </div>
+      <div class="sgrid">
+        <div class="card leagues">
+          <h3>Lig dağılımı</h3>
+          <div id="leagues"></div>
+        </div>
+        <div class="card method">
+          <h3>Analiz neye bakar</h3>
+          <div><b>Form</b><p>Son 5–10 maçtaki skorlar, iç saha ve deplasman performansı.</p></div>
+          <div><b>Kadro</b><p>Sakat ve cezalı oyuncular, rotasyon ihtimali.</p></div>
+          <div><b>Oran değeri</b><p>Tahminin olasılığı, verilen orandan yüksek mi?</p></div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="band" id="gonderiler">
+  <section class="band" id="gecmis">
     <div class="wrap">
-      <h2>Önceki gönderiler</h2>
-      <div class="posts" id="posts"></div>
-      <a class="more" href="https://t.me/SayonaraAnaliz" target="_blank" rel="noopener">Tüm gönderiler Telegram'da →</a>
-    </div>
-  </section>
-
-  <section class="band">
-    <div class="wrap">
-      <h2>Nasıl takip edilir</h2>
-      <div class="slist">
-        <div class="s"><h3>Kanala katıl</h3><p>Bağlantıya dokun, Telegram açılınca “Katıl” de.</p></div>
-        <div class="s"><h3>Bildirimi aç</h3><p>Kuponlar maç saatinden önce paylaşılır, kaçırmamak için bildirimleri açık tut.</p></div>
-        <div class="s"><h3>Analizi oku</h3><p>Kupona körü körüne değil, gerekçesine bakarak karar ver.</p></div>
+      <h2>Geçmiş kuponlar</h2>
+      <div class="filters" role="group" aria-label="Sonuca göre filtrele">
+        <button class="chip" type="button" id="f-all" data-f="hepsi" aria-pressed="true">Hepsi</button>
+        <button class="chip" type="button" id="f-win" data-f="tuttu" aria-pressed="false">Tutanlar</button>
+        <button class="chip" type="button" id="f-loss" data-f="yatti" aria-pressed="false">Yatanlar</button>
+        <button class="chip" type="button" id="f-pend" data-f="bekliyor" aria-pressed="false">Bekleyenler</button>
+      </div>
+      <div class="card tablebox">
+        <table>
+          <thead><tr><th>Tarih</th><th>Maçlar</th><th class="num">Oran</th><th>Sonuç</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
       </div>
     </div>
   </section>
 
-  <section class="band">
+  <section class="band" id="sss">
     <div class="wrap">
       <h2>Sorular</h2>
       <dl>
         <dt>Kanal ücretli mi?</dt><dd>Hayır, katılmak ücretsiz. Bir Telegram hesabı yeterli.</dd>
         <dt>Tahminler kesin mi?</dt><dd>Hayır. Hiçbir tahmin kesin değildir; paylaşımlar analiz ve görüş niteliğindedir.</dd>
+        <dt>Yatan kuponlar da yazılıyor mu?</dt><dd>Evet. Geçmiş tablosunda tutan ve yatan tüm kuponlar yer alır, istatistikler hepsinden hesaplanır.</dd>
         <dt>Numaram görünür mü?</dt><dd>Hayır. Kanal üyeleri birbirini göremez, yöneticiler de numaranı görmez.</dd>
       </dl>
     </div>
@@ -166,79 +315,332 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
   <section class="band join">
     <div class="wrap">
       <h2>Bir sonraki kupon <em>kanalda.</em></h2>
-      <p>t.me/SayonaraAnaliz</p>
       <div class="cta"><a class="btn" href="https://t.me/SayonaraAnaliz" target="_blank" rel="noopener">Telegram'da aç</a></div>
+      <div class="socials" id="socials"></div>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap">
-    <span>© 2026 Sayonara Analiz</span>
-    <span>18 yaş altı kişiler bahis oynayamaz. Paylaşımlar yatırım ya da kazanç tavsiyesi değildir. Sorumlu oyna.</span>
+  <div class="wrap fgrid">
+    <div class="legal">
+      <h3>Yasal uyarı</h3>
+      <ul>
+        <li><b>18 yaşından küçükler bahis oynayamaz.</b> Bu site ve Telegram kanalı 18 yaş altına yönelik değildir.</li>
+        <li>Paylaşılan analiz ve tahminler yalnızca bilgilendirme ve kişisel görüş niteliğindedir. Yatırım, finansal ya da kazanç tavsiyesi değildir.</li>
+        <li>Hiçbir tahmin kesin değildir. Geçmiş sonuçlar gelecekteki sonuçları garanti etmez.</li>
+        <li>Sayonara Analiz bir bahis sitesi değildir. Bahis kabul etmez, para toplamaz ve herhangi bir bahis sitesine aracılık etmez.</li>
+        <li>Bahis yalnızca yasal ve lisanslı kanallardan oynanmalıdır. Yasa dışı bahis oynamak ve oynatmak suçtur.</li>
+        <li>Paylaşımlara dayanarak verilen kararların ve doğabilecek kayıpların sorumluluğu kullanıcıya aittir.</li>
+        <li>Kumar bağımlılık yapabilir. Kendin ya da bir yakının için destek gerekiyorsa Yeşilay Danışmanlık Hattı'nı arayabilirsin: <b>115</b>.</li>
+        <li>Sitede geçen kulüp, lig ve marka adları sahiplerine aittir.</li>
+      </ul>
+    </div>
+    <div class="contact">
+      <h3>İletişim</h3>
+      <p>Soru, öneri ve iş birlikleri için:</p>
+      <p><a href="mailto:sayonaranaliz@gmail.com" id="mail">sayonaranaliz@gmail.com</a></p>
+      <button class="chip" type="button" id="copy-mail">E-postayı kopyala</button>
+      <p id="mail-toast" role="status" aria-live="polite"></p>
+      <p class="tgline">Telegram: <a href="https://t.me/SayonaraAnaliz" target="_blank" rel="noopener">t.me/SayonaraAnaliz</a></p>
+    </div>
   </div>
+  <div class="wrap copy">© 2026 Sayonara Analiz · Sorumlu oyna.</div>
 </footer>
 
 <script>
 {
-const MATCHES = [
-  ["Galatasaray – Kasımpaşa", "Süper Lig · 20:00", "MS 1", 1.45],
-  ["Arsenal – Brentford", "Premier Lig · 22:00", "2.5 Üst", 1.62],
-  ["Real Sociedad – Getafe", "La Liga · 23:00", "KG Yok", 1.78]
-];
-const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-document.getElementById("matches").innerHTML = MATCHES.map(m =>
-  `<div class="m"><span class="t">${esc(m[0])}<small>${esc(m[1])}</small></span><span class="pick">${esc(m[2])}</span><span class="odd">${m[3].toFixed(2)}</span></div>`).join("");
-document.getElementById("total").textContent = MATCHES.reduce((a, m) => a * m[3], 1).toFixed(2);
+/* Sosyal medya: kullanıcı adını yaz, boş bırakılan görünmez. */
+const SOSYAL = { instagram: "", x: "", tiktok: "" };
 
-/* posts.json: en yeni gönderi üstteki kartta, sonraki 4 gönderi "Son gönderiler" bölümünde.
-   Gösterim Telegram'ın resmi gömme aracıyla yapılır. */
-const box = document.getElementById("posts");
-const empty = () => {
-  box.innerHTML = `<div class="empty"><p>Önceki gönderiler burada otomatik görünecek. Şimdilik tüm kuponlar için kanala göz at.</p><a class="btn" href="https://t.me/SayonaraAnaliz" target="_blank" rel="noopener">Kanalı aç</a></div>`;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt = n => n.toLocaleString("tr-TR", {minimumFractionDigits: 2, maximumFractionDigits: 2});
+const CH = "SayonaraAnaliz";
+
+/* Sosyal bağlantılar */
+const S = [
+  ["Telegram", "https://t.me/" + CH],
+  SOSYAL.instagram && ["Instagram", "https://instagram.com/" + SOSYAL.instagram],
+  SOSYAL.x && ["X", "https://x.com/" + SOSYAL.x],
+  SOSYAL.tiktok && ["TikTok", "https://www.tiktok.com/@" + SOSYAL.tiktok]
+].filter(Boolean);
+document.getElementById("socials").innerHTML = S.map(([n, u]) =>
+  `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join("");
+
+/* Günün kuponu: kanaldaki son gönderi */
+const latest = document.getElementById("latest-post");
+const noPost = () => {
+  latest.innerHTML = `<div class="waiting">Son kupon Telegram kanalında.<br><a class="btn" href="https://t.me/${CH}" target="_blank" rel="noopener">Kanalı aç</a></div>`;
 };
-const embed = (target, ch, id) => {
-  const slot = document.createElement("div");
-  const s = document.createElement("script");
-  s.async = true;
-  s.src = "https://telegram.org/js/telegram-widget.js?22";
-  s.dataset.telegramPost = ch + "/" + id;
-  s.dataset.width = "100%";
-  s.dataset.userpic = "false";
-  s.dataset.dark = "1";
-  s.dataset.color = "b8a4f0";
-  slot.appendChild(s);
-  const a = document.createElement("a");
-  a.className = "more";
-  a.href = "https://t.me/" + ch + "/" + id;
-  a.target = "_blank";
-  a.rel = "noopener";
-  a.textContent = "Gönderiyi Telegram'da aç →";
-  a.style.marginTop = "10px";
-  slot.appendChild(a);
-  target.appendChild(slot);
-};
-fetch("posts.json", {cache: "no-store"})
+const embedLatestPost = () => fetch("posts.json", {cache: "no-store"})
   .then(r => r.ok ? r.json() : Promise.reject())
   .then(d => {
-    const ch = /^[A-Za-z0-9_]{4,32}$/.test(d.channel) ? d.channel : "SayonaraAnaliz";
-    const ids = (Array.isArray(d.posts) ? d.posts : []).map(Number).filter(n => Number.isInteger(n) && n > 0).slice(0, 5);
-    if (!ids.length) return empty();
-    embed(document.getElementById("latest-post"), ch, ids[0]);
-    document.getElementById("latest").hidden = false;
-    document.getElementById("sample").hidden = true;
-    const rest = ids.slice(1);
-    if (!rest.length) return empty();
-    box.innerHTML = "";
-    for (const id of rest) embed(box, ch, id);
+    const ch = /^[A-Za-z0-9_]{4,32}$/.test(d.channel) ? d.channel : CH;
+    const id = (Array.isArray(d.posts) ? d.posts : []).map(Number).find(n => Number.isInteger(n) && n > 0);
+    if (!id) return noPost();
+    latest.innerHTML = "";
+    const s = document.createElement("script");
+    s.async = true;
+    s.src = "https://telegram.org/js/telegram-widget.js?22";
+    s.dataset.telegramPost = ch + "/" + id;
+    s.dataset.width = "100%";
+    s.dataset.userpic = "false";
+    s.dataset.dark = "1";
+    s.dataset.color = "7fa3ff";
+    latest.appendChild(s);
+    const a = document.createElement("a");
+    a.className = "tg";
+    a.href = "https://t.me/" + ch + "/" + id;
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.textContent = "Gönderiyi Telegram'da aç →";
+    latest.appendChild(a);
   })
-  .catch(empty);
+  .catch(noPost);
 
-const url = "https://t.me/SayonaraAnaliz";
+/* Günün kuponu: coupons.json'daki en yeni kupon, sitenin tasarımında */
+const showTicket = k => {
+  const [t, c] = LABEL[k.sonuc] || LABEL.bekliyor;
+  document.getElementById("latest-label").textContent = dstr(k.tarih) + (k.saat ? " · " + k.saat : "");
+  let n = 0;
+  const row = m => { const i = n++; return `<span><b><i class="ld" data-dot="${i}" hidden></i>${esc(m.mac)}</b><small data-sub="${i}">${esc(m.lig || "")}</small></span><span class="pick">${esc(m.tahmin)}</span><span class="odd">${fmt(Number(m.oran) || 1)}</span>`; };
+  const detail = (d, mac) => {
+    const src = srcLinks(d.kaynak, mac);
+    return `<div class="dt">${d.uyari ? `<p class="warn">${esc(d.uyari)}</p>` : ""}<ul>${(d.notlar || []).map(n => `<li>${esc(n)}</li>`).join("")}</ul>${src}</div>`;
+  };
+  latest.innerHTML = `<div class="tk">${k.maclar.map(m => m.detay
+    ? `<details class="tmd"><summary class="tm">${row(m)}</summary>${detail(m.detay, m.mac)}</details>`
+    : `<div class="tm">${row(m)}</div>`).join("")}
+    <div class="tf"><span>Toplam oran <span class="pill ${c}">${t}</span></span><b>${fmt(total(k))}</b></div></div>
+    ${k.maclar.some(m => m.detay) ? `<p class="hint">Kupon analizi için maça dokun.</p>` : ""}
+    <a class="tg" href="https://t.me/${CH}" target="_blank" rel="noopener">Analizi Telegram'da oku →</a>`;
+  startLive(k);
+};
+
+/* Canlı skor: ESPN'in herkese açık skor servisi (CORS açık, anahtar gerekmez) */
+const SLUG = {"şampiyonlar ligi": "uefa.champions", "avrupa ligi": "uefa.europa", "konferans ligi": "uefa.europa.conf",
+  "premier lig": "eng.1", "premier league": "eng.1", "la liga": "esp.1", "laliga": "esp.1", "segunda división": "esp.2",
+  "serie a": "ita.1", "bundesliga": "ger.1", "ligue 1": "fra.1", "süper lig": "tur.1", "eredivisie": "ned.1", "liga portugal": "por.1"};
+const ALL_SLUGS = ["uefa.champions", "uefa.europa", "uefa.europa.conf", "tur.1", "eng.1", "esp.1", "ita.1", "ger.1", "fra.1", "esp.2", "ned.1", "por.1"];
+const STOP = new Set(["fc", "cf", "vfb", "sc", "ac", "as", "cd", "ud", "sd", "rc", "club", "de", "afc", "sk", "fk", "bk", "sv", "rcd", "ca"]);
+const ALIAS = {munih: "munich", inter: "internazionale", milano: "milan", bodo: "bodo", sporting: "sporting"};
+const toks = s => String(s).toLocaleLowerCase("tr").replace(/ı/g, "i").normalize("NFD").replace(/[̀-ͯ]/g, "")
+  .replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter(w => w.length > 2 && !STOP.has(w)).map(w => ALIAS[w] || w);
+const same = (a, b) => { const x = toks(a), y = toks(b); return x.some(p => y.some(q => p.startsWith(q) || q.startsWith(p))); };
+const pad = v => String(v).padStart(2, "0");
+const hms = s => { s = Math.max(0, Math.floor(s)); const d = Math.floor(s / 86400); s %= 86400;
+  return (d ? d + "g " : "") + pad(Math.floor(s / 3600)) + ":" + pad(Math.floor(s % 3600 / 60)) + ":" + pad(s % 60); };
+
+/* Tahmin şu anki skorla tutuyor mu? true / false / null (bilinmiyor) */
+const evalPick = (tahmin, h, a, ih, ia) => {
+  const T = String(tahmin).toLocaleUpperCase("tr").replace(/\s+/g, " ");
+  const res = (x, y) => x > y ? "1" : x < y ? "2" : "X";
+  const hf = T.match(/İY\s*\/\s*MS\s*([12X])\s*\/\s*([12X])/);
+  if (hf) return ih == null ? null : res(ih, ia) === hf[1] && res(h, a) === hf[2];
+  let out = true;
+  for (const raw of T.split(/\s*[&+]\s*/)) {
+    const p = raw.trim(); if (!p) continue;
+    const iy = /^(İY|IY|1\.Y)/.test(p);
+    const [x, y] = iy ? [ih, ia] : [h, a];
+    if (x == null) { out = out && null; continue; }
+    let m, ok = null;
+    if ((m = p.match(/(\d+)[,.]5\s*(ÜST|ALT)/))) ok = m[2] === "ÜST" ? x + y > +m[1] + .5 : x + y < +m[1] + .5;
+    else if ((m = p.match(/KG\s*(VAR|YOK)/))) ok = m[1] === "VAR" ? x > 0 && y > 0 : !(x > 0 && y > 0);
+    else if ((m = p.match(/\b(1X|X2|12)\b/))) ok = m[1].includes(res(x, y));
+    else if ((m = p.match(/(?:MS|İY|IY|SONUCU?)\s*([12X])\b/) || p.match(/^([12X])$/))) ok = res(x, y) === m[1];
+    if (ok === false) return false;
+    if (ok === null) out = null;
+  }
+  return out;
+};
+
+/* root: maçların bulunduğu kutu; badgeId: varsa canlıyken gösterilecek "CANLI" rozeti */
+const TIMERS = {};
+const startLive = (k, root = latest, badgeId = "live-badge") => {
+  const key = root.id || "x";
+  clearInterval(TIMERS[key]);
+  const at = s => Date.parse(`${k.tarih}T${s}:00+03:00`);
+  const base = at(k.saat || k.maclar[0]?.saat || "20:00");
+  if (!base || Math.abs(Date.now() - base) > 36 * 3600e3) return;   /* sadece bugünün maçları */
+  const ms = k.maclar.map((m, i) => ({m, i, ev: null, at: 0, start: (m.saat && at(m.saat)) || base}));
+  const ymd = k.tarih.replace(/-/g, "");
+  const slugs = [...new Set(k.maclar.map(m => SLUG[String(m.lig || "").toLocaleLowerCase("tr")]).filter(Boolean))];
+  let lastFetch = 0;
+  const fetchAll = async () => {
+    lastFetch = Date.now();
+    const list = slugs.length && ms.every(x => SLUG[String(x.m.lig || "").toLocaleLowerCase("tr")]) ? slugs : ALL_SLUGS;
+    const evs = (await Promise.all(list.map(s =>
+      fetch(`https://site.web.api.espn.com/apis/site/v2/sports/soccer/${s}/scoreboard?dates=${ymd}`).then(r => r.ok ? r.json() : {}).catch(() => ({}))
+    ))).flatMap(d => d.events || []);
+    const now = Date.now();
+    ms.forEach(x => {
+      const [hn, an] = String(x.m.mac).split(/\s*[–-]\s*/);
+      const ev = evs.find(e => { const c = e.competitions?.[0]?.competitors || [];
+        const H = c.find(t => t.homeAway === "home"), A = c.find(t => t.homeAway === "away");
+        return H && A && same(hn, H.team.displayName) && same(an, A.team.displayName); });
+      if (ev) { x.ev = ev; x.at = now; x.start = Date.parse(ev.date) || x.start; }
+    });
+  };
+  const score = x => {
+    const c = x.ev.competitions[0], H = c.competitors.find(t => t.homeAway === "home"), A = c.competitors.find(t => t.homeAway === "away");
+    const h = +H.score || 0, a = +A.score || 0;
+    let ih = 0, ia = 0, known = true;
+    const st = x.ev.status, firstHalf = st.period <= 1 && st.type.name !== "STATUS_HALFTIME";
+    if (firstHalf) { ih = h; ia = a; }
+    else if (Array.isArray(c.details)) c.details.filter(d => d.scoringPlay).forEach(d => {
+      if (parseInt(d.clock?.displayValue) <= 45) { if (d.team?.id === H.team.id) ih++; else if (d.team?.id === A.team.id) ia++; }
+    });
+    else known = false;
+    if (st.type.name === "STATUS_HALFTIME") { ih = h; ia = a; known = true; }
+    return {h, a, ih: known ? ih : null, ia: known ? ia : null};
+  };
+  const paint = () => {
+    const now = Date.now();
+    let anyLive = false;
+    ms.forEach(x => {
+      const sub = root.querySelector(`[data-sub="${x.i}"]`), dot = root.querySelector(`[data-dot="${x.i}"]`);
+      if (!sub || !dot) return;
+      const st = x.ev?.status, state = st?.type?.state;
+      if (st && /POSTPONED|CANCELED|SUSPENDED/.test(st.type.name)) { sub.innerHTML = `<span class="cd">Ertelendi</span>`; dot.hidden = true; return; }
+      if (state === "in") {
+        anyLive = true;
+        const s = score(x);
+        let clk;
+        if (st.type.name === "STATUS_HALFTIME") clk = "İY";
+        else if (String(st.displayClock).includes("+")) clk = st.displayClock.replace(/'/g, "");
+        else { const sec = (st.clock || 0) + (now - x.at) / 1000; clk = pad(Math.floor(sec / 60)) + ":" + pad(Math.floor(sec % 60)); }
+        sub.innerHTML = `<span class="lc">${esc(clk)}</span><span class="ls">${s.h}-${s.a}</span>`;
+        const ok = x.m.tahmin ? evalPick(x.m.tahmin, s.h, s.a, s.ih, s.ia) : false;
+        dot.className = "ld " + (ok ? "g" : "r"); dot.hidden = false;
+      } else if (state === "post") {
+        const s = score(x);
+        sub.innerHTML = `<span class="fin">MS ${s.h}-${s.a}</span>`;
+        if (x.m.tahmin) { const ok = evalPick(x.m.tahmin, s.h, s.a, s.ih, s.ia);
+          dot.className = "ld fin " + (ok ? "g" : ok === false ? "r" : "n"); dot.hidden = false; }
+        else dot.hidden = true;
+      } else {
+        const left = (x.start - now) / 1000;
+        sub.innerHTML = left > 0 ? `<span class="cd">${hms(left)}</span>` : esc(x.m.lig || "");
+        dot.hidden = true;
+      }
+    });
+    const badge = badgeId && document.getElementById(badgeId);
+    if (badge) badge.hidden = !anyLive;
+    /* Canlı maç ya da 15 dk içinde başlayacak maç varsa 30 sn'de bir, yoksa 5 dk'da bir yenile */
+    const soon = ms.some(x => x.ev?.status?.type?.state === "in" || (x.ev?.status?.type?.state !== "post" && x.start - now < 15 * 60e3 && now - x.start < 3 * 3600e3));
+    const done = ms.every(x => x.ev?.status?.type?.state === "post");
+    if (!done && now - lastFetch > (soon ? 30e3 : 300e3)) fetchAll().then(paint);
+  };
+  fetchAll().then(paint);
+  TIMERS[key] = setInterval(paint, 1000);
+};
+
+/* Geçmiş kuponlar ve istatistikler: coupons.json */
+const rows = document.getElementById("rows");
+const LABEL = {tuttu: ["Tuttu", "w"], yatti: ["Yattı", "l"], bekliyor: ["Bekliyor", "p"]};
+let ALL = [];
+const total = k => k.maclar.reduce((a, m) => a * (Number(m.oran) || 1), 1);
+const day = s => { const [y, m, d] = String(s).split("-").map(Number); return y ? new Date(y, m - 1, d) : null; };
+const dstr = s => { const d = day(s); return d ? d.toLocaleDateString("tr-TR", {day: "2-digit", month: "short", year: "numeric"}) : esc(s); };
+
+const renderRows = f => {
+  const list = f === "hepsi" ? ALL : ALL.filter(k => k.sonuc === f);
+  if (!list.length) {
+    rows.innerHTML = `<tr><td colspan="4" class="empty">${ALL.length ? "Bu filtrede kupon yok." : "Kupon sonuçları eklendiğinde burada listelenir."}</td></tr>`;
+    return;
+  }
+  rows.innerHTML = list.map(k => {
+    const [t, c] = LABEL[k.sonuc] || LABEL.bekliyor;
+    const ms = k.maclar.map(m => `<span class="ml">${esc(m.mac)} · <b>${esc(m.tahmin)}</b> <small>${esc(m.lig || "")} · ${fmt(Number(m.oran) || 1)}</small></span>`).join("");
+    return `<tr><td class="date" data-l="Tarih">${dstr(k.tarih)}</td><td class="matches" data-l="Maçlar">${ms}</td><td class="num" data-l="Oran">${fmt(total(k))}</td><td data-l="Sonuç"><span class="pill ${c}">${t}</span></td></tr>`;
+  }).join("");
+};
+
+const renderStats = () => {
+  const done = ALL.filter(k => k.sonuc === "tuttu" || k.sonuc === "yatti");
+  const last30 = done.slice(0, 30);
+  const wins = last30.filter(k => k.sonuc === "tuttu").length;
+  if (last30.length) {
+    document.getElementById("k-rate").textContent = "%" + Math.round(wins / last30.length * 100);
+    document.getElementById("k-rate-n").textContent = `Son ${last30.length} kuponda ${wins} tuttu`;
+  }
+  if (ALL.length) {
+    document.getElementById("k-odds").textContent = fmt(ALL.reduce((a, k) => a + total(k), 0) / ALL.length);
+    document.getElementById("k-total").textContent = ALL.length;
+    const pend = ALL.filter(k => k.sonuc === "bekliyor").length;
+    document.getElementById("k-total-n").textContent = pend ? `${pend} kupon sonuç bekliyor` : "Hepsi sonuçlandı";
+  }
+  const last10 = done.slice(0, 10).reverse();
+  const dots = last10.map(k => `<i class="dot ${k.sonuc === "tuttu" ? "w" : "l"}" title="${dstr(k.tarih)}: ${k.sonuc === "tuttu" ? "Tuttu" : "Yattı"}"></i>`);
+  while (dots.length < 10) dots.unshift(`<i class="dot"></i>`);
+  document.getElementById("k-streak").innerHTML = dots.join("");
+
+  const count = {};
+  ALL.forEach(k => k.maclar.forEach(m => { const l = m.lig || "Diğer"; count[l] = (count[l] || 0) + 1; }));
+  const top = Object.entries(count).sort((a, b) => b[1] - a[1]).slice(0, 6);
+  const max = top.length ? top[0][1] : 1;
+  document.getElementById("leagues").innerHTML = top.length
+    ? top.map(([l, n]) => `<div class="lrow"><span class="nm">${esc(l)}</span><span class="bar"><i style="width:${Math.max(4, n / max * 100)}%"></i></span><span class="n">${n}</span></div>`).join("")
+    : `<p class="empty">Kuponlar eklendiğinde hangi liglerde kaç tahmin yapıldığı burada görünür.</p>`;
+};
+
+const srcLinks = (kaynak, mac) => {
+  const urls = (Array.isArray(kaynak) ? kaynak : [kaynak]).filter(u => /^https:\/\//.test(u || ""));
+  const teams = String(mac || "").split(/\s*[–-]\s*/);
+  const a = urls.map((u, i) => `<a class="src" href="${esc(u)}" target="_blank" rel="noopener">${urls.length > 1 ? esc((teams[i] || "Kaynak " + (i + 1)) + " maçları") : "Kaynak"} →</a>`).join("");
+  const q = encodeURIComponent(String(mac || "").replace(/\s*[–-]\s*/g, " ") + " maç");
+  const g = mac ? `<a class="src" href="https://www.google.com/search?q=${q}" target="_blank" rel="noopener">Google'da gör →</a>` : "";
+  return (a || g) ? `<div class="srcs">${a}${g}</div>` : "";
+};
+
+const renderGunun = g => {
+  if (!g || !Array.isArray(g.maclar) || !g.maclar.length) return;
+  document.getElementById("gm-sub").textContent = `${dstr(g.tarih)}${g.baslik ? " · " + g.baslik : ""}. Maça dokun, verileri ve yorumumuzu gör.`;
+  const gm = document.getElementById("gm");
+  gm.innerHTML = g.maclar.map((m, i) => {
+    const src = srcLinks(m.kaynak, m.mac);
+    return `<details class="card gmc"><summary><span><b><i class="ld" data-dot="${i}" hidden></i>${esc(m.mac)}</b><small data-sub="${i}">${esc(m.lig || "")}</small></span><span class="t">${esc(m.saat || "")}</span></summary>
+      <div class="body"><ul>${(m.notlar || []).map(n => `<li>${esc(n)}</li>`).join("")}</ul>${m.yorum ? `<div class="yorum"><span>Bizim yorum</span>${esc(m.yorum)}</div>` : ""}${src}</div></details>`;
+  }).join("");
+  document.getElementById("maclar").hidden = false;
+  startLive({tarih: g.tarih, maclar: g.maclar}, gm, null);
+};
+
+fetch("coupons.json", {cache: "no-store"})
+  .then(r => r.ok ? r.json() : Promise.reject())
+  .then(d => {
+    try { renderGunun(d.gunun_maclari); } catch (e) {}
+    ALL = (Array.isArray(d.kuponlar) ? d.kuponlar : [])
+      .filter(k => k && Array.isArray(k.maclar) && k.maclar.length)
+      .sort((a, b) => String(b.tarih).localeCompare(String(a.tarih)));
+  })
+  .catch(() => {})
+  .finally(() => {
+    renderStats(); renderRows("hepsi");
+    if (ALL.length) showTicket(ALL[0]); else embedLatestPost();
+  });
+
+document.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === b ? "true" : "false"));
+  renderRows(b.dataset.f);
+}));
+
+/* Bağlantıyı kopyala */
+const url = "https://t.me/" + CH;
 const toast = document.getElementById("toast");
 document.getElementById("copy").addEventListener("click", async () => {
   try { await navigator.clipboard.writeText(url); toast.textContent = "Kopyalandı: " + url; }
   catch (e) { toast.textContent = url; }
+});
+const mail = "sayonaranaliz@gmail.com";
+const mt = document.getElementById("mail-toast");
+document.getElementById("copy-mail").addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText(mail); mt.textContent = "E-posta kopyalandı."; }
+  catch (e) {
+    const r = document.createRange(); r.selectNodeContents(document.getElementById("mail"));
+    const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+    mt.textContent = "Adres seçildi, Cmd+C ile kopyala.";
+  }
 });
 }
 </script>
