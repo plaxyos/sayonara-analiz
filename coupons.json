@@ -9,6 +9,18 @@
           "lig": "Avrupa Ligi",
           "tahmin": "2,5 Üst & KG Var",
           "oran": 1.59,
+          "detay": {
+            "notlar": [
+              "Tercih: Maçta en az 3 gol olur ve iki takım da gol atar (2,5 Üst & KG Var, 1,59).",
+              "Neden: Rennes son 5 maçında (Lille, Lorient, NEC, Toulouse, Brest) 9 gol attı, 12 gol yedi; 5 maçın hepsinde iki takım da gol attı ve hepsinde 3 veya daha fazla gol oldu (son maç Brest'e 4-3).",
+              "Neden: Dinamo Zagreb Hırvatistan'da son 2 maçını kazandı (Rijeka 2-1 dep., Osijek 7-0); Avrupa'daki önceki iki maçı Sunderland 2-0 galibiyet ve Bayer Leverkusen'e 0-2 yenilgi.",
+              "Risk: Dinamo Leverkusen'e karşı gol atamadı; Rennes'in son 5 maçtaki skorları yüksek olsa da maç tek taraflı ya da düşük skorlu bitebilir. Dinamo için yalnızca 4 güncel maç sonucu bulundu."
+            ],
+            "kaynak": [
+              "https://www.espn.com/soccer/team/results/_/id/169",
+              "https://www.espn.com/soccer/team/results/_/id/597"
+            ]
+          },
           "saat": "20:45"
         },
         {
@@ -16,6 +28,18 @@
           "lig": "Konferans Ligi",
           "tahmin": "2,5 Üst & KG Var",
           "oran": 1.58,
+          "detay": {
+            "notlar": [
+              "Tercih: Maçta en az 3 gol olur ve iki takım da gol atar (2,5 Üst & KG Var, 1,58).",
+              "Neden: Sint-Truiden son 5 maçında 12 gol attı, 7 gol yedi (Zulte-Waregem 4-1, Charleroi 2-2, Hajduk 2-0 dep., Genk 3-3); 5 maçın 4'ünde rakip de gol attı.",
+              "Neden: Ajax son 5 maçında 14 gol attı, 3 gol yedi (Twente 2-2, ADO 3-0, Thun 4-0, Feyenoord 1-1, Utrecht 4-0); 5 maçın 4'ünde 3 veya daha fazla gol oldu.",
+              "Risk: Ajax son 5 maçın 3'ünde kalesini kapattı (3-0, 4-0, 4-0). Ajax gol yağdırıp Sint-Truiden gol atamazsa KG Var bozulur."
+            ],
+            "kaynak": [
+              "https://www.espn.com/soccer/team/results/_/id/936",
+              "https://www.espn.com/soccer/team/results/_/id/139"
+            ]
+          },
           "saat": "23:00"
         },
         {
@@ -23,6 +47,18 @@
           "lig": "Avrupa Ligi",
           "tahmin": "KG Var",
           "oran": 1.47,
+          "detay": {
+            "notlar": [
+              "Tercih: İki takım da gol atar (KG Var, 1,47).",
+              "Neden: Union SG son 5 maçında 9 gol attı, 4 yedi; 5 maçın 3'ünde iki takım da gol attı (Lech Poznan 2-2, Celta 2-1, Gent 3-1).",
+              "Neden: Lyon son 5 maçında 4 gol attı, 6 yedi; Monaco'ya 1-3 yenildi, Troyes'i 2-1 geçti; 5 maçın 2'sinde iki takım da gol attı.",
+              "Risk: Lyon son 5 maçın 3'ünde gol yemedi/atamadı (Brest 0-2, Lille 1-0, Lillestrom 0-0). Union SG son 4 maçından ikisini 1-0 kazandı; düşük skorlu tek taraflı maç KG Var'ı bozar."
+            ],
+            "kaynak": [
+              "https://www.espn.com/soccer/team/results/_/id/167",
+              "https://www.espn.com/soccer/team/results/_/id/5807"
+            ]
+          },
           "saat": "23:00"
         }
       ],
@@ -37,7 +73,19 @@
           "mac": "Freiburg – Panathinaikos",
           "lig": "Konferans Ligi",
           "tahmin": "MS 1 & 1,5 Üst",
-          "oran": 1.95
+          "oran": 1.95,
+          "detay": {
+            "notlar": [
+              "Tercih: Freiburg kazanır ve maçta en az 2 gol olur (MS 1 & 1,5 Üst, 1,90).",
+              "Neden MS 1: Freiburg son 5 maçında yenilmedi (3 G, 2 B): Elversberg 1-0, Twente 2-1, Leipzig 2-2, Kaiserslautern 2-1 (kupa), Hoffenheim 1-1; 8 gol attı, 5 yedi. Maç iç sahada.",
+              "Neden 1,5 Üst: Freiburg'un son 5 maçından 4'ünde en az 2 gol oldu; Panathinaikos'un son 5 maçında ise 16 gol (12 atılan, 4 yenen) oldu.",
+              "Risk: Panathinaikos son 5 maçın 4'ünü kazandı (Iraklis 2-1, OFI 2-0, Atromitos 4-0, Aris 2-0; tek yenilgi Nordsjælland 2-3) ve Freiburg son 5 maçın 2'sinde berabere kaldı; beraberlik MS 1'i bozar."
+            ],
+            "kaynak": [
+              "https://www.espn.com/soccer/team/results/_/id/126",
+              "https://www.espn.com/soccer/team/results/_/id/443"
+            ]
+          }
         }
       ],
       "sonuc": "bekliyor",
@@ -331,123 +379,85 @@
     }
   ],
   "gunun_maclari": {
-    "tarih": "2026-12-09",
-    "baslik": "Şampiyonlar Ligi · Lig aşaması 6. hafta",
+    "tarih": "2026-12-10",
+    "baslik": "Avrupa Ligi ve Konferans Ligi · Lig aşaması",
     "maclar": [
       {
         "saat": "20:45",
-        "mac": "Real Betis – Como",
-        "lig": "Şampiyonlar Ligi",
+        "mac": "Trabzonspor – Jablonec",
+        "lig": "Konferans Ligi",
         "notlar": [
-          "Betis son 5 maç: Sevilla 1-1 (D), Slovan Bratislava 2-0 (G, dep.), Rayo Vallecano 0-1 (M, iç saha), Extremadura 3-1 (G, kupa, dep.), Atlético Madrid 6-5 (G, dep.). 5 maçta 12 gol attı, 8 gol yedi.",
-          "Como son 5 maç: Cagliari 2-0 (G), AEK 1-0 (G, ŞL), Juventus 3-0 (G), Cremonese 0-2 (M, kupa), Monza 0-2 (M, dep.). Son 2 maçta gol atamadı.",
-          "Şampiyonlar Ligi: İki takım da 5 maçta 12 puan. Como Avrupa'da son 3 maçını kazandı.",
-          "LaLiga'da Betis 15 maçta 30 puanla 4., Serie A'da Como 14 maçta 29 puanla 5.",
-          "Kadro: Betis'te Lo Celso sakat. Como'da Kean, Jesús Rodríguez ve Milla'nın oynaması beklenmiyor."
+          "Trabzonspor son 5 maç: Alanyaspor 2-0 (G, dep.), Eyüpspor 1-0 (G), CSKA Sofia 2-1 (G, dep.), Göztepe 1-0 (G, dep.), Çorum FK 3-0 (G). 5 maçta 9 gol attı, 1 gol yedi.",
+          "Jablonec için yalnızca 2 güncel sonuç bulundu: Riga 1-1 (B, dep.), Lugano 2-0 (G).",
+          "Trabzonspor bu maçta 5 maçlık galibiyet serisiyle ve iç sahada oynuyor."
         ],
-        "yorum": "Betis formda ve iç sahada, ancak savunması son maçlarda çok gol yiyor. Como Avrupa'da iyi gidiyor ama son iki maçta gol atamadı ve eksikleri var. Betis kaybetmez (1X) tarafı daha mantıklı. İki takım da gol bulabilir.",
+        "yorum": "Trabzonspor 5 maçta sadece 1 gol yedi ve hepsini kazandı; ev sahibi tarafı mantıklı görünüyor. Jablonec verisi sınırlı olduğu için yorum temkinli.",
         "kaynak": [
-          "https://www.fotmob.com/teams/8603/fixtures/real-betis",
-          "https://www.fotmob.com/teams/10171/overview/como"
+          "https://www.espn.com/soccer/team/results/_/id/997",
+          "https://www.espn.com/soccer/team/results/_/id/7922"
         ]
       },
       {
         "saat": "20:45",
-        "mac": "Slovan Bratislava – Shakhtar Donetsk",
-        "lig": "Şampiyonlar Ligi",
+        "mac": "Marseille – Celta Vigo",
+        "lig": "Avrupa Ligi",
         "notlar": [
-          "Slovan’ın bilinen son maçları: Trenčín deplasmanında 2-0 G, Podbrezová deplasmanında 2-1 G, LASK deplasmanında 0-4 M, Trenčín ile 2-2 B, Ružomberok deplasmanında 1-0 G.",
-          "Slovan Şampiyonlar Ligi’nde son 2 maçında LASK’a 0-4 ve Betis’e 0-2 yenildi.",
-          "Shakhtar son Avrupa maçında evinde Fenerbahçe’ye 0-1 yenildi.",
-          "Shakhtar’ın aralık ayına ait güncel lig sonuçları bulunamadı."
+          "Marseille son 5 maç: Lens 2-1 (G, dep.), Le Mans 2-3 (M), Levski Sofia 1-0 (G), Auxerre 2-0 (G, dep.), Nice 1-0 (G). 8 gol attı, 4 yedi.",
+          "Celta Vigo son 5 maç: Levante 0-0 (B), Real Madrid 2-1 (M, dep.), Bournemouth 1-2 (M), Villarreal 1-2 (M), Barcelona 4-1 (M, dep.). 4 gol attı, 10 yedi; son 4 maçı kaybetti.",
+          "Marseille son 4 maçından 3'ünü 1 farkla veya 2-0 kazandı; düşük skorlu galibiyetler dikkat çekiyor."
         ],
-        "yorum": "Slovan ligde iyi gidiyor ama Avrupa’da son 2 maçta gol atamadan 6 gol yedi. Shakhtar’ın güncel form verisi eksik olduğu için net bir taraf yazmıyoruz.",
-        "kaynak": "https://www.fotmob.com/teams/6019"
+        "yorum": "Marseille formda ve iç sahada, Celta ise son 4 maçını kaybetti ve 10 gol yedi; ev sahibi tarafı öne çıkıyor. Marseille'in skorları genelde düşük olduğundan gol beklentisi net değil.",
+        "kaynak": [
+          "https://www.espn.com/soccer/team/results/_/id/176",
+          "https://www.espn.com/soccer/team/results/_/id/85"
+        ]
       },
       {
         "saat": "23:00",
-        "mac": "LASK Linz – Fenerbahçe",
-        "lig": "Şampiyonlar Ligi",
+        "mac": "Bayer Leverkusen – Beşiktaş",
+        "lig": "Avrupa Ligi",
         "notlar": [
-          "Fenerbahçe 5 maçta 8 puan, LASK 6 puan.",
-          "Fenerbahçe son maçında Shakhtar deplasmanında 1-0 kazandı. LASK, Bodø/Glimt deplasmanında 0-1 yenildi.",
-          "LASK son 5 maç: G M M G G. Son maçında Slovan’ı 4-0 yendi.",
-          "Fenerbahçe’de Greenwood bu sezon 4 gol, 2 asist ile öne çıkıyor.",
-          "Maç TRT 1’de şifresiz."
+          "Leverkusen son 5 maç: Paderborn 4-0 (G), Dinamo Zagreb 2-0 (G), Dortmund 2-1 (G, dep.), RB Leipzig 4-5 (M, kupa), Mönchengladbach 3-1 (G). 15 gol attı, 7 yedi.",
+          "Beşiktaş son 5 maç: Gençlerbirliği 3-0 (G), Konyaspor 4-2 (G, dep.), Hapoel Be'er Sheva 2-1 (G), Galatasaray 1-1 (B), Samsunspor 6-2 (G). 16 gol attı, 6 yedi.",
+          "İki takımın son 5 maçında da toplam 22'şer gol oldu (Leverkusen 15 attı 7 yedi, Beşiktaş 16 attı 6 yedi)."
         ],
-        "yorum": "Puan ve deplasman formu Fenerbahçe’den yana. LASK ise iç sahada son haftalarda gol buluyor. Fenerbahçe kaybetmez tarafı daha mantıklı duruyor.",
-        "kaynak": "https://www.squawka.com/ca/news/champions-league/match-preview-lask-vs-fenerbahce-09-12-26-champions-league/"
+        "yorum": "İki takım da hücumda formda ve savunmalarda gol veriyor; bol gollü bir maç beklenebilir. Ev sahibi avantajına rağmen net taraf yok.",
+        "kaynak": [
+          "https://www.espn.com/soccer/team/results/_/id/131",
+          "https://www.espn.com/soccer/team/results/_/id/1895"
+        ]
       },
       {
         "saat": "23:00",
-        "mac": "Liverpool – Porto",
-        "lig": "Şampiyonlar Ligi",
+        "mac": "AC Milan – Sunderland",
+        "lig": "Avrupa Ligi",
         "notlar": [
-          "Liverpool lig aşamasında 5., Porto 22. sırada.",
-          "Liverpool son maçında Chelsea’ye 3-0 yenildi.",
-          "Porto son 2 Avrupa maçını kazandı, Portekiz liginde lider.",
-          "Liverpool’un rotasyona gitmesi bekleniyor."
+          "Milan son 5 maç: Genoa 2-1 (G, dep.), Frosinone 5-1 (G), Olympiacos 4-2 (G, dep.), Cagliari 1-0 (G, dep.), Parma 1-0 (G). 13 gol attı, 4 yedi.",
+          "Sunderland son 5 maç: Aston Villa 0-0 (B, dep.), Jagiellonia 1-1 (B), Tottenham 0-2 (M), Liverpool 1-2 (M, dep.), Newcastle 1-0 (G, dep.). 3 gol attı, 5 yedi.",
+          "Milan 5 maçlık galibiyet serisinde; Sunderland son 5 maçta yalnızca 1 galibiyet aldı."
         ],
-        "yorum": "Anfield’da Liverpool favori. Rotasyon riski var ama iki takım da gol bulabilir. Liverpool galibiyeti ve 1,5 üst mantıklı.",
-        "kaynak": "https://www.football365.com/match-preview/liverpool-vs-porto-prediction-reds-to-outscore-visitors-in-bounceback-win"
+        "yorum": "Milan formda ve iç sahada, Sunderland'in hücumu zayıf (5 maçta 3 gol); ev sahibi tarafı mantıklı. Milan'ın son iki maçı 1-0 bittiği için çok gollü bir maç garanti değil.",
+        "kaynak": [
+          "https://www.espn.com/soccer/team/results/_/id/103",
+          "https://www.espn.com/soccer/team/results/_/id/366"
+        ]
       },
       {
         "saat": "23:00",
-        "mac": "Borussia Dortmund – Inter",
-        "lig": "Şampiyonlar Ligi",
+        "mac": "Brighton – Monaco",
+        "lig": "Konferans Ligi",
         "notlar": [
-          "Dortmund Bundesliga’da 12 maçta 27 puanla lider, ancak son haftalarda form düştü.",
-          "Dortmund son 5 maç: G B M M G. Inter: B G G G B.",
-          "Dortmund Avrupa’da üst üste 4. iç saha galibiyetini arıyor.",
-          "Son karşılaşmayı Inter kazandı."
+          "Brighton son 5 maç: Hull City 0-2 (M, dep.), Craiova 4-0 (G), Newcastle 0-1 (M), Bournemouth 0-0 (B, dep.), Nottingham Forest 0-0 (B, dep.). 4 gol attı, 3 yedi.",
+          "Monaco son 5 maç: Le Mans 1-1 (B, dep.), Auxerre 1-1 (B), Hearts 3-2 (G, dep.), Lyon 3-1 (G), Angers 2-1 (G). 10 gol attı, 6 yedi.",
+          "Brighton son 5 maçın 4'ünde gol atamadı; Monaco son 3 maçını kazandı."
         ],
-        "yorum": "Inter daha istikrarlı, Dortmund iç sahada güçlü. Dengeli bir maç bekliyoruz. Taraf yerine gol tarafı (KG Var) daha mantıklı.",
-        "kaynak": "https://www.inter.it/en/news/borussia-dortmund-inter-opposition-analysis-champions-league-2026-27"
-      },
-      {
-        "saat": "23:00",
-        "mac": "Stuttgart – Lille",
-        "lig": "Şampiyonlar Ligi",
-        "notlar": [
-          "Stuttgart 5 maçta 7 puan, Lille 4 puan.",
-          "Lille son haftalarda Betis’e 2-3, Arsenal’e 0-3 ve Galatasaray’a 2-4 yenildi.",
-          "Ön değerlendirmeler Stuttgart’ı önde görüyor, iki tarafın da gol atmasını bekliyor."
-        ],
-        "yorum": "Lille savunması çok gol yiyor. Stuttgart iç sahada favori. Stuttgart kazanır ve 1,5 üst mantıklı.",
-        "kaynak": "https://www.thestatszone.com/stuttgart-vs-lille-preview-team-news-prediction-2026-27-uefa-champions-league-league-phase-249057"
-      },
-      {
-        "saat": "23:00",
-        "mac": "PSV – Atlético Madrid",
-        "lig": "Şampiyonlar Ligi",
-        "notlar": [
-          "PSV ligde son 5 maçı kazandı, 22 gol attı. Ancak Avrupa’da son 8 maçta 1 galibiyeti var.",
-          "Atlético, PSV’ye karşı oynadığı resmi maçlarda hiç yenilmedi."
-        ],
-        "yorum": "PSV iç sahada formda, Atlético ise bu eşleşmede hiç kaybetmedi. Net taraf yok. Uzak durulacak maç.",
-        "kaynak": "https://www.flashscore.de/spiel/fussball/atletico-madrid-jaarqpLQ/psv-eindhoven-M9UEHJWi/"
-      },
-      {
-        "saat": "23:00",
-        "mac": "Arsenal – Real Madrid",
-        "lig": "Şampiyonlar Ligi",
-        "notlar": [
-          "Haftanın en büyük maçı."
-        ],
-        "yorum": "Bu maç için güvenilir güncel veri bulamadık. Yorum yazmıyoruz.",
-        "kaynak": ""
-      },
-      {
-        "saat": "23:00",
-        "mac": "Lens – Bodø/Glimt",
-        "lig": "Şampiyonlar Ligi",
-        "notlar": [
-          "Maç önü güvenilir veri bulunamadı."
-        ],
-        "yorum": "Veri az. Yorum yazmıyoruz.",
-        "kaynak": ""
+        "yorum": "Monaco daha formda; Brighton son 2 maçta gol atamadı ama iç sahada. Net taraf yok; düşük/orta skorlu bir maç beklenebilir.",
+        "kaynak": [
+          "https://www.espn.com/soccer/team/results/_/id/331",
+          "https://www.espn.com/soccer/team/results/_/id/174"
+        ]
       }
     ]
   },
-  "son_telegram_id": 199
+  "son_telegram_id": 202
 }
