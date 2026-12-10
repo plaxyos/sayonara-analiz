@@ -5,33 +5,6 @@
       "saat": "20:45",
       "maclar": [
         {
-          "mac": "Marseille – Celta Vigo",
-          "lig": "Avrupa Ligi",
-          "tahmin": "MS 1",
-          "oran": 2.35,
-          "saat": "20:45",
-          "detay": {
-            "notlar": [
-              "Tercih: Marseille kazanır (MS 1, 2,35).",
-              "Neden: Marseille son 5 maçında 4 galibiyet aldı (Nice 1-0, Auxerre 2-0 dep., Levski Sofia 1-0, Lens 2-1 dep.; tek yenilgi Le Mans 2-3); 8 gol attı, 4 yedi, 3 maçta kalesini kapattı. Maç iç sahada.",
-              "Neden: Celta Vigo son 5 maçını da kaybetti (Barcelona 1-4, Arosa 0-1 Copa del Rey, Villarreal 1-2, Bournemouth 1-2, Real Madrid 1-2); 4 gol attı, 11 yedi.",
-              "Risk: Celta Avrupa Ligi'nde Celtic'i deplasmanda 2-1 yendi; Marseille'in Le Mans'a evinde 2-3 kaybetmesi gibi sürprizler ve beraberlik MS 1'i bozabilir."
-            ],
-            "kaynak": [
-              "https://www.espn.com/soccer/team/results/_/id/176",
-              "https://www.espn.com/soccer/team/results/_/id/85"
-            ]
-          }
-        }
-      ],
-      "sonuc": "bekliyor",
-      "kaynak": "https://t.me/SayonaraAnaliz/203"
-    },
-    {
-      "tarih": "2026-12-10",
-      "saat": "20:45",
-      "maclar": [
-        {
           "mac": "Rennes – Dinamo Zagreb",
           "lig": "Avrupa Ligi",
           "tahmin": "2,5 Üst & KG Var",
@@ -48,7 +21,11 @@
               "https://www.espn.com/soccer/team/results/_/id/597"
             ]
           },
-          "saat": "20:45"
+          "saat": "20:45",
+          "sonuc": "tuttu",
+          "skor": "2-1 (İY 0-1)",
+          "sonuc_kaynak": "ESPN + footmercato.net",
+          "dogrulandi": true
         },
         {
           "mac": "Sint-Truiden – Ajax",
@@ -112,11 +89,17 @@
               "https://www.espn.com/soccer/team/results/_/id/126",
               "https://www.espn.com/soccer/team/results/_/id/443"
             ]
-          }
+          },
+          "sonuc": "tuttu",
+          "skor": "2-1 (İY 0-1)",
+          "sonuc_kaynak": "ESPN + vavel.com + sportschau.de",
+          "dogrulandi": true
         }
       ],
-      "sonuc": "bekliyor",
-      "kaynak": "https://x.com/sayonaranaliz/status/2130949976725610803"
+      "sonuc": "tuttu",
+      "kaynak": "https://x.com/sayonaranaliz/status/2130949976725610803",
+      "skor": "Freiburg–Panathinaikos 2-1 (İY 0-1)",
+      "dogrulandi": true
     },
     {
       "tarih": "2026-12-09",
@@ -422,21 +405,6 @@
         "kaynak": [
           "https://www.espn.com/soccer/team/results/_/id/997",
           "https://www.espn.com/soccer/team/results/_/id/7922"
-        ]
-      },
-      {
-        "saat": "20:45",
-        "mac": "Marseille – Celta Vigo",
-        "lig": "Avrupa Ligi",
-        "notlar": [
-          "Marseille son 5 maç: Lens 2-1 (G, dep.), Le Mans 2-3 (M), Levski Sofia 1-0 (G), Auxerre 2-0 (G, dep.), Nice 1-0 (G). 8 gol attı, 4 yedi.",
-          "Celta Vigo son 5 maç: Levante 0-0 (B), Real Madrid 2-1 (M, dep.), Bournemouth 1-2 (M), Villarreal 1-2 (M), Barcelona 4-1 (M, dep.). 4 gol attı, 10 yedi; son 4 maçı kaybetti.",
-          "Marseille son 4 maçından 3'ünü 1 farkla veya 2-0 kazandı; düşük skorlu galibiyetler dikkat çekiyor."
-        ],
-        "yorum": "Marseille formda ve iç sahada, Celta ise son 4 maçını kaybetti ve 10 gol yedi; ev sahibi tarafı öne çıkıyor. Marseille'in skorları genelde düşük olduğundan gol beklentisi net değil.",
-        "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/176",
-          "https://www.espn.com/soccer/team/results/_/id/85"
         ]
       },
       {
