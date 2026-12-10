@@ -5,6 +5,33 @@
       "saat": "20:45",
       "maclar": [
         {
+          "mac": "Marseille – Celta Vigo",
+          "lig": "Avrupa Ligi",
+          "tahmin": "MS 1",
+          "oran": 2.35,
+          "saat": "20:45",
+          "detay": {
+            "notlar": [
+              "Tercih: Marseille kazanır (MS 1, 2,35).",
+              "Neden: Marseille son 5 maçında 4 galibiyet aldı (Nice 1-0, Auxerre 2-0 dep., Levski Sofia 1-0, Lens 2-1 dep.; tek yenilgi Le Mans 2-3); 8 gol attı, 4 yedi, 3 maçta kalesini kapattı. Maç iç sahada.",
+              "Neden: Celta Vigo son 5 maçını da kaybetti (Barcelona 1-4, Arosa 0-1 Copa del Rey, Villarreal 1-2, Bournemouth 1-2, Real Madrid 1-2); 4 gol attı, 11 yedi.",
+              "Risk: Celta Avrupa Ligi'nde Celtic'i deplasmanda 2-1 yendi; Marseille'in Le Mans'a evinde 2-3 kaybetmesi gibi sürprizler ve beraberlik MS 1'i bozabilir."
+            ],
+            "kaynak": [
+              "https://www.espn.com/soccer/team/results/_/id/176",
+              "https://www.espn.com/soccer/team/results/_/id/85"
+            ]
+          }
+        }
+      ],
+      "sonuc": "bekliyor",
+      "kaynak": "https://t.me/SayonaraAnaliz/203"
+    },
+    {
+      "tarih": "2026-12-10",
+      "saat": "20:45",
+      "maclar": [
+        {
           "mac": "Rennes – Dinamo Zagreb",
           "lig": "Avrupa Ligi",
           "tahmin": "2,5 Üst & KG Var",
@@ -459,5 +486,5 @@
       }
     ]
   },
-  "son_telegram_id": 202
+  "son_telegram_id": 203
 }
