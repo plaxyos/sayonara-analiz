@@ -44,7 +44,10 @@
               "https://www.espn.com/soccer/team/results/_/id/139"
             ]
           },
-          "saat": "23:00"
+          "saat": "23:00",
+          "sonuc": "yatti",
+          "skor": "2-0 (İY 0-0)",
+          "sonuc_kaynak": "ESPN (otomatik)"
         },
         {
           "mac": "Lyon – Union Saint-Gilloise",
@@ -63,11 +66,16 @@
               "https://www.espn.com/soccer/team/results/_/id/5807"
             ]
           },
-          "saat": "23:00"
+          "saat": "23:00",
+          "sonuc": "tuttu",
+          "skor": "2-2 (İY 1-1)",
+          "sonuc_kaynak": "ESPN (otomatik)"
         }
       ],
-      "sonuc": "bekliyor",
-      "kaynak": "https://x.com/sayonaranaliz/status/2130947159348658239"
+      "sonuc": "yatti",
+      "kaynak": "https://x.com/sayonaranaliz/status/2130947159348658239",
+      "sonuc_kaynak": "ESPN (otomatik)",
+      "skor": "Rennes–Dinamo Zagreb 2-1 (İY 0-1); Sint-Truiden–Ajax 2-0 (İY 0-0); Lyon–Union Saint-Gilloise 2-2 (İY 1-1)"
     },
     {
       "tarih": "2026-12-10",
