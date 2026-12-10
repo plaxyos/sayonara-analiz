@@ -2,7 +2,7 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-MPhFmGNfvKAgNdtRvhLebf7LEpzD8H86yiut+nsrmD0=' 'sha256-UxDfQgDdhgk2lwGG3D9Du7EHMgXNevHQ+VCQlXhFwtY=' 'sha256-6BXCC+wuQXosTuqLGsQRdXBjhZqT2RFv7yTJFTPCns4=' https://telegram.org; style-src 'self' 'unsafe-inline'; font-src data:; img-src 'self' data:; connect-src 'self' https://site.web.api.espn.com https://plaxyos.github.io; frame-src https://t.me; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-MPhFmGNfvKAgNdtRvhLebf7LEpzD8H86yiut+nsrmD0=' 'sha256-UxDfQgDdhgk2lwGG3D9Du7EHMgXNevHQ+VCQlXhFwtY=' 'sha256-j+ziuVXS0f/s9CqadcEnpz3Cy+RkrBG7DDS4crJk/cI=' https://telegram.org; style-src 'self' 'unsafe-inline'; font-src data:; img-src 'self' data:; connect-src 'self' https://site.web.api.espn.com https://plaxyos.github.io; frame-src https://t.me; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sayonara Analiz</title>
 <meta name="description" content="Sayonara Analiz: maç analizleri, günlük kupon tahminleri, canlı skorlar, geçmiş kupon sonuçları ve istatistikler. Ücretsiz Telegram kanalına katıl.">
@@ -269,8 +269,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 /* Hero: saha çizgileri */
 .hero{position:relative;isolation:isolate}
 .pitchbox{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
-.pitch{position:absolute;right:-6%;top:50%;width:min(860px,92%);height:auto;transform:translateY(-50%);pointer-events:none;color:var(--line);opacity:.9}
-@media(max-width:899px){.pitch{right:-30%;top:46%;width:150%;opacity:.55}}
+.pitch{position:absolute;right:1.5%;top:50%;width:min(860px,90%);height:auto;transform:translateY(-50%);pointer-events:none;color:var(--line);opacity:.6}
+@media(max-width:899px){.pitch{right:2%;top:46%;width:96%;opacity:.38}}
 /* Oran grafiği */
 .obars{list-style:none;margin:16px 0 0;padding:0;display:flex;align-items:flex-end;gap:6px;height:190px;border-bottom:1px solid var(--line)}
 .ob{flex:1 1 0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;min-width:0}
@@ -833,8 +833,8 @@ const startLive = (k, root = latest, badgeId = "live-badge", cdMax = Infinity) =
         const s = score(x);
         let clk;
         if (st.type.name === "STATUS_HALFTIME") clk = "İY";
-        else if (String(st.displayClock).includes("+")) clk = st.displayClock.replace(/'/g, "");
-        else { const sec = (st.clock || 0) + (now - x.at) / 1000; clk = pad(Math.floor(sec / 60)) + ":" + pad(Math.floor(sec % 60)); }
+        else if (String(st.displayClock).includes("+")) clk = st.displayClock.replace(/'/g, "") + "'";
+        else { const sec = (st.clock || 0) + (now - x.at) / 1000; clk = Math.min(Math.floor(sec / 60), [45, 45, 90, 105, 120][st.period || 1] || 120) + "'"; }
         set(`<span class="lc">${esc(clk)}</span><span class="ls">${s.h}-${s.a}</span>`);
         const ok = x.m.tahmin ? evalPick(x.m.tahmin, s.h, s.a, s.ih, s.ia) : false;
         dot.className = "ld " + (ok ? "g" : "r"); dot.hidden = false;
