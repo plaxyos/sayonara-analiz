@@ -130,12 +130,22 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--sakura);outline-off
 .lrow .bar i{display:block;height:100%;background:var(--blue);border-radius:5px}
 .lrow .n{text-align:right;font-variant-numeric:tabular-nums;color:var(--mute)}
 .lrow .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lrow.wide{grid-template-columns:8em minmax(0,1fr) 6.5em}
 .method{padding:18px 20px;display:grid;gap:14px}
 .method div{display:grid;gap:2px}
 .method p{color:var(--mute);font-size:15px}
 .method h3{display:flex;align-items:center;gap:8px}
 .method h3::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--gold)}
 .empty{color:var(--mute);font-size:15px;padding:6px 0}
+td.date small{display:block;color:var(--mute);font-size:13px}
+.evs{padding:12px 14px 4px;font-size:14px}
+.evs b{font-size:12px;color:var(--mute);letter-spacing:.05em;text-transform:uppercase;font-weight:600}
+.evs ul{list-style:none;margin:6px 0 6px;padding:0;display:grid;gap:5px}
+.evs .em{display:inline-block;min-width:3.4em;color:var(--loss);font-weight:700;font-variant-numeric:tabular-nums}
+.evs small{color:var(--mute)}
+.evs p{color:var(--mute);margin:6px 0}
+.gmc .evs{padding:0 0 10px}
+.rc{display:inline-block;width:9px;height:12px;border-radius:2px;background:var(--loss);vertical-align:-1px}
 
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
 .gm{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:14px;margin-top:22px;align-items:start}
@@ -263,14 +273,18 @@ footer .copy{margin-top:32px;padding-top:18px;border-top:1px solid var(--line);f
       <p class="sub">Tüm sayılar aşağıdaki geçmiş kupon tablosundan hesaplanır. Tutan da yatan da kayda girer.</p>
       <div class="kpis">
         <div class="card kpi"><span>Tutma oranı</span><b id="k-rate">—</b><small id="k-rate-n">Sonuçlanan kupon yok</small></div>
-        <div class="card kpi"><span>Ortalama oran</span><b id="k-odds">—</b><small id="k-odds-n">Kupon başına toplam oran</small></div>
+        <div class="card kpi"><span>Ortalama oran</span><b id="k-odds">—</b><small id="k-odds-n">Oranı bilinen kuponlarda</small></div>
         <div class="card kpi"><span>Toplam kupon</span><b id="k-total">0</b><small id="k-total-n">Kayıtlı kupon</small></div>
-        <div class="card kpi"><span>Son 10 kupon</span><div class="dots" id="k-streak"></div></div>
+        <div class="card kpi"><span>Son 10 kupon</span><div class="dots" id="k-streak"></div><small id="k-month"></small></div>
       </div>
       <div class="sgrid">
         <div class="card leagues">
           <h3>Lig dağılımı</h3>
           <div id="leagues"></div>
+        </div>
+        <div class="card leagues">
+          <h3>Tahmin türüne göre başarı</h3>
+          <div id="types"><p class="empty">Sonuçlanan maç olunca burada görünür.</p></div>
         </div>
         <div class="card method">
           <h3>Analiz neye bakar</h3>
@@ -403,15 +417,14 @@ const showTicket = k => {
   const [t, c] = LABEL[k.sonuc] || LABEL.bekliyor;
   document.getElementById("latest-label").textContent = dstr(k.tarih) + (k.saat ? " · " + k.saat : "");
   let n = 0;
-  const row = m => { const i = n++; return `<span><b><i class="ld" data-dot="${i}" hidden></i>${esc(m.mac)}</b><small data-sub="${i}">${esc(m.lig || "")}</small></span><span class="pick">${esc(m.tahmin)}</span><span class="odd">${fmt(Number(m.oran) || 1)}</span>`; };
+  const row = m => { const i = n++; return `<span><b><i class="ld" data-dot="${i}" hidden></i>${esc(m.mac)}</b><small data-sub="${i}">${esc(m.lig || "")}</small></span><span class="pick">${esc(m.tahmin)}</span><span class="odd">${fo(m.oran)}</span>`; };
   const detail = (d, mac) => {
     const src = srcLinks(d.kaynak, mac);
     return `<div class="dt">${d.uyari ? `<p class="warn">${esc(d.uyari)}</p>` : ""}<ul>${(d.notlar || []).map(n => `<li>${esc(n)}</li>`).join("")}</ul>${src}</div>`;
   };
-  latest.innerHTML = `<div class="tk">${k.maclar.map(m => m.detay
-    ? `<details class="tmd"><summary class="tm">${row(m)}</summary>${detail(m.detay, m.mac)}</details>`
-    : `<div class="tm">${row(m)}</div>`).join("")}
-    <div class="tf"><span>Toplam oran <span class="pill ${c}">${t}</span></span><b>${fmt(total(k))}</b></div></div>
+  latest.innerHTML = `<div class="tk">${k.maclar.map((m, i) =>
+    `<details class="tmd"><summary class="tm">${row(m)}</summary><div class="evs" data-ev="${i}" hidden></div>${m.detay ? detail(m.detay, m.mac) : ""}</details>`).join("")}
+    <div class="tf"><span>Toplam oran <span class="pill ${c}">${t}</span></span><b>${fo(total(k))}</b></div></div>
     ${k.maclar.some(m => m.detay) ? `<p class="hint">Kupon analizi için maça dokun.</p>` : ""}
     <a class="tg" href="https://t.me/${CH}" target="_blank" rel="noopener">Analizi Telegram'da oku →</a>`;
   startLive(k);
@@ -494,6 +507,23 @@ const startLive = (k, root = latest, badgeId = "live-badge") => {
     if (st.type.name === "STATUS_HALFTIME") { ih = h; ia = a; known = true; }
     return {h, a, ih: known ? ih : null, ia: known ? ia : null};
   };
+  /* Gol ve kırmızı kart listesi (canlı veya bitmiş maç) */
+  const events = x => {
+    const el = root.querySelector(`[data-ev="${x.i}"]`);
+    if (!el) return;
+    const c = x.ev.competitions[0], H = c.competitors.find(t => t.homeAway === "home"), A = c.competitors.find(t => t.homeAway === "away");
+    const [hn, an] = String(x.m.mac).split(/\s*[–-]\s*/);
+    const list = (c.details || []).filter(d => d.scoringPlay || d.redCard).map(d => {
+      const who = d.athletesInvolved?.[0]?.displayName || "";
+      const side = d.team?.id === H.team.id ? hn : d.team?.id === A.team.id ? an : "";
+      const kind = d.redCard ? `<i class="rc"></i>` : "⚽";
+      const note = d.ownGoal ? " (k.k.)" : d.penaltyKick ? " (pen.)" : "";
+      return `<li><span class="em">${esc(String(d.clock?.displayValue || ""))}</span>${kind} ${esc(who)}${note} <small>${esc(side || "")}</small></li>`;
+    });
+    const html = list.length ? `<b>Maç olayları</b><ul>${list.join("")}</ul>` : `<b>Maç olayları</b><p>Henüz gol ya da kırmızı kart yok.</p>`;
+    if (el.dataset.h !== html) { el.innerHTML = html; el.dataset.h = html; }
+    el.hidden = false;
+  };
   const paint = () => {
     const now = Date.now();
     let anyLive = false;
@@ -502,6 +532,7 @@ const startLive = (k, root = latest, badgeId = "live-badge") => {
       if (!sub || !dot) return;
       const st = x.ev?.status, state = st?.type?.state;
       if (st && /POSTPONED|CANCELED|SUSPENDED/.test(st.type.name)) { sub.innerHTML = `<span class="cd">Ertelendi</span>`; dot.hidden = true; return; }
+      if (state === "in" || state === "post") events(x);
       if (state === "in") {
         anyLive = true;
         const s = score(x);
@@ -539,7 +570,9 @@ const startLive = (k, root = latest, badgeId = "live-badge") => {
 const rows = document.getElementById("rows");
 const LABEL = {tuttu: ["Tuttu", "w"], yatti: ["Yattı", "l"], bekliyor: ["Bekliyor", "p"]};
 let ALL = [];
-const total = k => k.maclar.reduce((a, m) => a * (Number(m.oran) || 1), 1);
+/* Oranı bilinmeyen maç varsa toplam oran da bilinmez (null) */
+const total = k => k.maclar.every(m => Number(m.oran) > 0) ? k.maclar.reduce((a, m) => a * Number(m.oran), 1) : null;
+const fo = v => Number(v) > 0 ? fmt(Number(v)) : "—";
 const day = s => { const [y, m, d] = String(s).split("-").map(Number); return y ? new Date(y, m - 1, d) : null; };
 const dstr = s => { const d = day(s); return d ? d.toLocaleDateString("tr-TR", {day: "2-digit", month: "short", year: "numeric"}) : esc(s); };
 
@@ -551,8 +584,8 @@ const renderRows = f => {
   }
   rows.innerHTML = list.map(k => {
     const [t, c] = LABEL[k.sonuc] || LABEL.bekliyor;
-    const ms = k.maclar.map(m => `<span class="ml">${esc(m.mac)} · <b>${esc(m.tahmin)}</b> <small>${esc(m.lig || "")} · ${fmt(Number(m.oran) || 1)}</small></span>`).join("");
-    return `<tr><td class="date" data-l="Tarih">${dstr(k.tarih)}</td><td class="matches" data-l="Maçlar">${ms}</td><td class="num" data-l="Oran">${fmt(total(k))}</td><td data-l="Sonuç"><span class="pill ${c}">${t}</span></td></tr>`;
+    const ms = k.maclar.map(m => `<span class="ml">${esc(m.mac)} · <b>${esc(m.tahmin)}</b> <small>${esc(m.lig || "")} · ${fo(m.oran)}</small></span>`).join("");
+    return `<tr><td class="date" data-l="Tarih">${dstr(k.tarih)}${k.saat ? `<small>${esc(k.saat)}</small>` : ""}</td><td class="matches" data-l="Maçlar">${ms}</td><td class="num" data-l="Oran">${fo(total(k))}</td><td data-l="Sonuç"><span class="pill ${c}">${t}</span></td></tr>`;
   }).join("");
 };
 
@@ -565,7 +598,8 @@ const renderStats = () => {
     document.getElementById("k-rate-n").textContent = `Son ${last30.length} kuponda ${wins} tuttu`;
   }
   if (ALL.length) {
-    document.getElementById("k-odds").textContent = fmt(ALL.reduce((a, k) => a + total(k), 0) / ALL.length);
+    const withOdds = ALL.filter(k => total(k));
+    if (withOdds.length) document.getElementById("k-odds").textContent = fmt(withOdds.reduce((a, k) => a + total(k), 0) / withOdds.length);
     document.getElementById("k-total").textContent = ALL.length;
     const pend = ALL.filter(k => k.sonuc === "bekliyor").length;
     document.getElementById("k-total-n").textContent = pend ? `${pend} kupon sonuç bekliyor` : "Hepsi sonuçlandı";
@@ -574,6 +608,35 @@ const renderStats = () => {
   const dots = last10.map(k => `<i class="dot ${k.sonuc === "tuttu" ? "w" : "l"}" title="${dstr(k.tarih)}: ${k.sonuc === "tuttu" ? "Tuttu" : "Yattı"}"></i>`);
   while (dots.length < 10) dots.unshift(`<i class="dot"></i>`);
   document.getElementById("k-streak").innerHTML = dots.join("");
+
+  /* Aylık başarı: bu ay sonuçlanan kuponlar */
+  const ym = new Date().toLocaleDateString("sv-SE").slice(0, 7);
+  const month = done.filter(k => String(k.tarih).startsWith(ym));
+  const mw = month.filter(k => k.sonuc === "tuttu").length;
+  const mname = new Date().toLocaleDateString("tr-TR", {month: "long"});
+  document.getElementById("k-month").textContent = month.length
+    ? `${mname[0].toLocaleUpperCase("tr") + mname.slice(1)}: %${Math.round(mw / month.length * 100)} (${month.length} kuponda ${mw})`
+    : `${mname[0].toLocaleUpperCase("tr") + mname.slice(1)} ayında henüz sonuç yok`;
+
+  /* Tahmin türüne göre başarı (maç bazında) */
+  const kind = t => { const T = String(t).toLocaleUpperCase("tr");
+    if (/İY\s*\/\s*MS/.test(T)) return "İY/MS";
+    if (/^(İY|IY)/.test(T)) return "İlk yarı";
+    if (/[&+]/.test(T)) return "MS + gol";
+    if (/KG/.test(T)) return "KG Var/Yok";
+    if (/ÜST|ALT/.test(T)) return "Alt/Üst";
+    return "Maç sonucu"; };
+  const tc = {};
+  done.forEach(k => k.maclar.forEach(m => {
+    const r = m.sonuc || (k.sonuc === "tuttu" ? "tuttu" : k.maclar.length === 1 ? "yatti" : null);
+    if (r !== "tuttu" && r !== "yatti") return;
+    const g = tc[kind(m.tahmin)] ||= [0, 0]; g[1]++; if (r === "tuttu") g[0]++;
+  }));
+  const tl = Object.entries(tc).sort((a, b) => b[1][1] - a[1][1]);
+  if (tl.length) document.getElementById("types").innerHTML = tl.map(([n, [w, all]]) => {
+    const p = Math.round(w / all * 100);
+    return `<div class="lrow wide"><span class="nm">${esc(n)}</span><span class="bar"><i style="width:${Math.max(4, p)}%"></i></span><span class="n">%${p} <small>(${w}/${all})</small></span></div>`;
+  }).join("");
 
   const count = {};
   ALL.forEach(k => k.maclar.forEach(m => { const l = m.lig || "Diğer"; count[l] = (count[l] || 0) + 1; }));
@@ -600,7 +663,7 @@ const renderGunun = g => {
   gm.innerHTML = g.maclar.map((m, i) => {
     const src = srcLinks(m.kaynak, m.mac);
     return `<details class="card gmc"><summary><span><b><i class="ld" data-dot="${i}" hidden></i>${esc(m.mac)}</b><small data-sub="${i}">${esc(m.lig || "")}</small></span><span class="t">${esc(m.saat || "")}</span></summary>
-      <div class="body"><ul>${(m.notlar || []).map(n => `<li>${esc(n)}</li>`).join("")}</ul>${m.yorum ? `<div class="yorum"><span>Bizim yorum</span>${esc(m.yorum)}</div>` : ""}${src}</div></details>`;
+      <div class="body"><div class="evs" data-ev="${i}" hidden></div><ul>${(m.notlar || []).map(n => `<li>${esc(n)}</li>`).join("")}</ul>${m.yorum ? `<div class="yorum"><span>Bizim yorum</span>${esc(m.yorum)}</div>` : ""}${src}</div></details>`;
   }).join("");
   document.getElementById("maclar").hidden = false;
   startLive({tarih: g.tarih, maclar: g.maclar}, gm, null);

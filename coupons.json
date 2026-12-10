@@ -17,7 +17,8 @@
               "Risk: Liverpool son maçında Chelsea’ye 3-0 yenildi ve rotasyon bekleniyor (Van Dijk, Szoboszlai, Isak yedek olabilir). Porto son 2 Avrupa maçını kazandı."
             ],
             "kaynak": "https://www.football365.com/match-preview/liverpool-vs-porto-prediction-reds-to-outscore-visitors-in-bounceback-win"
-          }
+          },
+          "sonuc": "yatti"
         },
         {
           "mac": "Granada – Tenerife",
@@ -32,7 +33,8 @@
               "Risk: Tenerife son 10 maçında sadece 1 kez kaybetti ama 6 beraberliği var. Beraberlik ihtimali bu tercihin en büyük riski."
             ],
             "kaynak": "https://dailysports.net/predictions/the-hosts-will-look-to-return-to-winning-ways-after-a-stumble-in-gijon-granada-vs-tenerife-prediction/"
-          }
+          },
+          "sonuc": "yatti"
         },
         {
           "mac": "Castellón – Eibar",
@@ -47,26 +49,13 @@
               "Risk: Eibar 15 hafta sonunda 27 puanla 5. sırada ve deplasman formu iyi değerlendiriliyor."
             ],
             "kaynak": "https://statz.ai/h2h/castellon-vs-eibar/19744997"
-          }
+          },
+          "sonuc": "tuttu"
         }
       ],
-      "sonuc": "bekliyor",
-      "kaynak": "https://x.com/sayonaranaliz/status/2130739762093076900"
-    },
-    {
-      "tarih": "2026-11-03",
-      "saat": "20:45",
-      "maclar": [
-        {
-          "mac": "Galatasaray – Stuttgart",
-          "lig": "Şampiyonlar Ligi",
-          "tahmin": "MS 1 & 1,5 Üst",
-          "oran": 1.94
-        }
-      ],
-      "sonuc": "tuttu",
-      "kaynak": "https://x.com/sayonaranaliz/status/2117601862346297842",
-      "skor": "İY 2-0, MS 2-0"
+      "sonuc": "yatti",
+      "kaynak": "https://x.com/sayonaranaliz/status/2130739762093076900",
+      "skor": "Liverpool–Porto 1-2 (İY 0-0); Granada–Tenerife 0-2 (İY 0-1); Castellón–Eibar 2-0 (İY 2-0)"
     },
     {
       "tarih": "2026-11-03",
@@ -76,11 +65,28 @@
           "mac": "Galatasaray – Stuttgart",
           "lig": "Şampiyonlar Ligi",
           "tahmin": "İY 1,5 Üst",
-          "oran": 1.67
+          "oran": 1.67,
+          "sonuc": "tuttu"
         }
       ],
       "sonuc": "tuttu",
       "kaynak": "https://x.com/sayonaranaliz/status/2117564172099780933",
+      "skor": "İY 2-0, MS 2-0"
+    },
+    {
+      "tarih": "2026-11-03",
+      "saat": "20:45",
+      "maclar": [
+        {
+          "mac": "Galatasaray – Stuttgart",
+          "lig": "Şampiyonlar Ligi",
+          "tahmin": "MS 1 & 1,5 Üst",
+          "oran": 1.94,
+          "sonuc": "tuttu"
+        }
+      ],
+      "sonuc": "tuttu",
+      "kaynak": "https://x.com/sayonaranaliz/status/2117601862346297842",
       "skor": "İY 2-0, MS 2-0"
     },
     {
@@ -91,12 +97,194 @@
           "mac": "Freiburg – Bayern Münih",
           "lig": "Bundesliga",
           "tahmin": "İY/MS 2/2",
-          "oran": 1.77
+          "oran": 1.77,
+          "sonuc": "tuttu"
         }
       ],
       "sonuc": "tuttu",
       "kaynak": "https://x.com/sayonaranaliz/status/2114430535434916070",
       "skor": "İY 0-2, MS 1-3"
+    },
+    {
+      "tarih": "2026-10-21",
+      "saat": "19:45",
+      "maclar": [
+        {
+          "mac": "Lille – Galatasaray",
+          "lig": "Şampiyonlar Ligi",
+          "tahmin": "KG Var",
+          "oran": null,
+          "sonuc": "tuttu"
+        }
+      ],
+      "sonuc": "tuttu",
+      "kaynak": "https://t.me/SayonaraAnaliz/182",
+      "skor": "MS 2-4 (İY 2-2)"
+    },
+    {
+      "tarih": "2026-10-20",
+      "saat": "22:00",
+      "maclar": [
+        {
+          "mac": "Manchester City – AEK",
+          "lig": "Şampiyonlar Ligi",
+          "tahmin": "Ev her iki yarı 1,5 Üst",
+          "oran": null,
+          "sonuc": "tuttu"
+        }
+      ],
+      "sonuc": "tuttu",
+      "kaynak": "https://t.me/SayonaraAnaliz/175",
+      "skor": "MS 5-1 (İY 2-0)"
+    },
+    {
+      "tarih": "2026-10-18",
+      "saat": "22:00",
+      "maclar": [
+        {
+          "mac": "Real Madrid – Sevilla",
+          "lig": "La Liga",
+          "tahmin": "İY 1,5 Üst",
+          "oran": null,
+          "sonuc": "tuttu"
+        }
+      ],
+      "sonuc": "tuttu",
+      "kaynak": "https://t.me/SayonaraAnaliz/150",
+      "skor": "MS 4-1 (İY 2-0)"
+    },
+    {
+      "tarih": "2026-10-18",
+      "saat": "21:00",
+      "maclar": [
+        {
+          "mac": "NEC – Fortuna Sittard",
+          "lig": "Eredivisie",
+          "tahmin": "İY 0,5 Üst",
+          "oran": null,
+          "sonuc": "tuttu"
+        }
+      ],
+      "sonuc": "tuttu",
+      "kaynak": "https://t.me/SayonaraAnaliz/165",
+      "skor": "MS 2-2 (İY 1-1)"
+    },
+    {
+      "tarih": "2026-10-18",
+      "saat": "21:00",
+      "maclar": [
+        {
+          "mac": "NEC – Fortuna Sittard",
+          "lig": "Eredivisie",
+          "tahmin": "KG Var",
+          "oran": null,
+          "sonuc": "tuttu"
+        }
+      ],
+      "sonuc": "tuttu",
+      "kaynak": "https://t.me/SayonaraAnaliz/164",
+      "skor": "MS 2-2 (İY 1-1)"
+    },
+    {
+      "tarih": "2026-10-18",
+      "saat": "20:00",
+      "maclar": [
+        {
+          "mac": "Cartaginés – Saprissa",
+          "lig": "Kosta Rika Ligi",
+          "tahmin": "KG Var",
+          "oran": null,
+          "sonuc": "yatti"
+        }
+      ],
+      "sonuc": "yatti",
+      "kaynak": "https://t.me/SayonaraAnaliz/158",
+      "skor": "MS 1-0 (İY 1-0)"
+    },
+    {
+      "tarih": "2026-10-18",
+      "saat": "18:45",
+      "maclar": [
+        {
+          "mac": "Spartak Moskova – Rubin Kazan",
+          "lig": "Rusya Premier Ligi",
+          "tahmin": "İY 1",
+          "oran": null,
+          "sonuc": "tuttu"
+        }
+      ],
+      "sonuc": "tuttu",
+      "kaynak": "https://t.me/SayonaraAnaliz/156",
+      "skor": "MS 4-0 (İY 2-0)"
+    },
+    {
+      "tarih": "2026-10-18",
+      "saat": "18:30",
+      "maclar": [
+        {
+          "mac": "Nottingham Forest – Arsenal",
+          "lig": "Premier Lig",
+          "tahmin": "MS 2",
+          "oran": 2.0,
+          "sonuc": "tuttu",
+          "detay": {
+            "notlar": [
+              "Maç içinde (0-0, 60. dakika) verilen canlı tercih."
+            ]
+          }
+        }
+      ],
+      "sonuc": "tuttu",
+      "kaynak": "https://t.me/SayonaraAnaliz/162",
+      "skor": "MS 0-1 (İY 0-0)"
+    },
+    {
+      "tarih": "2026-10-18",
+      "saat": "16:00",
+      "maclar": [
+        {
+          "mac": "Angers – Marsilya",
+          "lig": "Ligue 1",
+          "tahmin": "KG Var",
+          "oran": null,
+          "sonuc": "tuttu"
+        }
+      ],
+      "sonuc": "tuttu",
+      "kaynak": "https://t.me/SayonaraAnaliz/151",
+      "skor": "MS 2-5 (İY 1-2)"
+    },
+    {
+      "tarih": "2026-10-18",
+      "saat": "16:00",
+      "maclar": [
+        {
+          "mac": "Angers – Marsilya",
+          "lig": "Ligue 1",
+          "tahmin": "İY 0,5 Üst",
+          "oran": null,
+          "sonuc": "tuttu"
+        }
+      ],
+      "sonuc": "tuttu",
+      "kaynak": "https://t.me/SayonaraAnaliz/151",
+      "skor": "MS 2-5 (İY 1-2)"
+    },
+    {
+      "tarih": "2026-10-16",
+      "saat": "21:45",
+      "maclar": [
+        {
+          "mac": "St Patrick's – Shelbourne",
+          "lig": "İrlanda Premier Ligi",
+          "tahmin": "KG Var",
+          "oran": 1.8,
+          "sonuc": "tuttu"
+        }
+      ],
+      "sonuc": "tuttu",
+      "kaynak": "https://t.me/SayonaraAnaliz/143",
+      "skor": "MS 1-2 (İY 1-0)"
     }
   ],
   "gunun_maclari": {
@@ -217,5 +405,6 @@
         "kaynak": ""
       }
     ]
-  }
+  },
+  "son_telegram_id": 199
 }
