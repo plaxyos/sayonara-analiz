@@ -2,10 +2,10 @@
 """
 Bekleyen kuponların maç sonuçlarını ESPN'den kontrol edip coupons.json'a yazar.
 
-Zamanlama (GitHub her 10 dakikada bir çalıştırır):
-  - Maç başladıktan 2 saat sonra ilk kontrol.
-  - Maç sürüyorsa: 2-4 saat arası her 10 dakikada bir, sonra yarım saatte bir
-    (başlangıçtan 48 saat sonrasına kadar).
+Zamanlama (GitHub her 5 dakikada bir çalıştırır):
+  - Maç başladıktan 1 saat 40 dakika sonra (en erken bitiş) bakmaya başlar.
+  - Maç sürüyorsa 4. saate kadar her çalışmada (5 dk), sonra yarım saatte bir
+    (başlangıçtan 48 saat sonrasına kadar). Uzayan devre arası/uzatmalar fark etmez.
   - Maç ertelendiyse işaretlenir ve yarım saatte bir yeniden bakılır.
 Yazılan sonuçlar "sonuc_kaynak": "ESPN (otomatik)" ile işaretlenir; günlük görev
 ikinci bir kaynaktan doğrulayıp "dogrulandi": true yapar.
@@ -146,12 +146,36 @@ def bul(m, tarih):
 
 
 def zamani_geldi(baslangic):
+    """Maç en erken ~1 saat 45 dakikada biter (45 + 15 devre arası + 45).
+    O andan itibaren her çalışmada (5 dakikada bir) ESPN'e 'bitti mi' diye sorulur;
+    böylece uzayan devre arası, uzatma dakikaları ya da geç başlama fark etmez:
+    maç biter bitmez (en geç ~5 dakika içinde) sonuç yazılır.
+    4 saatten sonra (ertelenen/yarıda kalan maç) yarım saatte bir bakılır."""
     gecen = (SIMDI - baslangic).total_seconds() / 60
-    if gecen < 120 or gecen > 48 * 60:
+    if gecen < 100 or gecen > 48 * 60:
         return False
     if gecen < 240:
-        return True                      # 2-4 saat arası: her çalışmada (10 dk)
-    return SIMDI.minute % 30 < 10        # sonrası: yarım saatte bir
+        return True
+    return SIMDI.minute % 30 < 5
+
+
+def tahmini_bitis(ev):
+    """Maçın o anki durumuna göre tahmini bitiş saati (yalnızca kayıt için)."""
+    st = ev["status"]
+    ad = st["type"]["name"]
+    dk = (st.get("clock") or 0) / 60
+    p = st.get("period") or 0
+    if "HALFTIME" in ad:
+        kalan = 10 + 50                      # devre arasının kalanı + ikinci yarı ve uzatma dakikaları
+    elif p == 1:
+        kalan = max(45 - dk, 0) + 3 + 15 + 50
+    elif p == 2:
+        kalan = max(90 - dk, 0) + 5
+    elif p in (3, 4):
+        kalan = max(120 - dk, 0) + 3 + 15    # uzatmalar + olası penaltılar
+    else:
+        kalan = 110                          # henüz başlamadı / gecikti
+    return (SIMDI + timedelta(minutes=kalan)).strftime("%H:%M")
 
 
 def main():
@@ -181,7 +205,7 @@ def main():
                 print(f"{m['mac']}: ertelendi/iptal ({st['name']})")
                 continue
             if st.get("state") != "post" or not st.get("completed", True):
-                print(f"{m['mac']}: devam ediyor ({st['name']})")
+                print(f"{m['mac']}: devam ediyor ({st['name']}), tahmini bitiş {tahmini_bitis(ev)}")
                 continue
             sk = skorlar(ev)
             if not sk:
