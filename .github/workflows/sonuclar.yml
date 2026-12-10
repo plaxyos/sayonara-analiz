@@ -1,0 +1,55 @@
+# Bekleyen kuponların maç sonuçlarını 5 dakikada bir kontrol eder (sonuc.py).
+# Maç başladıktan 1 saat 40 dakika sonra bakmaya başlar, bitince hemen yazar; sonuç yazılınca siteyi yeniden yayınlar.
+name: Maç sonuçlarını kontrol et
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: sonuclar
+  cancel-in-progress: false
+
+jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Sonuçlara bak
+        id: k
+        run: |
+          set +e
+          python3 sonuc.py coupons.json
+          kod=$?
+          set -e
+          if [ "$kod" = "10" ]; then
+            echo "degisti=1" >> "$GITHUB_OUTPUT"
+          elif [ "$kod" != "0" ]; then
+            exit "$kod"
+          fi
+
+      - name: Kaydet ve siteyi yayınla
+        if: steps.k.outputs.degisti == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Maç sonuçları güncellendi (ESPN, otomatik)" -- coupons.json
+          for i in 1 2 3; do
+            if git pull -q --rebase && git push -q; then
+              gh workflow run yayinla.yml --ref main
+              exit 0
+            fi
+            git rebase --abort 2>/dev/null || true
+            sleep 10
+          done
+          echo "Kaydedilemedi; 5 dakika sonra tekrar denenecek."
+          exit 1
