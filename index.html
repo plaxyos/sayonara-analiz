@@ -148,7 +148,7 @@ td.date small{display:block;color:var(--mute);font-size:13px}
 .rc{display:inline-block;width:9px;height:12px;border-radius:2px;background:var(--loss);vertical-align:-1px}
 
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
-.gm{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:14px;margin-top:22px;align-items:start}
+.gm{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:14px;align-items:start}
 .gmc{overflow:hidden}
 .gmc>summary{list-style:none;cursor:pointer;padding:16px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px}
 .gmc>summary::-webkit-details-marker{display:none}
@@ -162,6 +162,55 @@ td.date small{display:block;color:var(--mute);font-size:13px}
 .gmc ul{margin:0 0 12px;padding-left:1.1em;display:grid;gap:6px;color:var(--mute)}
 .gmc .yorum{background:var(--panel2);border-left:3px solid var(--sakura);border-radius:8px;padding:10px 12px}
 .gmc .yorum span{display:block;font-size:12px;color:var(--sakura);font-weight:600;margin-bottom:4px;letter-spacing:.04em;text-transform:uppercase}
+.gmg{margin-top:22px;border-top:1px solid var(--line)}
+.gmg>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:16px 2px 0;font:700 20px Saira,sans-serif}
+.gmg>summary::-webkit-details-marker{display:none}
+.gmg>summary small{font:500 14px Inter,sans-serif;color:var(--mute)}
+.gmg>summary small::after{content:" ▸"}
+.gmg[open]>summary small::after{content:" ▾"}
+.gmg.k>summary span{color:var(--sakura)}
+.gmg .gm{margin-top:14px}
+.gpk{display:block;font-style:normal;font-size:13px;color:var(--blue2);font-weight:600;margin-top:3px}
+.fm{margin:4px 0 12px}
+.fm>b{display:block;font-size:14px}
+.fm-s{display:block;font-size:13px;color:var(--mute);margin:2px 0 6px}
+.fm ul{list-style:none;padding:0;margin:0;display:grid;gap:4px;color:var(--ink)}
+.fm li{font-size:13px}
+.fm li span{display:inline-block;min-width:2.6em;font-variant-numeric:tabular-nums;font-weight:600}
+.fm li small{color:var(--mute)}
+.fr{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:4px;font:700 11px Inter,sans-serif;font-style:normal;color:#fff;margin-right:6px;vertical-align:-3px}
+.fr.G{background:var(--win)}.fr.B{background:#6b7280}.fr.M{background:var(--loss)}
+.fm-none,.fm-src{font-size:12px;color:var(--mute);margin:4px 0 10px}
+.acct{min-height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--blue);background:rgba(47,98,224,.14);color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer;max-width:12em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.auth{width:min(420px,calc(100vw - 32px));background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:22px}
+.auth::backdrop{background:rgba(3,5,12,.75)}
+.auth h2{margin:0 0 14px;font-size:22px}
+.ax{position:absolute;right:10px;top:8px;margin:0}
+.ax button{background:none;border:0;color:var(--mute);font-size:26px;cursor:pointer;line-height:1}
+.atabs{display:flex;gap:8px;margin-bottom:14px}
+.atabs button{flex:1;min-height:40px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--mute);font:600 15px Inter,sans-serif;cursor:pointer}
+.atabs button[aria-pressed="true"]{background:var(--panel2);color:var(--ink);border-color:var(--blue)}
+#auth-f{display:grid;gap:12px}
+#auth-f label{display:grid;gap:5px;font-size:14px;color:var(--mute)}
+#auth-f input:not([type=checkbox]),.cm-f textarea{width:100%;box-sizing:border-box;min-height:44px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:16px Inter,sans-serif}
+#auth-f .ck{display:flex;gap:8px;align-items:flex-start;color:var(--ink)}
+#auth-f .ck input{flex:none;width:18px;height:18px;margin-top:2px;accent-color:var(--blue)}
+.kv{font-size:12px;color:var(--mute);margin:0;line-height:1.5}
+.aerr,.cm-err{color:var(--loss);font-size:14px;margin:0;min-height:1em}
+.aerr.ok{color:var(--win)}
+.cm{border-top:1px solid var(--line);margin-top:12px;padding-top:12px}
+.cm-h{font-size:12px;color:var(--mute);letter-spacing:.05em;text-transform:uppercase;font-weight:600}
+.cm-l{list-style:none!important;padding:0!important;margin:8px 0 10px!important;display:grid;gap:10px!important}
+.cm-l li{background:var(--panel2);border-radius:10px;padding:8px 10px;color:var(--ink)}
+.cm-l li div{display:flex;gap:8px;align-items:baseline;font-size:13px}
+.cm-l li div b{color:var(--blue2)}
+.cm-l li div small{color:var(--mute)}
+.cm-l li p{margin:4px 0 0;font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}
+.cm-x{margin-left:auto;background:none;border:0;color:var(--loss);font:600 12px Inter,sans-serif;cursor:pointer}
+.cm-e{color:var(--mute);font-size:14px;margin:6px 0 10px}
+.cm-f{display:grid;gap:8px}
+.cm-f textarea{min-height:70px;resize:vertical}
+.cm-f .btn{min-height:40px;justify-self:start}
 .gm-note{font-size:13px;color:var(--mute);margin-top:16px}
 .chip{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mute);font:500 15px Inter,sans-serif;cursor:pointer}
 .chip[aria-pressed="true"]{background:var(--panel2);color:var(--ink);border-color:var(--blue)}
@@ -237,6 +286,7 @@ footer .copy{margin-top:32px;padding-top:18px;border-top:1px solid var(--line);f
         <a href="#sss">Sorular</a>
         <span class="age">18+</span>
       </div>
+      <button class="acct" id="acct" type="button" hidden>Giriş yap</button>
     </nav>
     <div class="hgrid">
       <div>
@@ -262,8 +312,8 @@ footer .copy{margin-top:32px;padding-top:18px;border-top:1px solid var(--line);f
     <div class="wrap">
       <h2>Günün maçları</h2>
       <p class="sub" id="gm-sub"></p>
-      <div class="gm" id="gm"></div>
-      <p class="gm-note">Bu yorumlar kupon değildir. Sadece maç önü verilere dayanan görüşlerdir, hiçbir sonuç kesin değildir.</p>
+      <div id="gm"></div>
+      <p class="gm-note">Bu yorumlar kupon değildir. Sadece maç önü verilere dayanan görüşlerdir, hiçbir sonuç kesin değildir. Üye yorumları yazanlara aittir.</p>
     </div>
   </section>
 
@@ -335,6 +385,25 @@ footer .copy{margin-top:32px;padding-top:18px;border-top:1px solid var(--line);f
   </section>
 </main>
 
+<dialog id="auth" class="auth" aria-labelledby="auth-h">
+  <form method="dialog" class="ax"><button aria-label="Kapat">×</button></form>
+  <h2 id="auth-h">Hoş geldin</h2>
+  <div class="atabs" role="tablist">
+    <button type="button" data-t="in" aria-pressed="true">Giriş yap</button>
+    <button type="button" data-t="up" aria-pressed="false">Üye ol</button>
+  </div>
+  <form id="auth-f" novalidate>
+    <label data-up hidden>Kullanıcı adı<input name="u" maxlength="20" autocomplete="nickname" placeholder="3-20 harf, rakam ya da _"></label>
+    <label>E-posta<input name="e" type="email" autocomplete="email" required></label>
+    <label>Şifre<input name="p" type="password" minlength="6" autocomplete="current-password" required></label>
+    <label class="ck" data-up hidden><input type="checkbox" name="age"> 18 yaşından büyüğüm.</label>
+    <label class="ck" data-up hidden><input type="checkbox" name="kvkk"> Aşağıdaki aydınlatma metnini okudum, kabul ediyorum.</label>
+    <p class="kv" data-up hidden><b>Aydınlatma metni (KVKK):</b> Üye olurken verdiğin e-posta adresi ve kullanıcı adı, yalnızca giriş yapabilmen ve yorumlarının gösterilmesi için Supabase altyapısında saklanır. Yorumlarda sadece kullanıcı adın görünür, e-posta adresin kimseye gösterilmez ve üçüncü kişilerle paylaşılmaz. Hesabının ve yorumlarının silinmesini istemek için sayonaranaliz@gmail.com adresine yazabilirsin.</p>
+    <p class="aerr" role="alert"></p>
+    <button class="btn" type="submit" id="auth-go">Giriş yap</button>
+  </form>
+</dialog>
+
 <footer>
   <div class="wrap fgrid">
     <div class="legal">
@@ -362,6 +431,7 @@ footer .copy{margin-top:32px;padding-top:18px;border-top:1px solid var(--line);f
   <div class="wrap copy">© 2026 Sayonara Analiz · Sorumlu oyna.</div>
 </footer>
 
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js"></script>
 <script>
 {
 /* Sosyal medya: kullanıcı adını yaz, boş bırakılan görünmez. */
@@ -436,7 +506,7 @@ const SLUG = {"şampiyonlar ligi": "uefa.champions", "avrupa ligi": "uefa.europa
   "serie a": "ita.1", "bundesliga": "ger.1", "ligue 1": "fra.1", "süper lig": "tur.1", "eredivisie": "ned.1", "liga portugal": "por.1"};
 const ALL_SLUGS = ["uefa.champions", "uefa.europa", "uefa.europa.conf", "tur.1", "eng.1", "esp.1", "ita.1", "ger.1", "fra.1", "esp.2", "ned.1", "por.1"];
 const STOP = new Set(["fc", "cf", "vfb", "sc", "ac", "as", "cd", "ud", "sd", "rc", "club", "de", "afc", "sk", "fk", "bk", "sv", "rcd", "ca"]);
-const ALIAS = {munih: "munich", inter: "internazionale", milano: "milan", bodo: "bodo", sporting: "sporting"};
+const ALIAS = {munih: "munich", rennes: "rennais", marsilya: "marseille", lizbon: "lisbon", inter: "internazionale", milano: "milan", bodo: "bodo", sporting: "sporting"};
 const toks = s => String(s).toLocaleLowerCase("tr").replace(/ı/g, "i").normalize("NFD").replace(/[̀-ͯ]/g, "")
   .replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter(w => w.length > 2 && !STOP.has(w)).map(w => ALIAS[w] || w);
 const same = (a, b) => { const x = toks(a), y = toks(b); return x.some(p => y.some(q => p.startsWith(q) || q.startsWith(p))); };
@@ -656,29 +726,205 @@ const srcLinks = (kaynak, mac) => {
   return (a || g) ? `<div class="srcs">${a}${g}</div>` : "";
 };
 
-const renderGunun = g => {
-  if (!g || !Array.isArray(g.maclar) || !g.maclar.length) return;
-  document.getElementById("gm-sub").textContent = `${dstr(g.tarih)}${g.baslik ? " · " + g.baslik : ""}. Maça dokun, verileri ve yorumumuzu gör.`;
-  const gm = document.getElementById("gm");
-  gm.innerHTML = g.maclar.map((m, i) => {
-    const src = srcLinks(m.kaynak, m.mac);
-    return `<details class="card gmc"><summary><span><b><i class="ld" data-dot="${i}" hidden></i>${esc(m.mac)}</b><small data-sub="${i}">${esc(m.lig || "")}</small></span><span class="t">${esc(m.saat || "")}</span></summary>
-      <div class="body"><div class="evs" data-ev="${i}" hidden></div><ul>${(m.notlar || []).map(n => `<li>${esc(n)}</li>`).join("")}</ul>${m.yorum ? `<div class="yorum"><span>Bizim yorum</span>${esc(m.yorum)}</div>` : ""}${src}</div></details>`;
-  }).join("");
-  document.getElementById("maclar").hidden = false;
-  startLive({tarih: g.tarih, maclar: g.maclar}, gm, null);
+/* Günün maçları: bugünün maçları ESPN'den otomatik gelir, lig lig gruplanır.
+   coupons.json'daki gunun_maclari notları/yorumları (bugünün ise) aynı maça eklenir. */
+const GROUPS = [["uefa.champions", "Şampiyonlar Ligi"], ["uefa.europa", "Avrupa Ligi"], ["uefa.europa.conf", "Konferans Ligi"], ["tur.1", "Süper Lig"],
+  ["eng.1", "Premier Lig"], ["esp.1", "La Liga"], ["ita.1", "Serie A"], ["ger.1", "Bundesliga"], ["fra.1", "Ligue 1"]];
+const trDay = t => new Intl.DateTimeFormat("en-CA", {timeZone: "Europe/Istanbul"}).format(t);
+const trTime = t => new Intl.DateTimeFormat("tr-TR", {timeZone: "Europe/Istanbul", hour: "2-digit", minute: "2-digit"}).format(t);
+const sideOf = (ev, w) => ev.competitions?.[0]?.competitors?.find(t => t.homeAway === w);
+const pairMatch = (mac, ev) => { const [hn, an] = String(mac).split(/\s*[–-]\s*/), H = sideOf(ev, "home"), A = sideOf(ev, "away");
+  return H && A && same(hn, H.team.displayName) && same(an, A.team.displayName); };
+
+/* Bir takımın son 5 maçı (ESPN takım fikstürü, sadece oynanmış maçlar) */
+const FORM = {};
+const lastFive = id => FORM[id] || (FORM[id] = fetch(`https://site.web.api.espn.com/apis/site/v2/sports/soccer/all/teams/${id}/schedule`)
+  .then(r => r.ok ? r.json() : {}).then(d => (d.events || []).filter(e => e.competitions?.[0]?.status?.type?.state === "post")
+    .filter(e => Date.now() - Date.parse(e.date) < 60 * 864e5).sort((a, b) => Date.parse(b.date) - Date.parse(a.date)).slice(0, 5).map(e => {
+      const c = e.competitions[0].competitors, me = c.find(t => t.team.id === String(id)), op = c.find(t => t !== me);
+      const sc = t => +(typeof t.score === "object" ? t.score?.value ?? t.score?.displayValue : t.score) || 0;
+      const g = sc(me), y = sc(op);
+      return {r: g > y ? "G" : g < y ? "M" : "B", g, y, op: op.team.displayName, ev: me.homeAway === "home", d: e.date};
+    })).catch(() => []));
+const formHtml = (name, list) => {
+  if (!list.length) return `<p class="fm-none">${esc(name)}: son 60 günde maç verisi bulunamadı.</p>`;
+  const at = list.reduce((s, x) => s + x.g, 0), ye = list.reduce((s, x) => s + x.y, 0);
+  const w = list.filter(x => x.r === "G").length, dr = list.filter(x => x.r === "B").length, l = list.filter(x => x.r === "M").length;
+  return `<div class="fm"><b>${esc(name)}</b><span class="fm-s">Son ${list.length} maç: ${w}G ${dr}B ${l}M · ${at} attı, ${ye} yedi</span>
+    ${list.length < 5 ? `<span class="fm-s">Kaynakta bu takımın bazı lig maçları eksik olabilir.</span>` : ""}<ul>${list.map(x => `<li><i class="fr ${x.r}">${x.r}</i><span>${x.g}-${x.y}</span> ${esc(x.op)} <small>${x.ev ? "iç saha" : "deplasman"} · ${esc(dstr(trDay(new Date(x.d))))}</small></li>`).join("")}</ul></div>`;
 };
 
+const renderGunun = async (g, kuponlar) => {
+  const today = trDay(new Date()), ymd = today.replace(/-/g, "");
+  const notes = g && g.tarih === today && Array.isArray(g.maclar) ? g.maclar : [];
+  const kmac = (kuponlar || []).filter(k => k.tarih === today).flatMap(k => k.maclar.map(m => ({...m, saat: m.saat || k.saat})));
+  const boards = await Promise.all(GROUPS.map(([s]) =>
+    fetch(`https://site.web.api.espn.com/apis/site/v2/sports/soccer/${s}/scoreboard?dates=${ymd}`).then(r => r.ok ? r.json() : {}).catch(() => ({}))));
+  const all = [], groups = [];
+  const add = (m, ev) => { const n = notes.find(x => ev ? pairMatch(x.mac, ev) : same(x.mac, m.mac)) || {};
+    all.push({...n, ...m, ev}); return all.length - 1; };
+  const evsAll = boards.flatMap(b => b.events || []);
+  if (kmac.length) groups.push({t: "Günün kuponundaki maçlar", k: true, ids: kmac.map(m => add(m, evsAll.find(e => pairMatch(m.mac, e))))});
+  GROUPS.forEach(([slug, name], gi) => {
+    const evs = (boards[gi].events || []).filter(e => trDay(new Date(e.date)) === today && !kmac.some(m => pairMatch(m.mac, e)))
+      .sort((a, b) => Date.parse(a.date) - Date.parse(b.date));
+    if (evs.length) groups.push({t: name, ids: evs.map(e => add({mac: `${sideOf(e, "home").team.displayName} – ${sideOf(e, "away").team.displayName}`,
+      lig: name, saat: trTime(new Date(e.date))}, e))});
+  });
+  if (!all.length && notes.length) groups.push({t: g.baslik || "Öne çıkanlar", ids: notes.map(m => add(m, null))});
+  const sec = document.getElementById("maclar"), gm = document.getElementById("gm");
+  document.getElementById("gm-sub").textContent = all.length
+    ? `${dstr(today)} · ${all.length} maç. Maça dokun, iki takımın son 5 maçını gör.`
+    : `${dstr(today)} · Bugün takip ettiğimiz liglerde maç yok.`;
+  const card = i => { const m = all[i], src = srcLinks(m.kaynak, m.mac);
+    return `<details class="card gmc" data-i="${i}"><summary><span><b><i class="ld" data-dot="${i}" hidden></i>${esc(m.mac)}</b><small data-sub="${i}">${esc(m.lig || "")}</small>${m.tahmin ? `<em class="gpk">${esc(m.tahmin)}${m.oran ? " · " + fo(m.oran) : ""}</em>` : ""}</span><span class="t">${esc(m.saat || "")}</span></summary>
+      <div class="body"><div class="evs" data-ev="${i}" hidden></div>${(m.notlar || []).length ? `<ul>${m.notlar.map(n => `<li>${esc(n)}</li>`).join("")}</ul>` : ""}${m.yorum ? `<div class="yorum"><span>Bizim yorum</span>${esc(m.yorum)}</div>` : ""}<div class="fms" data-form></div>${src}<div class="cm" data-cm="${esc(cmKey(m, today))}"></div></div></details>`; };
+  gm.innerHTML = groups.map((G, n) => `<details class="gmg${G.k ? " k" : ""}"${n < (groups[0].k ? 2 : 1) ? " open" : ""}><summary><span>${esc(G.t)}</span><small>${G.ids.length} maç</small></summary>
+    <div class="gm">${G.ids.map(card).join("")}</div></details>`).join("");
+  gm.querySelectorAll(".gmc").forEach(d => d.addEventListener("toggle", () => { const c = d.querySelector(".cm"); if (d.open && c && !c.dataset.loaded) loadCm(c); }));
+  gm.querySelectorAll(".gmc").forEach(d => d.addEventListener("toggle", async () => {
+    const box = d.querySelector("[data-form]");
+    if (!d.open || box.dataset.done) return;
+    box.dataset.done = 1;
+    const m = all[+d.dataset.i], ev = m.ev;
+    if (!ev) return;
+    box.innerHTML = `<p class="fm-none">Son maçlar yükleniyor…</p>`;
+    const H = sideOf(ev, "home"), A = sideOf(ev, "away");
+    const [fh, fa] = await Promise.all([lastFive(H.team.id), lastFive(A.team.id)]);
+    box.innerHTML = formHtml(H.team.displayName, fh) + formHtml(A.team.displayName, fa) + `<p class="fm-src">Veri: ESPN</p>`;
+  }));
+  sec.hidden = false;
+  if (all.length) startLive({tarih: today, maclar: all}, gm, null);
+};
+
+/* Üyelik ve maç yorumları (Supabase). Anahtar herkese açık "anon" anahtarıdır; yetkiler veritabanı kurallarıyla korunur. */
+const SB_URL = "https://oxtlqpepycebmjlsjmsr.supabase.co";
+const SB_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im94dGxxcGVweWNlYm1qbHNqbXNyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY4NjI1OTgsImV4cCI6MjExMjQzODU5OH0.lWMQLCWr0U8hIzp-6WV7wQAW0_4ntvCIyQhi5xk1Y_Q";
+const sb = window.supabase ? window.supabase.createClient(SB_URL, SB_KEY) : null;
+const LINK = /(https?:\/\/|www\.|\.(com|net|org|io|me|tv|xyz|bet|co|tr)\b|t\.me|telegram|whatsapp|wa\.me|bit\.ly)/i;
+let ME = null;
+const cmKey = (m, day) => m.ev ? "espn:" + m.ev.id : (day + "|" + m.mac).toLocaleLowerCase("tr");
+const tstr = t => new Intl.DateTimeFormat("tr-TR", {timeZone: "Europe/Istanbul", day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit"}).format(new Date(t));
+const acct = document.getElementById("acct"), dlg = document.getElementById("auth"), af = document.getElementById("auth-f");
+const aerr = af.querySelector(".aerr");
+let mode = "in";
+
+const renderCm = box => {
+  const list = box._list || [];
+  box.innerHTML = `<b class="cm-h">Üye yorumları (${list.length})</b>` +
+    (list.length ? `<ul class="cm-l">${list.map(c => `<li><div><b>@${esc(c.username || "üye")}</b><small>${esc(tstr(c.created_at))}</small>${ME && (ME.admin || ME.id === c.user_id) ? `<button class="cm-x" type="button" data-del="${c.id}">Sil</button>` : ""}</div><p>${esc(c.body)}</p></li>`).join("")}</ul>` : `<p class="cm-e">Henüz yorum yok. İlk yorumu sen yaz.</p>`) +
+    (ME ? `<form class="cm-f"><textarea maxlength="500" required placeholder="Maç hakkında yorumun (link ve reklam yazılamaz)"></textarea><button class="btn" type="submit">Gönder</button><p class="cm-err" role="alert"></p></form>`
+        : `<button class="chip cm-login" type="button">Yorum yazmak için giriş yap / üye ol</button>`);
+};
+const loadCm = async box => {
+  if (!sb) return;
+  box.dataset.loaded = 1;
+  box.innerHTML = `<p class="cm-e">Yorumlar yükleniyor…</p>`;
+  const {data} = await sb.from("comments").select("id,user_id,username,body,created_at").eq("match_key", box.dataset.cm).order("created_at").limit(200);
+  box._list = data || [];
+  renderCm(box);
+};
+const refreshMe = async () => {
+  const {data: {session}} = await sb.auth.getSession();
+  if (!session) ME = null;
+  else {
+    const id = session.user.id;
+    const [p, a] = await Promise.all([sb.from("profiles").select("username").eq("id", id).maybeSingle(),
+      sb.from("admins").select("user_id").eq("user_id", id).maybeSingle()]);
+    ME = {id, username: p.data?.username || session.user.user_metadata?.username || "üye", admin: !!a.data};
+  }
+  acct.textContent = ME ? "@" + ME.username : "Giriş yap / Üye ol";
+  acct.hidden = false;
+  document.querySelectorAll(".cm[data-loaded]").forEach(renderCm);
+};
+const setMode = m => {
+  mode = m;
+  dlg.querySelectorAll(".atabs button").forEach(b => b.setAttribute("aria-pressed", b.dataset.t === m ? "true" : "false"));
+  af.querySelectorAll("[data-up]").forEach(x => x.hidden = m !== "up");
+  af.p.autocomplete = m === "up" ? "new-password" : "current-password";
+  document.getElementById("auth-go").textContent = m === "up" ? "Üye ol" : "Giriş yap";
+  aerr.textContent = ""; aerr.className = "aerr";
+};
+const openAuth = m => { setMode(m || "in"); dlg.showModal(); };
+const trErr = e => {
+  const t = String(e?.message || e || "");
+  if (/already registered|already been registered/i.test(t)) return "Bu e-posta ile zaten üye olunmuş. Giriş yap.";
+  if (/invalid login/i.test(t)) return "E-posta ya da şifre yanlış.";
+  if (/not confirmed/i.test(t)) return "Önce e-postana gelen onay bağlantısına tıklamalısın.";
+  if (/password/i.test(t) && /6|least/i.test(t)) return "Şifre en az 6 karakter olmalı.";
+  if (/rate limit|too many/i.test(t)) return "Çok fazla deneme yapıldı. Biraz sonra tekrar dene.";
+  if (/database error|duplicate|username/i.test(t)) return "Bu kullanıcı adı alınmış olabilir. Başka bir ad dene.";
+  return "Bir sorun oldu. Biraz sonra tekrar dene.";
+};
+
+if (sb) {
+  sb.auth.onAuthStateChange(() => setTimeout(refreshMe, 0));
+  refreshMe();
+  acct.addEventListener("click", async () => {
+    if (!ME) return openAuth("in");
+    if (confirm(`@${ME.username} olarak giriş yaptın. Çıkış yapılsın mı?`)) await sb.auth.signOut();
+  });
+  dlg.querySelectorAll(".atabs button").forEach(b => b.addEventListener("click", () => setMode(b.dataset.t)));
+  af.addEventListener("submit", async ev => {
+    ev.preventDefault();
+    const e = af.e.value.trim(), p = af.p.value, u = af.u.value.trim();
+    aerr.className = "aerr";
+    if (!/^\S+@\S+\.\S+$/.test(e)) return aerr.textContent = "Geçerli bir e-posta yaz.";
+    if (p.length < 6) return aerr.textContent = "Şifre en az 6 karakter olmalı.";
+    const go = document.getElementById("auth-go"); go.disabled = true;
+    try {
+      if (mode === "up") {
+        if (!/^[A-Za-z0-9_çğıöşüÇĞİÖŞÜ]{3,20}$/.test(u)) return aerr.textContent = "Kullanıcı adı 3-20 karakter olmalı; harf, rakam ya da _ kullan.";
+        if (!af.age.checked) return aerr.textContent = "Üye olmak için 18 yaşından büyük olmalısın.";
+        if (!af.kvkk.checked) return aerr.textContent = "Aydınlatma metnini onaylaman gerekiyor.";
+        const {data: taken} = await sb.from("profiles").select("id").ilike("username", u.replace(/_/g, "\_")).limit(1);
+        if (taken && taken.length) return aerr.textContent = "Bu kullanıcı adı alınmış. Başka bir ad dene.";
+        const {data, error} = await sb.auth.signUp({email: e, password: p, options: {data: {username: u}, emailRedirectTo: location.origin + location.pathname}});
+        if (error) return aerr.textContent = trErr(error);
+        if (data.session) { dlg.close(); af.reset(); }
+        else { aerr.className = "aerr ok"; aerr.textContent = "Neredeyse bitti! E-postana gelen onay bağlantısına tıkla, sonra giriş yap."; }
+      } else {
+        const {error} = await sb.auth.signInWithPassword({email: e, password: p});
+        if (error) return aerr.textContent = trErr(error);
+        dlg.close(); af.reset();
+      }
+    } finally { go.disabled = false; }
+  });
+  document.getElementById("gm").addEventListener("click", async ev => {
+    if (ev.target.closest(".cm-login")) return openAuth("in");
+    const del = ev.target.closest("[data-del]");
+    if (del && confirm("Bu yorum silinsin mi?")) {
+      const box = del.closest(".cm");
+      const {error} = await sb.from("comments").delete().eq("id", +del.dataset.del);
+      if (error) alert("Silinemedi."); else loadCm(box);
+    }
+  });
+  document.getElementById("gm").addEventListener("submit", async ev => {
+    const form = ev.target.closest(".cm-f"); if (!form) return;
+    ev.preventDefault();
+    const box = form.closest(".cm"), ta = form.querySelector("textarea"), er = form.querySelector(".cm-err"), body = ta.value.trim();
+    if (!body) return;
+    if (LINK.test(body)) return er.textContent = "Yorumlarda link, site adı ya da Telegram/WhatsApp yönlendirmesi olamaz.";
+    form.querySelector("button").disabled = true;
+    const {error} = await sb.from("comments").insert({match_key: box.dataset.cm, body});
+    form.querySelector("button").disabled = false;
+    if (error) return er.textContent = /hızlı/.test(error.message) ? "Çok hızlı yorum yazıyorsun. 20 saniye bekle." : /row-level|policy/i.test(error.message) ? "Yorumlarda link ya da yönlendirme olamaz." : "Yorum gönderilemedi. Tekrar dene.";
+    loadCm(box);
+  });
+}
+
+let GM = {};
 fetch("coupons.json", {cache: "no-store"})
   .then(r => r.ok ? r.json() : Promise.reject())
   .then(d => {
-    try { renderGunun(d.gunun_maclari); } catch (e) {}
+    GM = d;
     ALL = (Array.isArray(d.kuponlar) ? d.kuponlar : [])
       .filter(k => k && Array.isArray(k.maclar) && k.maclar.length)
       .sort((a, b) => String(b.tarih).localeCompare(String(a.tarih)));
   })
   .catch(() => {})
   .finally(() => {
+    renderGunun(GM.gunun_maclari, GM.kuponlar).catch(() => {});
     renderStats(); renderRows("hepsi");
     if (ALL.length) showTicket(ALL[0]); else embedLatestPost();
   });

@@ -1,6 +1,49 @@
 {
   "kuponlar": [
     {
+      "tarih": "2026-12-10",
+      "saat": "20:45",
+      "maclar": [
+        {
+          "mac": "Rennes – Dinamo Zagreb",
+          "lig": "Avrupa Ligi",
+          "tahmin": "2,5 Üst & KG Var",
+          "oran": 1.59,
+          "saat": "20:45"
+        },
+        {
+          "mac": "Sint-Truiden – Ajax",
+          "lig": "Konferans Ligi",
+          "tahmin": "2,5 Üst & KG Var",
+          "oran": 1.58,
+          "saat": "23:00"
+        },
+        {
+          "mac": "Lyon – Union Saint-Gilloise",
+          "lig": "Avrupa Ligi",
+          "tahmin": "KG Var",
+          "oran": 1.47,
+          "saat": "23:00"
+        }
+      ],
+      "sonuc": "bekliyor",
+      "kaynak": "https://x.com/sayonaranaliz/status/2130947159348658239"
+    },
+    {
+      "tarih": "2026-12-10",
+      "saat": "20:45",
+      "maclar": [
+        {
+          "mac": "Freiburg – Panathinaikos",
+          "lig": "Konferans Ligi",
+          "tahmin": "MS 1 & 1,5 Üst",
+          "oran": 1.95
+        }
+      ],
+      "sonuc": "bekliyor",
+      "kaynak": "https://x.com/sayonaranaliz/status/2130949976725610803"
+    },
+    {
       "tarih": "2026-12-09",
       "saat": "23:00",
       "maclar": [
