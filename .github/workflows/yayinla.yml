@@ -28,10 +28,10 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
       - id: pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Son gönderileri bul
         run: bash guncelle.sh
@@ -68,9 +68,9 @@ jobs:
             git pull -q --rebase && git push -q || echo "Kaydedilemedi; bir sonraki çalışmada tekrar denenecek."
           fi
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
 
       - id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
