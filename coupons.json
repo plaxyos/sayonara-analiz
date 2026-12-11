@@ -400,67 +400,68 @@
     }
   ],
   "gunun_maclari": {
-    "tarih": "2026-12-10",
-    "baslik": "Avrupa Ligi ve Konferans Ligi · Lig aşaması",
+    "tarih": "2026-12-11",
+    "baslik": "Bundesliga · Serie A · Ligue 1 · La Liga",
     "maclar": [
       {
-        "saat": "20:45",
-        "mac": "Trabzonspor – Jablonec",
-        "lig": "Konferans Ligi",
+        "saat": "22:30",
+        "mac": "Hamburg – Schalke 04",
+        "lig": "Bundesliga",
         "notlar": [
-          "Trabzonspor son 5 maç: Alanyaspor 2-0 (G, dep.), Eyüpspor 1-0 (G), CSKA Sofia 2-1 (G, dep.), Göztepe 1-0 (G, dep.), Çorum FK 3-0 (G). 5 maçta 9 gol attı, 1 gol yedi.",
-          "Jablonec için yalnızca 2 güncel sonuç bulundu: Riga 1-1 (B, dep.), Lugano 2-0 (G).",
-          "Trabzonspor bu maçta 5 maçlık galibiyet serisiyle ve iç sahada oynuyor."
+          "Hamburg son 5 maçta 6 attı, 9 yedi (G2 B1 M2); son maçta Union Berlin'i deplasmanda 2-1 yendi.",
+          "Schalke son 5 maçta 2 gol attı, 13 yedi; son maçlarda Paderborn'a 1-8, Dortmund'a 0-1 yenildi.",
+          "Schalke son 5 maçın 4'ünde gol atamadı ya da tek gol attı.",
+          "Kaynak: ESPN takım sonuç sayfaları."
         ],
-        "yorum": "Trabzonspor 5 maçta sadece 1 gol yedi ve hepsini kazandı; ev sahibi tarafı mantıklı görünüyor. Jablonec verisi sınırlı olduğu için yorum temkinli.",
+        "yorum": "Hamburg'un son maçtaki galibiyeti ve Schalke'nin savunmada yediği 13 gol ev sahibini bir adım öne çıkarıyor; Schalke'nin hücum üretimi çok düşük. Ev sahibi lehine eğilim var, ancak Hamburg'un da son 5 maçın 3'ünde gol atamadığı unutulmamalı.",
         "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/997",
-          "https://www.espn.com/soccer/team/results/_/id/7922"
+          "https://www.espn.com/soccer/team/results/_/id/127",
+          "https://www.espn.com/soccer/team/results/_/id/133"
+        ]
+      },
+      {
+        "saat": "22:45",
+        "mac": "Udinese – Frosinone",
+        "lig": "Serie A",
+        "notlar": [
+          "Udinese son 5 maçta 5 attı, 12 yedi; son maçta Juventus'a 0-4 kaybetti.",
+          "Frosinone son 5 maçta 10 attı, 10 yedi; son maçta Inter ile 4-4 berabere kaldı, ondan önce Parma'yı 3-0 yendi.",
+          "Frosinone'nin son 5 maçında 4 maçta gol bulması, Udinese'nin ise 12 gol yemesi gollü bir maça işaret ediyor."
+        ],
+        "yorum": "İki takımın da savunması zayıf (Udinese 12, Frosinone 10 yedi); Frosinone'nin hücumu daha formda. Net taraf yok, gol beklentisi yüksek görünüyor.",
+        "kaynak": [
+          "https://www.espn.com/soccer/team/results/_/id/118",
+          "https://www.espn.com/soccer/team/results/_/id/4057"
+        ]
+      },
+      {
+        "saat": "22:45",
+        "mac": "Auxerre – Toulouse",
+        "lig": "Ligue 1",
+        "notlar": [
+          "Auxerre son 5 maçta 3 attı, 10 yedi (G0 B2 M3); son maçta Lille ile 1-1 berabere kaldı.",
+          "Toulouse son 5 maçta 7 attı, 8 yedi (G2 B1 M2); son maçta PSG'ye 0-2 yenildi, öncesinde Rennes'i 3-2 geçti.",
+          "Auxerre'in hücumu zayıf; 5 maçın 2'sinde gol atamadı."
+        ],
+        "yorum": "Toulouse'un hücum üretimi (7 gol) Auxerre'in (3 gol) belirgin üzerinde; deplasman takımı hafif önde görünüyor ama net taraf yok, Auxerre ev sahibi olarak son iki maçta puan aldı.",
+        "kaynak": [
+          "https://www.espn.com/soccer/team/results/_/id/172",
+          "https://www.espn.com/soccer/team/results/_/id/179"
         ]
       },
       {
         "saat": "23:00",
-        "mac": "Bayer Leverkusen – Beşiktaş",
-        "lig": "Avrupa Ligi",
+        "mac": "Elche – Sevilla",
+        "lig": "La Liga",
         "notlar": [
-          "Leverkusen son 5 maç: Paderborn 4-0 (G), Dinamo Zagreb 2-0 (G), Dortmund 2-1 (G, dep.), RB Leipzig 4-5 (M, kupa), Mönchengladbach 3-1 (G). 15 gol attı, 7 yedi.",
-          "Beşiktaş son 5 maç: Gençlerbirliği 3-0 (G), Konyaspor 4-2 (G, dep.), Hapoel Be'er Sheva 2-1 (G), Galatasaray 1-1 (B), Samsunspor 6-2 (G). 16 gol attı, 6 yedi.",
-          "İki takımın son 5 maçında da toplam 22'şer gol oldu (Leverkusen 15 attı 7 yedi, Beşiktaş 16 attı 6 yedi)."
+          "Elche son 5 maçta 3 attı, 9 yedi (G0 B1 M4); son maçta Osasuna'ya 0-2 yenildi.",
+          "Sevilla son 5 maçta 12 attı, 7 yedi; son iki maçta Real Sociedad'ı 4-2, Málaga'yı 6-1 yendi.",
+          "Elche son 5 maçın 3'ünde gol atamadı."
         ],
-        "yorum": "İki takım da hücumda formda ve savunmalarda gol veriyor; bol gollü bir maç beklenebilir. Ev sahibi avantajına rağmen net taraf yok.",
+        "yorum": "Sevilla'nın son iki maçta 10 gol bulması ve Elche'nin 5 maçta tek galibiyetinin olmaması deplasman takımını öne çıkarıyor; Sevilla lehine eğilim var.",
         "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/131",
-          "https://www.espn.com/soccer/team/results/_/id/1895"
-        ]
-      },
-      {
-        "saat": "23:00",
-        "mac": "AC Milan – Sunderland",
-        "lig": "Avrupa Ligi",
-        "notlar": [
-          "Milan son 5 maç: Genoa 2-1 (G, dep.), Frosinone 5-1 (G), Olympiacos 4-2 (G, dep.), Cagliari 1-0 (G, dep.), Parma 1-0 (G). 13 gol attı, 4 yedi.",
-          "Sunderland son 5 maç: Aston Villa 0-0 (B, dep.), Jagiellonia 1-1 (B), Tottenham 0-2 (M), Liverpool 1-2 (M, dep.), Newcastle 1-0 (G, dep.). 3 gol attı, 5 yedi.",
-          "Milan 5 maçlık galibiyet serisinde; Sunderland son 5 maçta yalnızca 1 galibiyet aldı."
-        ],
-        "yorum": "Milan formda ve iç sahada, Sunderland'in hücumu zayıf (5 maçta 3 gol); ev sahibi tarafı mantıklı. Milan'ın son iki maçı 1-0 bittiği için çok gollü bir maç garanti değil.",
-        "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/103",
-          "https://www.espn.com/soccer/team/results/_/id/366"
-        ]
-      },
-      {
-        "saat": "23:00",
-        "mac": "Brighton – Monaco",
-        "lig": "Konferans Ligi",
-        "notlar": [
-          "Brighton son 5 maç: Hull City 0-2 (M, dep.), Craiova 4-0 (G), Newcastle 0-1 (M), Bournemouth 0-0 (B, dep.), Nottingham Forest 0-0 (B, dep.). 4 gol attı, 3 yedi.",
-          "Monaco son 5 maç: Le Mans 1-1 (B, dep.), Auxerre 1-1 (B), Hearts 3-2 (G, dep.), Lyon 3-1 (G), Angers 2-1 (G). 10 gol attı, 6 yedi.",
-          "Brighton son 5 maçın 4'ünde gol atamadı; Monaco son 3 maçını kazandı."
-        ],
-        "yorum": "Monaco daha formda; Brighton son 2 maçta gol atamadı ama iç sahada. Net taraf yok; düşük/orta skorlu bir maç beklenebilir.",
-        "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/331",
-          "https://www.espn.com/soccer/team/results/_/id/174"
+          "https://www.espn.com/soccer/team/results/_/id/3751",
+          "https://www.espn.com/soccer/team/results/_/id/243"
         ]
       }
     ]
