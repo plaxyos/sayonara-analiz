@@ -1,0 +1,69 @@
+{
+  "maclar": [
+    {
+      "tarih": "2026-12-11",
+      "saat": "23:00",
+      "mac": "Elche – Sevilla",
+      "lig": "La Liga",
+      "notlar": [
+        "Elche son 5 maçta 3 attı, 9 yedi (G0 B1 M4); son maçta Osasuna'ya 0-2 yenildi.",
+        "Sevilla son 5 maçta 12 attı, 7 yedi; son iki maçta Real Sociedad'ı 4-2, Málaga'yı 6-1 yendi.",
+        "Elche son 5 maçın 3'ünde gol atamadı."
+      ],
+      "yorum": "Sevilla'nın son iki maçta 10 gol bulması ve Elche'nin 5 maçta tek galibiyetinin olmaması deplasman takımını öne çıkarıyor; Sevilla lehine eğilim var.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/3751",
+        "https://www.espn.com/soccer/team/results/_/id/243"
+      ]
+    },
+    {
+      "tarih": "2026-12-11",
+      "saat": "22:45",
+      "mac": "Udinese – Frosinone",
+      "lig": "Serie A",
+      "notlar": [
+        "Udinese son 5 maçta 5 attı, 12 yedi; son maçta Juventus'a 0-4 kaybetti.",
+        "Frosinone son 5 maçta 10 attı, 10 yedi; son maçta Inter ile 4-4 berabere kaldı, ondan önce Parma'yı 3-0 yendi.",
+        "Frosinone'nin son 5 maçında 4 maçta gol bulması, Udinese'nin ise 12 gol yemesi gollü bir maça işaret ediyor."
+      ],
+      "yorum": "İki takımın da savunması zayıf (Udinese 12, Frosinone 10 yedi); Frosinone'nin hücumu daha formda. Net taraf yok, gol beklentisi yüksek görünüyor.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/118",
+        "https://www.espn.com/soccer/team/results/_/id/4057"
+      ]
+    },
+    {
+      "tarih": "2026-12-11",
+      "saat": "22:45",
+      "mac": "Auxerre – Toulouse",
+      "lig": "Ligue 1",
+      "notlar": [
+        "Auxerre son 5 maçta 3 attı, 10 yedi (G0 B2 M3); son maçta Lille ile 1-1 berabere kaldı.",
+        "Toulouse son 5 maçta 7 attı, 8 yedi (G2 B1 M2); son maçta PSG'ye 0-2 yenildi, öncesinde Rennes'i 3-2 geçti.",
+        "Auxerre'in hücumu zayıf; 5 maçın 2'sinde gol atamadı."
+      ],
+      "yorum": "Toulouse'un hücum üretimi (7 gol) Auxerre'in (3 gol) belirgin üzerinde; deplasman takımı hafif önde görünüyor ama net taraf yok, Auxerre ev sahibi olarak son iki maçta puan aldı.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/172",
+        "https://www.espn.com/soccer/team/results/_/id/179"
+      ]
+    },
+    {
+      "tarih": "2026-12-11",
+      "saat": "22:30",
+      "mac": "Hamburg – Schalke 04",
+      "lig": "Bundesliga",
+      "notlar": [
+        "Hamburg son 5 maçta 6 attı, 9 yedi (G2 B1 M2); son maçta Union Berlin'i deplasmanda 2-1 yendi.",
+        "Schalke son 5 maçta 2 gol attı, 13 yedi; son maçlarda Paderborn'a 1-8, Dortmund'a 0-1 yenildi.",
+        "Schalke son 5 maçın 4'ünde gol atamadı ya da tek gol attı.",
+        "Kaynak: ESPN takım sonuç sayfaları."
+      ],
+      "yorum": "Hamburg'un son maçtaki galibiyeti ve Schalke'nin savunmada yediği 13 gol ev sahibini bir adım öne çıkarıyor; Schalke'nin hücum üretimi çok düşük. Ev sahibi lehine eğilim var, ancak Hamburg'un da son 5 maçın 3'ünde gol atamadığı unutulmamalı.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/127",
+        "https://www.espn.com/soccer/team/results/_/id/133"
+      ]
+    }
+  ]
+}
