@@ -19,11 +19,16 @@
               "https://www.espn.com/soccer/team/results/_/id/20729",
               "https://www.espn.com/soccer/team/results/_/id/432"
             ]
-          }
+          },
+          "sonuc": "yatti",
+          "skor": "0-4 (İY 0-3)",
+          "sonuc_kaynak": "ESPN (otomatik)"
         }
       ],
-      "sonuc": "bekliyor",
-      "kaynak": "https://t.me/SayonaraAnaliz/205"
+      "sonuc": "yatti",
+      "kaynak": "https://t.me/SayonaraAnaliz/205",
+      "sonuc_kaynak": "ESPN (otomatik)",
+      "skor": "Eyüpspor–Galatasaray 0-4 (İY 0-3)"
     },
     {
       "tarih": "2026-12-12",
@@ -44,11 +49,16 @@
               "https://www.espn.com/soccer/team/results/_/id/102",
               "https://www.espn.com/soccer/team/results/_/id/101"
             ]
-          }
+          },
+          "sonuc": "tuttu",
+          "skor": "2-0 (İY 1-0)",
+          "sonuc_kaynak": "ESPN (otomatik)"
         }
       ],
-      "sonuc": "bekliyor",
-      "kaynak": "https://t.me/SayonaraAnaliz/206"
+      "sonuc": "tuttu",
+      "kaynak": "https://t.me/SayonaraAnaliz/206",
+      "sonuc_kaynak": "ESPN (otomatik)",
+      "skor": "Villarreal–Rayo Vallecano 2-0 (İY 1-0)"
     },
     {
       "tarih": "2026-12-12",
