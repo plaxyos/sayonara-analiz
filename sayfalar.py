@@ -120,17 +120,21 @@ h2{font-family:Saira,sans-serif;font-size:22px;margin:34px 0 12px}
 .board .s small.on{color:var(--loss)}
 .evs{list-style:none;padding:0;margin:0 0 6px;font-size:14px;color:var(--mute)}
 .evs li{padding:3px 0}.evs b{color:var(--ink);font-variant-numeric:tabular-nums;margin-right:6px}
-.ticket{margin-top:22px;border:1px solid #c9b46f;border-radius:16px;background:#15111f;color:#f3ead0;padding:20px 22px}
-.ticket h2{margin:0 0 12px;color:#e3cf8c;font-size:20px}
+.ticket{--tp:#141413;--ti:#f3ead0;--tg:#e3cf8c;--tb:#2e2816;--tw:#5fe0a0;--tl:#ff7d8e}
+:root[data-theme="light"] .ticket{--tp:#fbf7ea;--ti:#2a2410;--tg:#7d6a2b;--tb:#f0e7c8;--tw:#14834c;--tl:#c4243a}
+:root[data-theme="light"] .pick.w{background:#dff1e6;color:#14834c}:root[data-theme="light"] .pick.l{background:#fbe1e4;color:#c4243a}
+:root[data-theme="light"] .ticket ul{color:#4a4230}:root[data-theme="light"] .ticket .warn{background:#f6e7c2;color:#6b4e0e}
+.ticket{margin-top:22px;border:1px solid #c9b46f;border-radius:16px;background:var(--tp);color:var(--ti);padding:20px 22px}
+.ticket h2{margin:0 0 12px;color:var(--tg);font-size:20px}
 .ticket .row{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
-.pick{background:#2e2816;color:#e3cf8c;font-weight:700;border-radius:8px;padding:6px 12px}
+.pick{background:var(--tb);color:var(--tg);font-weight:700;border-radius:8px;padding:6px 12px}
 .pick.w{background:#123d2a;color:#5fe0a0}.pick.l{background:#45161f;color:#ff7d8e}
-.odd{font-family:Saira,sans-serif;font-size:24px;font-weight:700;color:#e3cf8c}
+.odd{font-family:Saira,sans-serif;font-size:24px;font-weight:700;color:var(--tg)}
 .res{font-weight:700;font-size:14px;border:2px solid currentColor;border-radius:6px;padding:2px 8px}
-.res.w{color:#5fe0a0}.res.l{color:#ff7d8e}.res.p{color:#c9b46f}
+.res.w{color:var(--tw)}.res.l{color:var(--tl)}.res.p{color:#c9b46f}
 .ticket ul{margin:14px 0 0;padding-left:1.1em;color:#ddd3b8}
 .ticket .warn{background:#3d2f12;color:#ffd88a;border-radius:8px;padding:8px 10px;font-weight:600}
-.ticket a{color:#e3cf8c}
+.ticket a{color:var(--tg)}
 .notes{padding-left:1.1em;margin:0;display:grid;gap:8px}
 .yorum{margin-top:14px;padding:14px 16px;border-left:3px solid var(--sakura);background:var(--panel);border-radius:0 10px 10px 0}
 .yorum b{display:block;font-size:13px;color:var(--sakura);letter-spacing:.04em;margin-bottom:4px}
@@ -204,7 +208,7 @@ def sablon(baslik, aciklama, yol, govde, kok, ek_head=""):
 <header><div class="wrap"><a class="brand" href="{kok}">SAYONARA<small>ANALİZ</small></a><a class="btn" href="{KANAL}" target="_blank" rel="noopener">Kanala katıl</a></div></header>
 <main class="wrap">
 {govde}
-<div class="cta"><p>Yeni kuponlar ve analizler önce Telegram kanalında.</p><a class="btn" href="{KANAL}" target="_blank" rel="noopener">Telegram kanalına katıl</a></div>
+<div class="cta"><p><b>Yeni ve daha detaylı analizler Telegram'da.</b> Her kupon gerekçesiyle önce kanala düşer.</p><a class="btn" href="{KANAL}" target="_blank" rel="noopener">Telegram kanalına katıl</a></div>
 </main>
 <footer><div class="wrap">
 <p><b>18 yaşından küçükler bahis oynayamaz.</b> Paylaşılan analiz ve tahminler bilgilendirme ve kişisel görüş niteliğindedir; kesin değildir, kazanç tavsiyesi değildir.</p>
