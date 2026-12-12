@@ -1,6 +1,81 @@
 {
   "kuponlar": [
     {
+      "tarih": "2026-12-12",
+      "saat": "19:00",
+      "maclar": [
+        {
+          "mac": "Eyüpspor – Galatasaray",
+          "lig": "Süper Lig",
+          "tahmin": "MS 2 & 3,5 Alt",
+          "oran": 2.09,
+          "detay": {
+            "notlar": [
+              "Tercih: Galatasaray kazanır ve maçta en fazla 3 gol olur (MS 2 & 3,5 Alt, 2,09).",
+              "Neden: ESPN takım sayfalarındaki son kayıtlı maçlar Eylül-Ekim 2026'ya ait; son 3 hafta içindeki sonuçlar bulunamadığı için güncel form sayılarıyla gerekçe yazılamadı.",
+              "Risk: Güncel form, eksik oyuncu ve cezalı bilgisi doğrulanamadı; bu tercih güncel veriye dayanmıyor."
+            ],
+            "kaynak": [
+              "https://www.espn.com/soccer/team/results/_/id/20729",
+              "https://www.espn.com/soccer/team/results/_/id/432"
+            ]
+          }
+        }
+      ],
+      "sonuc": "bekliyor",
+      "kaynak": "https://t.me/SayonaraAnaliz/205"
+    },
+    {
+      "tarih": "2026-12-12",
+      "saat": "18:15",
+      "maclar": [
+        {
+          "mac": "Villarreal – Rayo Vallecano",
+          "lig": "La Liga",
+          "tahmin": "MS 1 & 4,5 Alt",
+          "oran": 2.15,
+          "detay": {
+            "notlar": [
+              "Tercih: Villarreal kazanır ve maçta en fazla 4 gol olur (MS 1 & 4,5 Alt, 2,15).",
+              "Neden: ESPN takım sayfalarındaki son kayıtlı maçlar Eylül-Ekim 2026'ya ait; son 3 hafta içindeki sonuçlar bulunamadığı için güncel form sayılarıyla gerekçe yazılamadı.",
+              "Risk: Güncel form, eksik oyuncu ve cezalı bilgisi doğrulanamadı; bu tercih güncel veriye dayanmıyor."
+            ],
+            "kaynak": [
+              "https://www.espn.com/soccer/team/results/_/id/102",
+              "https://www.espn.com/soccer/team/results/_/id/101"
+            ]
+          }
+        }
+      ],
+      "sonuc": "bekliyor",
+      "kaynak": "https://t.me/SayonaraAnaliz/206"
+    },
+    {
+      "tarih": "2026-12-12",
+      "saat": "18:00",
+      "maclar": [
+        {
+          "mac": "Liverpool – Leeds United",
+          "lig": "Premier Lig",
+          "tahmin": "MS 1 & 4,5 Alt",
+          "oran": 2.24,
+          "detay": {
+            "notlar": [
+              "Tercih: Liverpool kazanır ve maçta en fazla 4 gol olur (MS 1 & 4,5 Alt, 2,24).",
+              "Neden: ESPN takım sayfalarındaki son kayıtlı maçlar Eylül-Ekim 2026'ya ait; son 3 hafta içindeki sonuçlar bulunamadığı için güncel form sayılarıyla gerekçe yazılamadı.",
+              "Risk: Güncel form, eksik oyuncu ve cezalı bilgisi doğrulanamadı; bu tercih güncel veriye dayanmıyor."
+            ],
+            "kaynak": [
+              "https://www.espn.com/soccer/team/results/_/id/364",
+              "https://www.espn.com/soccer/team/results/_/id/357"
+            ]
+          }
+        }
+      ],
+      "sonuc": "bekliyor",
+      "kaynak": "https://t.me/SayonaraAnaliz/207"
+    },
+    {
       "tarih": "2026-12-10",
       "saat": "20:45",
       "maclar": [
@@ -400,71 +475,40 @@
     }
   ],
   "gunun_maclari": {
-    "tarih": "2026-12-11",
-    "baslik": "Bundesliga · Serie A · Ligue 1 · La Liga",
+    "tarih": "2026-12-12",
+    "baslik": "Süper Lig · La Liga · Premier Lig",
     "maclar": [
       {
-        "saat": "22:30",
-        "mac": "Hamburg – Schalke 04",
-        "lig": "Bundesliga",
+        "saat": "18:00",
+        "mac": "Liverpool – Leeds United",
+        "lig": "Premier Lig",
         "notlar": [
-          "Hamburg son 5 maçta 6 attı, 9 yedi (G2 B1 M2); son maçta Union Berlin'i deplasmanda 2-1 yendi.",
-          "Schalke son 5 maçta 2 gol attı, 13 yedi; son maçlarda Paderborn'a 1-8, Dortmund'a 0-1 yenildi.",
-          "Schalke son 5 maçın 4'ünde gol atamadı ya da tek gol attı.",
-          "Kaynak: ESPN takım sonuç sayfaları."
+          "Maç önü güvenilir veri bulunamadı."
         ],
-        "yorum": "Hamburg'un son maçtaki galibiyeti ve Schalke'nin savunmada yediği 13 gol ev sahibini bir adım öne çıkarıyor; Schalke'nin hücum üretimi çok düşük. Ev sahibi lehine eğilim var, ancak Hamburg'un da son 5 maçın 3'ünde gol atamadığı unutulmamalı.",
-        "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/127",
-          "https://www.espn.com/soccer/team/results/_/id/133"
-        ]
+        "yorum": "Veri az. Yorum yazmıyoruz.",
+        "kaynak": ""
       },
       {
-        "saat": "22:45",
-        "mac": "Udinese – Frosinone",
-        "lig": "Serie A",
-        "notlar": [
-          "Udinese son 5 maçta 5 attı, 12 yedi; son maçta Juventus'a 0-4 kaybetti.",
-          "Frosinone son 5 maçta 10 attı, 10 yedi; son maçta Inter ile 4-4 berabere kaldı, ondan önce Parma'yı 3-0 yendi.",
-          "Frosinone'nin son 5 maçında 4 maçta gol bulması, Udinese'nin ise 12 gol yemesi gollü bir maça işaret ediyor."
-        ],
-        "yorum": "İki takımın da savunması zayıf (Udinese 12, Frosinone 10 yedi); Frosinone'nin hücumu daha formda. Net taraf yok, gol beklentisi yüksek görünüyor.",
-        "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/118",
-          "https://www.espn.com/soccer/team/results/_/id/4057"
-        ]
-      },
-      {
-        "saat": "22:45",
-        "mac": "Auxerre – Toulouse",
-        "lig": "Ligue 1",
-        "notlar": [
-          "Auxerre son 5 maçta 3 attı, 10 yedi (G0 B2 M3); son maçta Lille ile 1-1 berabere kaldı.",
-          "Toulouse son 5 maçta 7 attı, 8 yedi (G2 B1 M2); son maçta PSG'ye 0-2 yenildi, öncesinde Rennes'i 3-2 geçti.",
-          "Auxerre'in hücumu zayıf; 5 maçın 2'sinde gol atamadı."
-        ],
-        "yorum": "Toulouse'un hücum üretimi (7 gol) Auxerre'in (3 gol) belirgin üzerinde; deplasman takımı hafif önde görünüyor ama net taraf yok, Auxerre ev sahibi olarak son iki maçta puan aldı.",
-        "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/172",
-          "https://www.espn.com/soccer/team/results/_/id/179"
-        ]
-      },
-      {
-        "saat": "23:00",
-        "mac": "Elche – Sevilla",
+        "saat": "18:15",
+        "mac": "Villarreal – Rayo Vallecano",
         "lig": "La Liga",
         "notlar": [
-          "Elche son 5 maçta 3 attı, 9 yedi (G0 B1 M4); son maçta Osasuna'ya 0-2 yenildi.",
-          "Sevilla son 5 maçta 12 attı, 7 yedi; son iki maçta Real Sociedad'ı 4-2, Málaga'yı 6-1 yendi.",
-          "Elche son 5 maçın 3'ünde gol atamadı."
+          "Maç önü güvenilir veri bulunamadı."
         ],
-        "yorum": "Sevilla'nın son iki maçta 10 gol bulması ve Elche'nin 5 maçta tek galibiyetinin olmaması deplasman takımını öne çıkarıyor; Sevilla lehine eğilim var.",
-        "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/3751",
-          "https://www.espn.com/soccer/team/results/_/id/243"
-        ]
+        "yorum": "Veri az. Yorum yazmıyoruz.",
+        "kaynak": ""
+      },
+      {
+        "saat": "19:00",
+        "mac": "Eyüpspor – Galatasaray",
+        "lig": "Süper Lig",
+        "notlar": [
+          "Maç önü güvenilir veri bulunamadı."
+        ],
+        "yorum": "Veri az. Yorum yazmıyoruz.",
+        "kaynak": ""
       }
     ]
   },
-  "son_telegram_id": 204
+  "son_telegram_id": 207
 }
