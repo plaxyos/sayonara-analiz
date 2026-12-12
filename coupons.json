@@ -69,11 +69,16 @@
               "https://www.espn.com/soccer/team/results/_/id/364",
               "https://www.espn.com/soccer/team/results/_/id/357"
             ]
-          }
+          },
+          "sonuc": "yatti",
+          "skor": "0-0 (İY 0-0)",
+          "sonuc_kaynak": "ESPN (otomatik)"
         }
       ],
-      "sonuc": "bekliyor",
-      "kaynak": "https://t.me/SayonaraAnaliz/207"
+      "sonuc": "yatti",
+      "kaynak": "https://t.me/SayonaraAnaliz/207",
+      "sonuc_kaynak": "ESPN (otomatik)",
+      "skor": "Liverpool–Leeds United 0-0 (İY 0-0)"
     },
     {
       "tarih": "2026-12-10",
