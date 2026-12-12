@@ -53,6 +53,8 @@ jobs:
           mkdir -p _site
           cp index.html posts.json coupons.json logo.png icon.png _site/
           for f in google*.html; do [ -f "$f" ] && cp "$f" _site/; done
+          if [ -d logolar ]; then cp -r logolar _site/; fi
+          if [ -f af_oyuncular.json ]; then cp af_oyuncular.json _site/; fi
           sed -i "s#__SITE_URL__#$SITE_URL#g" _site/index.html
           printf 'User-agent: *\nAllow: /\n\nSitemap: %s/sitemap.xml\n' "$SITE_URL" > _site/robots.txt
           # Maç sayfaları (_site/mac/...) ve site haritası
