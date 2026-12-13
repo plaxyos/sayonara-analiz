@@ -1,6 +1,102 @@
 {
   "maclar": [
     {
+      "tarih": "2026-12-13",
+      "saat": "23:00",
+      "mac": "Real Madrid – Osasuna",
+      "lig": "La Liga",
+      "notlar": [
+        "Real Madrid son 5 maçta 11 gol attı, 4 yedi; son maçı Athletic Club ile 1-1.",
+        "Osasuna son 5 maçta 6 gol attı, 4 yedi; son maçında Elche'yi 2-0 yendi.",
+        "(Notlar ESPN'deki lig maçlarına dayanır; kupa maçları dahil olmayabilir.)"
+      ],
+      "yorum": "Real Madrid hücumda üstün görünüyor ancak son maçta beraberlik ve Alavés yenilgisi var; ev sahibi hafif öne çıkıyor ama net taraf denemez.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/86",
+        "https://www.espn.com/soccer/team/results/_/id/97"
+      ]
+    },
+    {
+      "tarih": "2026-12-13",
+      "saat": "22:00",
+      "mac": "Manchester United – Crystal Palace",
+      "lig": "Premier Lig",
+      "notlar": [
+        "Manchester United son 5 maçta 8 gol attı, 15 yedi; son maçı Coventry'ye 3-1 galibiyet.",
+        "Crystal Palace son 5 maçta 9 gol attı, 14 yedi; son 5 maçta galibiyeti yok (3 yenilgi, Aston Villa ile 3-3).",
+        "(Notlar ESPN'deki lig maçlarına dayanır; kupa maçları dahil olmayabilir.)"
+      ],
+      "yorum": "İki takım da çok gol yiyor; gollü maç beklentisi sayılarla destekleniyor, net taraf yok.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/360",
+        "https://www.espn.com/soccer/team/results/_/id/384"
+      ]
+    },
+    {
+      "tarih": "2026-12-13",
+      "saat": "19:00",
+      "mac": "Trabzonspor – Fenerbahçe",
+      "lig": "Süper Lig",
+      "notlar": [
+        "Trabzonspor son 5 lig maçında 9 gol attı, hiç yemedi; 5 maçın hepsini kazandı.",
+        "Fenerbahçe son 5 maçta 13 gol attı, 6 yedi; son iki maçı 3-0 galibiyet ve 2-2 beraberlikti.",
+        "(Notlar ESPN'deki lig maçlarına dayanır; kupa maçları dahil olmayabilir.)"
+      ],
+      "yorum": "Trabzonspor'un savunma serisi güçlü, Fenerbahçe'nin hücum üretimi yüksek. İki takım da gol yemeden ya da atmadan çıkma eğiliminde değil; net taraf yok.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/997",
+        "https://www.espn.com/soccer/team/results/_/id/436"
+      ]
+    },
+    {
+      "tarih": "2026-12-13",
+      "saat": "17:00",
+      "mac": "Arsenal – Bournemouth",
+      "lig": "Premier Lig",
+      "notlar": [
+        "Arsenal son 5 maçta 7 gol attı, 6 yedi; son 4 maçının üçü beraberlik (2-2, 1-1, 1-1).",
+        "Bournemouth son 5 maçta 6 gol attı, 4 yedi; son maçta Hull'a 0-2 kaybetti.",
+        "(Notlar ESPN'deki lig maçlarına dayanır; kupa maçları dahil olmayabilir.)"
+      ],
+      "yorum": "Arsenal'in beraberlik eğilimi ve Bournemouth'un düşük skorlu maçları dikkat çekiyor; net taraf yok.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/359",
+        "https://www.espn.com/soccer/team/results/_/id/349"
+      ]
+    },
+    {
+      "tarih": "2026-12-13",
+      "saat": "16:00",
+      "mac": "Başakşehir – Çaykur Rizespor",
+      "lig": "Süper Lig",
+      "notlar": [
+        "Başakşehir son 5 lig maçında 18 gol attı, 8 yedi; son maçı Fenerbahçe ile 2-2.",
+        "Rizespor son 5 maçta 9 gol attı, 6 yedi; son maçı Galatasaray'a 2-3 deplasman yenilgisi.",
+        "(Notlar ESPN'deki lig maçlarına dayanır; kupa maçları dahil olmayabilir.)"
+      ],
+      "yorum": "Başakşehir'in gol üretimi yüksek, iki takımın da son maçları gollü bitti; gol beklentisi mantıklı, net taraf sayılarla belirgin değil.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/7914",
+        "https://www.espn.com/soccer/team/results/_/id/7656"
+      ]
+    },
+    {
+      "tarih": "2026-12-13",
+      "saat": "16:00",
+      "mac": "Atlético Madrid – Valencia",
+      "lig": "La Liga",
+      "notlar": [
+        "Atlético son 5 lig maçında 13 gol attı, 12 yedi; son maçı Betis ile 5-6 (iç saha).",
+        "Valencia son 5 maçta 6 gol attı, 4 yedi; son maçta Getafe'yi 3-0 yendi.",
+        "(Notlar ESPN'deki lig maçlarına dayanır; kupa maçları dahil olmayabilir.)"
+      ],
+      "yorum": "Atlético'nun maçları çok gollü bitiyor; Valencia savunması daha derli toplu. Gol beklentisi mantıklı, net taraf yok.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/1068",
+        "https://www.espn.com/soccer/team/results/_/id/94"
+      ]
+    },
+    {
       "tarih": "2026-12-12",
       "saat": "19:00",
       "mac": "Eyüpspor – Galatasaray",
