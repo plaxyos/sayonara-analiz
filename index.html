@@ -2,7 +2,7 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-MPhFmGNfvKAgNdtRvhLebf7LEpzD8H86yiut+nsrmD0=' 'sha256-UxDfQgDdhgk2lwGG3D9Du7EHMgXNevHQ+VCQlXhFwtY=' 'sha256-UVuUGZXmFhAIUz36YI8WXuaJuxhHPMuhghCAiNZx0xQ=' https://telegram.org; style-src 'self' 'unsafe-inline'; font-src data:; img-src 'self' data: https://a.espncdn.com https://commons.wikimedia.org https://upload.wikimedia.org https://thumb.wikimedia.org; connect-src 'self' https://site.web.api.espn.com https://sports.core.api.espn.com https://www.wikidata.org https://commons.wikimedia.org https://plaxyos.github.io; frame-src https://t.me; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-MPhFmGNfvKAgNdtRvhLebf7LEpzD8H86yiut+nsrmD0=' 'sha256-UxDfQgDdhgk2lwGG3D9Du7EHMgXNevHQ+VCQlXhFwtY=' 'sha256-9ImHd6fUBfRUviNowhJBq4tKhM8iequhmAyWRPPOXJQ=' https://telegram.org; style-src 'self' 'unsafe-inline'; font-src data:; img-src 'self' data: https://a.espncdn.com https://commons.wikimedia.org https://upload.wikimedia.org https://thumb.wikimedia.org; connect-src 'self' https://site.web.api.espn.com https://sports.core.api.espn.com https://www.wikidata.org https://commons.wikimedia.org https://plaxyos.github.io; frame-src https://t.me; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sayonara Analiz</title>
 <meta name="description" content="Sayonara Analiz: maç analizleri, günlük kupon tahminleri, canlı skorlar, geçmiş kupon sonuçları ve istatistikler. Ücretsiz Telegram kanalına katıl.">
@@ -63,7 +63,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .links{display:flex;gap:4px}
 .links a{flex:none;color:var(--mute);text-decoration:none;font-size:15px;padding:8px 12px;border-radius:8px;white-space:nowrap}
 .links a:hover{color:var(--ink);background:var(--panel)}
-@media(min-width:900px) and (max-width:1439px){.bar{gap:12px;flex-wrap:nowrap}.links a{padding:8px 8px;font-size:14px}.links{gap:0}.word{font-size:15px}}
+@media(min-width:900px){.bar{gap:12px;flex-wrap:nowrap}.links a{padding:8px 8px;font-size:14px}.links{gap:0}.word{font-size:15px}}
 @media(min-width:900px) and (max-width:1160px){.links a svg{display:none}.links a{padding:8px 6px;font-size:13.5px}.brand .word{display:none}}
 .links a[aria-current="page"]{color:var(--ink);background:var(--panel2);box-shadow:inset 0 -2px 0 var(--sakura)}
 .age{font-size:13px;font-weight:700;color:var(--mute);border:1px solid var(--line);border-radius:6px;padding:2px 8px}
@@ -75,7 +75,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .ghost{background:transparent;color:var(--ink);border-color:var(--line)}
 .ghost:hover{background:var(--panel)}
 @media(min-width:900px){.top{position:sticky;top:0;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}html{scroll-padding-top:84px}}
-@media(max-width:440px){.bar .btn.sm{display:none}.word{font-size:16px}}
+@media(max-width:440px){.word{font-size:16px}}
 @media(max-width:899px){.links{order:5;flex-basis:100%;overflow-x:auto;margin:0 -8px;padding-bottom:8px;scrollbar-width:none}.links::-webkit-scrollbar{display:none}.bar{gap:12px;padding-top:10px}}
 
 /* Kahraman alan */
@@ -545,9 +545,25 @@ footer h3{color:var(--ink);margin-bottom:12px}
 .opt small{display:block;color:var(--mute);font-size:13px}
 .ax{position:absolute;right:12px;top:10px;margin:0}
 .ax button{background:none;border:0;color:var(--mute);font-size:28px;cursor:pointer;line-height:1;padding:4px 8px}
+/* Telefon: üst çubukta "Kanala katıl" her zaman görünsün; logo, ikonlar ve buton tek satıra sığsın */
+@media(max-width:899px){.bar .btn.sm{min-height:38px;padding:0 14px;font-size:14px;white-space:nowrap}}
+@media(max-width:440px){
+.top .wrap.bar{gap:6px;padding-left:max(14px,env(safe-area-inset-left,0px));padding-right:max(14px,env(safe-area-inset-right,0px))}
+.brand{gap:8px}
+.brand img{width:32px;height:32px}
+.word{font-size:13px;letter-spacing:.08em}
+.word small{font-size:8.5px;letter-spacing:.38em}
+.bar .gear{width:34px;height:34px;border-radius:9px}
+.bar .gear svg{width:18px;height:18px}
+.bar .age{font-size:11.5px;padding:2px 5px}
+.bar .btn.sm{min-height:34px;padding:0 10px;font-size:13px;border-radius:9px}
+}
+@media(max-width:374px){.top .wrap.bar{gap:4px}.brand{gap:6px}.brand img{width:28px;height:28px}.word{font-size:12px;letter-spacing:.06em}.word small{font-size:8px;letter-spacing:.3em}.bar .gear{width:32px;height:32px}.bar .btn.sm{padding:0 8px;font-size:12.5px}}
+@media(max-width:339px){.brand .word{display:none}}
 </style>
 </head>
 <body>
+
 
 <header class="top">
   <div class="wrap bar">
@@ -1441,12 +1457,13 @@ document.addEventListener("click", ev => {
 
 /* Puan durumu (ESPN) */
 const STD = {};
-const standings = sl => STD[sl] || (STD[sl] = fetch(`https://site.web.api.espn.com/apis/v2/sports/soccer/${sl}/standings`).then(r => r.ok ? r.json() : {})
+const okSl = x => /^[a-z0-9._]{2,40}$/.test(x || "") ? x : "";
+const standings = sl => (sl = okSl(sl)) ? STD[sl] || (STD[sl] = fetch(`https://site.web.api.espn.com/apis/v2/sports/soccer/${sl}/standings`).then(r => r.ok ? r.json() : {})
   .then(d => { const ch = d.children || [];
-    return ch.map(c => ({name: ch.length > 1 ? c.name : "", rows: (c.standings?.entries || []).map(e => { const v = n => e.stats.find(x => x.name === n)?.value ?? 0;
+    return ch.map(c => ({name: ch.length > 1 ? c.name : "", rows: (c.standings?.entries || []).map(e => { const v = n => +(e.stats?.find(x => x.name === n)?.value) || 0;
       return {id: e.team.id, n: e.team.shortDisplayName || e.team.displayName, full: e.team.displayName, r: v("rank"), o: v("gamesPlayed"), g: v("wins"), b: v("ties"), m: v("losses"),
         a: v("pointsFor"), y: v("pointsAgainst"), av: v("pointDifferential"), p: v("points"), note: e.note?.color || "", z: zoneOf(e.note?.description)}; }).sort((x, y) => x.r - y.r)})); })
-  .catch(() => []));
+  .catch(() => [])) : Promise.resolve([]);
 const ZONES = {cl: ["#2f7bff", "Şampiyonlar Ligi"], clq: ["#8fb8ff", "Şampiyonlar Ligi ön eleme"], el: ["#ff8a1f", "Avrupa Ligi"], elq: ["#ffbf80", "Avrupa Ligi ön eleme"],
   ecl: ["#22c55e", "Konferans Ligi"], eclq: ["#86e3a8", "Konferans Ligi ön eleme"], pro: ["#1fd67a", "Üst lige çıkış"], pp: ["#a3e635", "Çıkış play-off"],
   rp: ["#ff9f7a", "Düşme play-off"], rel: ["#ff3b4e", "Küme düşme"]};
@@ -1649,7 +1666,7 @@ const careerStats = async (id, st0) => {
 };
 /* API-Football (her gece GitHub görevinin yazdığı af_oyuncular.json): bu sezon, yedekler ve dakikalar dahil */
 let AFP = null;
-const afData = () => AFP || (AFP = fetch("af_oyuncular.json", {cache: "no-cache"}).then(r => r.ok ? r.json() : null).catch(() => null));
+const afData = () => AFP || (AFP = fetch("af_oyuncular.json", {cache: "no-cache"}).then(r => r.ok ? r.json() : null).then(d => { const N = v => Math.max(0, Math.floor(+v || 0)); (d?.oyuncular || []).forEach(o => { o.ist = (Array.isArray(o.ist) ? o.ist : []).map(x => ({...x, lig: String(x.lig || ""), mac: N(x.mac), ilk11: N(x.ilk11), yedek: N(x.yedek), dk: N(x.dk), gol: N(x.gol), asist: N(x.asist), sk: N(x.sk), kk: N(x.kk)})); }); return d; }).catch(() => null));
 const AFL = {"Super Lig": "Süper Lig", "Süper Lig": "Süper Lig", "UEFA Champions League": "Şampiyonlar Ligi", "UEFA Europa League": "Avrupa Ligi", "UEFA Europa Conference League": "Konferans Ligi",
   "UEFA Conference League": "Konferans Ligi", "Cup": "Türkiye Kupası", "Turkish Cup": "Türkiye Kupası", "Super Cup": "Süper Kupa", "Friendlies Clubs": "Hazırlık maçları"};
 const afFind = async (name, dobIso) => { const d = await afData(); if (!d || !dobIso) return null;
@@ -1708,8 +1725,8 @@ const openPlayer = async id => {
   const clubs = ((st.filters || []).find(f => f.name === "team")?.options || []);
   box.innerHTML = `<button type="button" class="back" data-back>← Geri</button>
     <div class="thd"><div class="pav">${wd?.thumb ? `<img class="pph" src="${esc(wd.thumb)}" alt="${esc(a.displayName)}" width="96" height="96">` : flag(a.flag?.href, 40)}</div><div><h2>${esc(a.displayName)}</h2><p>${team.id ? `<button type="button" class="tl2" data-team="${esc(team.id)}">${tlogo(team.id, 20)}${esc(tn)}</button>` : ""}${a.position ? ` · ${esc(POSN[a.position.displayName] || a.position.displayName)}` : ""}${a.jersey ? ` · #${esc(a.jersey)}` : ""}</p></div>
-      <button type="button" class="fvb" data-pfav="${esc(id)}" data-pn="${esc(a.displayName)}" data-pt="${esc(tn)}" aria-pressed="${isPFav(id)}">${isPFav(id) ? '<span class="str">★</span> ' : "☆ "}Favori oyuncu</button>${/^[A-Za-z0-9._]{1,30}$/.test(wd?.ig || "") ? `<a class="fvt ig" href="https://www.instagram.com/${wd.ig}/" target="_blank" rel="noopener">Instagram: @${esc(wd.ig)}</a>` : ""}</div>
-    <div class="tst pbio">${a.age ? `<div><b>${a.age}</b><span>Yaş</span></div>` : ""}${dob.length === 3 ? `<div><b>${esc(dob.join("."))}</b><span>Doğum tarihi</span></div>` : ""}${cm ? `<div><b>${cm} cm</b><span>Boy</span></div>` : ""}${kg ? `<div><b>${kg} kg</b><span>Kilo</span></div>` : ""}${nat ? `<div><b class="nat">${flag(a.flag?.href)}${esc(nat)}</b><span>Uyruk</span></div>` : ""}${a.position ? `<div><b>${esc(POSN[a.position.displayName] || a.position.displayName)}</b><span>Mevki</span></div>` : ""}</div>
+      <button type="button" class="fvb" data-pfav="${esc(id)}" data-pn="${esc(a.displayName)}" data-pt="${esc(tn)}" aria-pressed="${isPFav(id)}">${isPFav(id) ? '<span class="str">★</span> ' : "☆ "}Favori oyuncu</button>${/^[A-Za-z0-9._]{1,30}$/.test(wd?.ig || "") ? `<a class="fvt ig" href="https://www.instagram.com/${wd.ig}/" target="_blank" rel="noopener noreferrer nofollow" title="Wikidata kaynaklı, doğrulanmamış">Instagram: @${esc(wd.ig)} <small>(doğrulanmamış)</small></a>` : ""}</div>
+    <div class="tst pbio">${+a.age ? `<div><b>${+a.age}</b><span>Yaş</span></div>` : ""}${dob.length === 3 ? `<div><b>${esc(dob.join("."))}</b><span>Doğum tarihi</span></div>` : ""}${cm ? `<div><b>${cm} cm</b><span>Boy</span></div>` : ""}${kg ? `<div><b>${kg} kg</b><span>Kilo</span></div>` : ""}${nat ? `<div><b class="nat">${flag(a.flag?.href)}${esc(nat)}</b><span>Uyruk</span></div>` : ""}${a.position ? `<div><b>${esc(POSN[a.position.displayName] || a.position.displayName)}</b><span>Mevki</span></div>` : ""}</div>
     ${afCard || nowCard}
     ${careerCard || (wd?.stints?.length ? `<div class="tcard"><h3>Kariyer</h3><div class="stw"><table class="sttab kar"><thead><tr><th>Yıllar</th><th>Takım</th><th>Maç</th><th>Gol</th></tr></thead><tbody>${wd.stints.map(x => `<tr${x.nat ? ` class="milli"` : ""}><td>${x.a || "?"} – ${x.b || (x.a ? "…" : "?")}</td><td>${esc(x.n)}${x.loan ? ` <em class="tag">Kiralık</em>` : ""}${x.nat ? ` <em class="tag">Milli</em>` : ""}</td><td>${x.m != null ? +x.m : "-"}</td><td>${x.g != null ? +x.g : "-"}</td></tr>`).join("")}</tbody></table></div>
       <p class="fm-src">Kaynak: <a href="https://www.wikidata.org/wiki/${esc(wd.qid)}" target="_blank" rel="noopener">Wikidata</a>, gönüllülerce güncellenir, eksik olabilir.</p></div>`
@@ -1736,7 +1753,7 @@ const rosterHtml = d => {
   const stat = (x, n) => { for (const c of x.statistics?.splits?.categories || []) { const v = c.stats?.find(s => s.name === n); if (v) return +v.value || 0; } return 0; };
   return POS.map(([k, t]) => { const ps = a.filter(x => (x.position?.abbreviation || "")[0] === k).sort((x, y) => stat(y, "appearances") - stat(x, "appearances"));
     return ps.length ? `<b class="stn">${t}</b><div class="stw"><table class="sttab rost"><thead><tr><th>No</th><th>Oyuncu</th><th>Yaş</th><th>Uyruk</th><th>Maç</th><th>Gol</th><th>Asist</th><th>Kart</th></tr></thead><tbody>${ps.map(x =>
-      `<tr><td>${esc(x.jersey || "")}</td><td><button type="button" class="tl2" data-player="${esc(x.id)}">${isPFav(x.id) ? '<span class="str">★</span> ' : ""}${esc(x.displayName)}</button></td><td>${x.age || ""}</td><td class="nat">${flag(x.flag?.href)}${esc(TRC[x.citizenship] || x.citizenship || "")}</td><td>${stat(x, "appearances")}</td><td>${stat(x, "totalGoals")}</td><td>${stat(x, "goalAssists")}</td><td>${stat(x, "yellowCards")}/${stat(x, "redCards")}</td></tr>`).join("")}</tbody></table></div>` : ""; }).join("");
+      `<tr><td>${esc(x.jersey || "")}</td><td><button type="button" class="tl2" data-player="${esc(x.id)}">${isPFav(x.id) ? '<span class="str">★</span> ' : ""}${esc(x.displayName)}</button></td><td>${+x.age || ""}</td><td class="nat">${flag(x.flag?.href)}${esc(TRC[x.citizenship] || x.citizenship || "")}</td><td>${stat(x, "appearances")}</td><td>${stat(x, "totalGoals")}</td><td>${stat(x, "goalAssists")}</td><td>${stat(x, "yellowCards")}/${stat(x, "redCards")}</td></tr>`).join("")}</tbody></table></div>` : ""; }).join("");
 };
 let TEAM = null;
 const openTeam = async id => {
@@ -1750,7 +1767,7 @@ const openTeam = async id => {
   if (TEAM !== String(id)) return;
   const cnt = {}; (res.events || []).forEach(e => { const s = e.league?.slug; if (s && !s.startsWith("uefa") && !CUP.has(s)) cnt[s] = (cnt[s] || 0) + 1; });
   const guess = Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a])[0] || "";
-  const t0 = idx.find(x => x.id === String(id)), sl = t0?.sl || FAV[id]?.sl || guess;
+  const t0 = idx.find(x => x.id === String(id)), sl = okSl(t0?.sl || FAV[id]?.sl || guess);
   const name = TRN[res.team?.displayName] || res.team?.displayName || t0?.n || FAV[id]?.n || "Takım";
   const lig = t0?.lig || (SCORE_GROUPS.find(x => x[0] === sl) || [])[1] || "";
   const past = (res.events || []).filter(e => e.competitions?.[0]?.status?.type?.state === "post").sort((a, b) => Date.parse(b.date) - Date.parse(a.date)).slice(0, 8);
