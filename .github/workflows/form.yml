@@ -1,0 +1,49 @@
+# Bekleyen kupon maçlarındaki takımların son 5 maçını API-Football'dan çeker (af_form.py),
+# form.json'a kaydeder ve siteyi yeniden yayınlar. Anahtar: Secrets > API_FOOTBALL_KEY
+name: Kupon form verisini güncelle
+
+on:
+  schedule:
+    - cron: "40 8,13,15 * * *"   # 11:40, 16:40, 18:40 (Türkiye saati); bulut görevinden hemen önce
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: form
+  cancel-in-progress: false
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: API-Football'dan çek
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+        run: python3 -I af_form.py coupons.json form.json
+
+      - name: Değiştiyse kaydet ve siteyi yayınla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -n "$(git status --porcelain -- form.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add form.json
+            git commit -q -m "Kupon form verisi güncellendi (API-Football)" -- form.json
+            for i in 1 2 3; do
+              if git pull -q --rebase && git push -q; then
+                gh workflow run yayinla.yml --ref main
+                exit 0
+              fi
+              git rebase --abort 2>/dev/null || true
+              sleep 10
+            done
+            exit 1
+          fi
+          echo "Değişiklik yok."
