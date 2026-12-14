@@ -3,6 +3,9 @@
 name: Kupon form verisini güncelle
 
 on:
+  push:   # kupon dosyası ya da betik değişince kendiliğinden çalışır (elle düğmeye basmaya gerek kalmaz)
+    branches: [main]
+    paths: [coupons.json, af_form.py, .github/workflows/form.yml]
   schedule:
     - cron: "40 8,13,15 * * *"   # 11:40, 16:40, 18:40 (Türkiye saati); bulut görevinden hemen önce
   workflow_dispatch:
