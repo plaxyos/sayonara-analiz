@@ -22,7 +22,8 @@
           },
           "sonuc": "tuttu",
           "skor": "1-3 (İY 0-0)",
-          "sonuc_kaynak": "ESPN (otomatik)"
+          "sonuc_kaynak": "ESPN (otomatik)",
+          "dogrulandi": true
         },
         {
           "mac": "Hull City – Tottenham",
@@ -36,7 +37,10 @@
               "Neden: Takımların son 3 hafta içindeki maç sonuçları güvenilir kaynakta bulunamadı (ESPN kayıtları Ağustos-Ekim 2026'da kalıyor); güncel form sayılarıyla gerekçe yazılamadı.",
               "Risk: Güncel form, eksik oyuncu ve cezalı bilgisi doğrulanamadı; bu tercih güncel veriye dayanmıyor."
             ]
-          }
+          },
+          "sonuc": "yatti",
+          "skor": "2-0 (İY 2-0)",
+          "dogrulandi": true
         },
         {
           "mac": "Latina – Livorno",
@@ -50,11 +54,16 @@
               "Neden: Takımların son 3 hafta içindeki maç sonuçları güvenilir kaynakta bulunamadı (ESPN kayıtları Ağustos-Ekim 2026'da kalıyor); güncel form sayılarıyla gerekçe yazılamadı.",
               "Risk: Güncel form, eksik oyuncu ve cezalı bilgisi doğrulanamadı; bu tercih güncel veriye dayanmıyor."
             ]
-          }
+          },
+          "sonuc": "tuttu",
+          "skor": "3-0 (İY 2-0)",
+          "dogrulandi": true
         }
       ],
-      "sonuc": "bekliyor",
-      "kaynak": "https://t.me/SayonaraAnaliz/214"
+      "sonuc": "yatti",
+      "kaynak": "https://t.me/SayonaraAnaliz/214",
+      "skor": "Gaziantep–Beşiktaş 1-3 (İY 0-0); Hull City–Tottenham 2-0 (İY 2-0); Latina–Livorno 3-0 (İY 2-0)",
+      "dogrulandi": true
     },
     {
       "tarih": "2026-12-12",
