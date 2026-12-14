@@ -2,7 +2,7 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-MPhFmGNfvKAgNdtRvhLebf7LEpzD8H86yiut+nsrmD0=' 'sha256-UxDfQgDdhgk2lwGG3D9Du7EHMgXNevHQ+VCQlXhFwtY=' 'sha256-wrxIExZRLwGiRnuSUOuPke/a/FdCcqXQmb5jPNq+Zvg=' https://telegram.org; style-src 'self' 'unsafe-inline'; font-src data:; img-src 'self' data: https://a.espncdn.com https://commons.wikimedia.org https://upload.wikimedia.org https://thumb.wikimedia.org; connect-src 'self' https://site.web.api.espn.com https://sports.core.api.espn.com https://www.wikidata.org https://commons.wikimedia.org https://plaxyos.github.io; frame-src https://t.me; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-MPhFmGNfvKAgNdtRvhLebf7LEpzD8H86yiut+nsrmD0=' 'sha256-UxDfQgDdhgk2lwGG3D9Du7EHMgXNevHQ+VCQlXhFwtY=' 'sha256-n9EwkKSXN5JboF7t5QVKSvO6lakm4+9GwqLNkovsAcY=' https://telegram.org; style-src 'self' 'unsafe-inline'; font-src data:; img-src 'self' data: https://a.espncdn.com https://commons.wikimedia.org https://upload.wikimedia.org https://thumb.wikimedia.org; connect-src 'self' https://site.web.api.espn.com https://sports.core.api.espn.com https://www.wikidata.org https://commons.wikimedia.org https://plaxyos.github.io; frame-src https://t.me; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sayonara Analiz</title>
 <meta name="description" content="Sayonara Analiz: maç analizleri, günlük kupon tahminleri, canlı skorlar, geçmiş kupon sonuçları ve istatistikler. Ücretsiz Telegram kanalına katıl.">
@@ -990,18 +990,19 @@ const dayTicket = () => {
 /* Kadrolar: ESPN maç özetinden diziliş, ilk 11 ve yedekler. Maça dokununca küçük saha açılır; "Büyüt" %70'lik pencerede gösterir. */
 const SBC = {}, LUC = {};
 const sbFetch = (sl, ymd) => SBC[sl + ymd] || (SBC[sl + ymd] = fetch(`https://site.web.api.espn.com/apis/site/v2/sports/soccer/${sl}/scoreboard?dates=${ymd}`).then(r => r.ok ? r.json() : {}).then(d => d.events || []).catch(() => []));
-const luEventId = async (m, tarih) => {
-  if (m.ev?.id) return String(m.ev.id);
+const luEvent = async (m, tarih) => {
+  if (m.ev?.competitions) return m.ev;
   const sl = okSl(m.sl || SLUG[String(m.lig || "").toLocaleLowerCase("tr")] || "");
   const ymd = String(tarih || "").replace(/-/g, "");
   if (!/^\d{8}$/.test(ymd)) return "";
-  const evs = (await Promise.all((sl ? [sl] : ALL_SLUGS).map(s => sbFetch(s, ymd)))).flat();
   const [hn, an] = String(m.mac).split(/\s*–\s*|\s+-\s+/);
-  const ev = evs.find(e => { const c = e.competitions?.[0]?.competitors || [];
+  const find = evs => evs.find(e => { const c = e.competitions?.[0]?.competitors || [];
     const H = c.find(t => t.homeAway === "home"), A = c.find(t => t.homeAway === "away");
     return H && A && an && same(hn, H.team.displayName) && same(an, A.team.displayName); });
-  return ev ? String(ev.id) : "";
+  const ev = (sl && find(await sbFetch(sl, ymd))) || find((await Promise.all(ALL_SLUGS.map(s => sbFetch(s, ymd)))).flat());
+  return ev || null;
 };
+const luEventId = async (m, tarih) => { if (m.ev?.id) return String(m.ev.id); const e = await luEvent(m, tarih); return e ? String(e.id) : ""; };
 const luSummary = id => LUC[id] || (LUC[id] = fetch(`https://site.web.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=${encodeURIComponent(id)}`)
   .then(r => r.ok ? r.json() : {}).catch(() => ({})).then(d => { const ok = (d.rosters || []).some(t => (t.roster || []).some(p => p.starter)); if (!ok) delete LUC[id]; return d; }));
 const POSR = p => { p = String(p || "").toUpperCase();
@@ -1059,12 +1060,20 @@ const luLoad = async (box, m, tarih) => {
   box.querySelector(".lu-big").addEventListener("click", ev => { ev.preventDefault(); luOpen(H, A); });
 };
 
+/* API-Football form verisi (form.json, GitHub işi yazar). Sayılar ve sonuç harfleri burada temizlenir. */
+let AFF = null;
+const afForm = () => AFF || (AFF = fetch("form.json?v=" + Math.floor(Date.now() / 6e5)).then(r => r.ok ? r.json() : {}).catch(() => ({}))
+  .then(d => { const N = v => Math.max(0, Math.floor(+v || 0)), out = {};
+    const side = x => ({ad: String(x?.ad || ""), son: (Array.isArray(x?.son) ? x.son : []).slice(0, 5).map(y => ({r: ["G", "B", "M"].includes(y?.r) ? y.r : "B",
+      g: N(y?.g), y: N(y?.y), op: String(y?.op || ""), ev: !!y?.ev, d: String(y?.d || "")}))});
+    for (const [key, v] of Object.entries(d?.maclar || {})) out[key] = {ev: side(v?.ev), dep: side(v?.dep)};
+    return out; }));
 const showTicket = k => {
   const [t, c] = LABEL[k.sonuc] || LABEL.bekliyor;
   document.getElementById("latest-label").textContent = dstr(k.tarih) + (k.saat ? " · " + k.saat : "");
   const detail = (d, mac) => `<div class="dt">${d.uyari ? `<p class="warn">${esc(d.uyari)}</p>` : ""}<ul>${(d.notlar || []).map(n => `<li>${esc(n)}</li>`).join("")}</ul>${srcLinks(d.kaynak, mac, k.tarih)}</div>`;
   latest.innerHTML = k.maclar.map((m, i) =>
-    `<details class="tmd"><summary class="tm"><span class="who"><b><i class="ld" data-dot="${i}" hidden></i>${esc(m.mac)}</b><small data-sub="${i}">${esc(m.lig || "")}</small></span><span class="pick${m.sonuc === "tuttu" ? " w" : m.sonuc === "yatti" ? " l" : ""}">${esc(m.tahmin)}</span><span class="odd">${fo(m.oran)}</span>${m.detay ? `<span class="more">Neden bu tahmin?</span>` : ""}</summary><div class="evs" data-ev="${i}" hidden></div><div class="lu" data-lu="${i}"></div>${m.detay ? detail(m.detay, m.mac) : ""}</details>`).join("") +
+    `<details class="tmd"><summary class="tm"><span class="who"><b><i class="ld" data-dot="${i}" hidden></i>${esc(m.mac)}</b><small data-sub="${i}">${esc(m.lig || "")}</small></span><span class="pick${m.sonuc === "tuttu" ? " w" : m.sonuc === "yatti" ? " l" : ""}">${esc(m.tahmin)}</span><span class="odd">${fo(m.oran)}</span><span class="more">${m.detay ? "Neden bu tahmin?" : "Form ve kadro"}</span></summary><div class="evs" data-ev="${i}" hidden></div><div class="lu" data-lu="${i}"></div>${m.detay ? detail(m.detay, m.mac) : ""}<div class="fms" data-form></div></details>`).join("") +
     (k.tekli ? `<div class="perf" aria-hidden="true"></div><div class="sf"><div><span>Bugün ayrı ayrı oynanan</span><b>${k.tekli} kupon</b></div><span class="stamp anim ${k.sonuc === "karisik" ? "w" : c}">${k.sonuc === "karisik" ? `${k.tuttu}/${k.tekli} tuttu` : t}</span></div>`
     : `<div class="perf" aria-hidden="true"></div><div class="sf"><div><span>Toplam oran</span><b>${fo(total(k))}</b></div><span class="stamp anim ${c}">${t}</span></div>`);
   const src = /^https:\/\//.test(k.kaynak || "") ? k.kaynak : "https://t.me/" + CH;
@@ -1072,7 +1081,22 @@ const showTicket = k => {
   below.innerHTML = `<span></span><a class="tg" href="${esc(src)}" target="_blank" rel="noopener">${k.tekli ? `Kuponları ${where} gör` : `Kuponu ${where} aç`} →</a>`;
   setShare(k);
   startLive(k);
-  latest.querySelectorAll(".tmd").forEach((d, i) => d.addEventListener("toggle", () => { if (d.open) luLoad(d.querySelector("[data-lu]"), k.maclar[i], k.tarih); }));
+  latest.querySelectorAll(".tmd").forEach((d, i) => d.addEventListener("toggle", async () => {
+    if (!d.open) return;
+    const m = k.maclar[i];
+    luLoad(d.querySelector("[data-lu]"), m, k.tarih);
+    const box = d.querySelector("[data-form]");
+    if (box.dataset.done) return;
+    box.dataset.done = 1;
+    const af = (await afForm())[`${k.tarih}|${m.mac}`];
+    if (af && (af.ev.son.length || af.dep.son.length)) {
+      box.innerHTML = formHtml(af.ev.ad, af.ev.son) + formHtml(af.dep.ad, af.dep.son) + `<p class="fm-src">Veri: API-Football</p>`;
+      return;
+    }
+    const ev = await luEvent(m, k.tarih);
+    if (ev) formFill(box, ev, m.sl || SLUG[String(m.lig || "").toLocaleLowerCase("tr")] || "", !m.detay);
+    else box.innerHTML = `<p class="fm-none">Bu maç için son maç verisi bulunamadı.</p>`;
+  }));
 };
 
 /* Paylaş: kupon özeti + site bağlantısı (tutar/kazanç yok) */
@@ -1338,8 +1362,10 @@ const pairMatch = (mac, ev) => { const [hn, an] = String(mac).split(/\s*–\s*|\
 
 /* Bir takımın son 5 maçı (ESPN takım fikstürü, sadece oynanmış maçlar) */
 const FORM = {};
-const lastFive = id => FORM[id] || (FORM[id] = fetch(`https://site.web.api.espn.com/apis/site/v2/sports/soccer/all/teams/${id}/schedule`)
-  .then(r => r.ok ? r.json() : {}).then(d => (d.events || []).filter(e => e.competitions?.[0]?.status?.type?.state === "post")
+const FY = new Date().getFullYear();
+const lastFive = id => FORM[id] || (FORM[id] = Promise.all([FY, FY - 1].map(y => fetch(`https://site.web.api.espn.com/apis/site/v2/sports/soccer/all/teams/${id}/schedule?season=${y}`)
+  .then(r => r.ok ? r.json() : {}).catch(() => ({}))))
+  .then(ds => [...new Map(ds.flatMap(d => d.events || []).map(e => [e.id, e])).values()]).then(evs => evs.filter(e => e.competitions?.[0]?.status?.type?.state === "post")
     .filter(e => Date.now() - Date.parse(e.date) < 60 * 864e5).sort((a, b) => Date.parse(b.date) - Date.parse(a.date)).slice(0, 5).map(e => {
       const c = e.competitions[0].competitors, me = c.find(t => t.team.id === String(id)), op = c.find(t => t !== me);
       const sc = t => +(typeof t.score === "object" ? t.score?.value ?? t.score?.displayValue : t.score) || 0;
@@ -1482,16 +1508,21 @@ const renderGunun = async (g, kuponlar, day = trDay(new Date())) => {
     box.dataset.done = 1;
     const ev = all[+d.dataset.i].ev;
     if (!ev) return;
-    box.innerHTML = `<p class="fm-none">Son maçlar yükleniyor…</p>`;
-    const H = sideOf(ev, "home"), A = sideOf(ev, "away");
-    const m = all[+d.dataset.i], sl = m.sl || SLUG[String(m.lig || "").toLocaleLowerCase("tr")] || "";
-    const [fh, fa, st] = await Promise.all([lastFive(H.team.id), lastFive(A.team.id), sl && !CUP.has(sl) ? standings(sl) : null]);
-    box.innerHTML = autoAnalysis(H.team, A.team, fh, fa, st) + formHtml(H.team.displayName, fh) + formHtml(A.team.displayName, fa)
-      + `<p class="tlinks"><button type="button" class="fvt" data-team="${esc(H.team.id)}">${esc(H.team.displayName)} sayfası →</button><button type="button" class="fvt" data-team="${esc(A.team.id)}">${esc(A.team.displayName)} sayfası →</button></p><p class="fm-src">${favBtn(H.team.id, H.team.displayName)} ${favBtn(A.team.id, A.team.displayName)}</p><p class="fm-src">Veri: ESPN</p>`;
+    const m = all[+d.dataset.i];
+    formFill(box, ev, m.sl || SLUG[String(m.lig || "").toLocaleLowerCase("tr")] || "");
   }));
   sec.hidden = false;
   if (all.length) startLive({tarih: day, herGun: true, maclar: all}, gm, null, 3600);
   liveCenter(); applyQ();
+};
+const formFill = async (box, ev, sl, auto = true) => {
+    box.innerHTML = `<p class="fm-none">Son maçlar yükleniyor…</p>`;
+    const H = sideOf(ev, "home"), A = sideOf(ev, "away");
+    if (!H || !A) { box.innerHTML = ""; return; }
+    sl = okSl(sl);
+    const [fh, fa, st] = await Promise.all([lastFive(H.team.id), lastFive(A.team.id), auto && sl && !CUP.has(sl) ? standings(sl) : null]);
+    box.innerHTML = (auto ? autoAnalysis(H.team, A.team, fh, fa, st) : "") + formHtml(H.team.displayName, fh) + formHtml(A.team.displayName, fa)
+      + `<p class="tlinks"><button type="button" class="fvt" data-team="${esc(H.team.id)}">${esc(H.team.displayName)} sayfası →</button><button type="button" class="fvt" data-team="${esc(A.team.id)}">${esc(A.team.displayName)} sayfası →</button></p><p class="fm-src">${favBtn(H.team.id, H.team.displayName)} ${favBtn(A.team.id, A.team.displayName)}</p><p class="fm-src">Veri: ESPN</p>`;
 };
 
 /* Canlı maç merkezi: durum sayaçları, süzgeç ve canlı maçlardaki son goller */
