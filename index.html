@@ -2,7 +2,7 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-MPhFmGNfvKAgNdtRvhLebf7LEpzD8H86yiut+nsrmD0=' 'sha256-UxDfQgDdhgk2lwGG3D9Du7EHMgXNevHQ+VCQlXhFwtY=' 'sha256-9ImHd6fUBfRUviNowhJBq4tKhM8iequhmAyWRPPOXJQ=' https://telegram.org; style-src 'self' 'unsafe-inline'; font-src data:; img-src 'self' data: https://a.espncdn.com https://commons.wikimedia.org https://upload.wikimedia.org https://thumb.wikimedia.org; connect-src 'self' https://site.web.api.espn.com https://sports.core.api.espn.com https://www.wikidata.org https://commons.wikimedia.org https://plaxyos.github.io; frame-src https://t.me; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-MPhFmGNfvKAgNdtRvhLebf7LEpzD8H86yiut+nsrmD0=' 'sha256-UxDfQgDdhgk2lwGG3D9Du7EHMgXNevHQ+VCQlXhFwtY=' 'sha256-wrxIExZRLwGiRnuSUOuPke/a/FdCcqXQmb5jPNq+Zvg=' https://telegram.org; style-src 'self' 'unsafe-inline'; font-src data:; img-src 'self' data: https://a.espncdn.com https://commons.wikimedia.org https://upload.wikimedia.org https://thumb.wikimedia.org; connect-src 'self' https://site.web.api.espn.com https://sports.core.api.espn.com https://www.wikidata.org https://commons.wikimedia.org https://plaxyos.github.io; frame-src https://t.me; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sayonara Analiz</title>
 <meta name="description" content="Sayonara Analiz: maç analizleri, günlük kupon tahminleri, canlı skorlar, geçmiş kupon sonuçları ve istatistikler. Ücretsiz Telegram kanalına katıl.">
@@ -560,6 +560,57 @@ footer h3{color:var(--ink);margin-bottom:12px}
 }
 @media(max-width:374px){.top .wrap.bar{gap:4px}.brand{gap:6px}.brand img{width:28px;height:28px}.word{font-size:12px;letter-spacing:.06em}.word small{font-size:8px;letter-spacing:.3em}.bar .gear{width:32px;height:32px}.bar .btn.sm{padding:0 8px;font-size:12.5px}}
 @media(max-width:339px){.brand .word{display:none}}
+/* Telefon: üst çubuk kaydırırken hep görünür; aşağı inince menü satırı gizlenir, sadece logo + ikonlar + Kanala katıl kalır */
+@media(max-width:899px){
+.top{position:fixed;top:0;left:0;right:0;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+body{padding-top:var(--toph,112px)}
+.top.mini .links{display:none}
+.top.mini .bar{padding-block:8px;min-height:0}
+html{scroll-padding-top:calc(var(--hdr,60px) + 12px)}
+.hs{position:sticky;top:var(--hdr,60px)}
+}
+@media(min-width:900px){.hs{position:sticky;top:68px}}
+/* Kadrolar: küçük saha paneli + %70'lik büyütme penceresi */
+.lu{padding:10px 22px 6px;background:var(--paper2)}
+.mb .lu{padding:6px 0 10px;background:none}
+.lu-h{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;margin:0 0 6px;color:var(--mute)}
+.lu-h b{color:inherit;font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.lu-msg{margin:0 0 6px;font-size:13.5px;color:var(--mute)}
+.lu-box{position:relative}
+.pitch{position:relative;width:100%;height:330px;border-radius:12px;overflow:hidden;background:repeating-linear-gradient(0deg,#1f6b3f 0 10%,#1a5f37 10% 20%);box-shadow:inset 0 0 0 2px rgba(255,255,255,.35)}
+.pitch::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:2px solid rgba(255,255,255,.35)}
+.pitch::after{content:"";position:absolute;left:50%;top:50%;width:22%;aspect-ratio:1;border:2px solid rgba(255,255,255,.35);border-radius:50%;transform:translate(-50%,-50%)}
+.pbx{position:absolute;left:28%;right:28%;height:12%;border:2px solid rgba(255,255,255,.35)}
+.pbx.t{top:-2px;border-top:0}.pbx.b{bottom:-2px;border-bottom:0}
+.pl{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:2px;width:64px;padding:0;border:0;background:none;color:#fff;cursor:pointer;font:inherit;z-index:1}
+.pl i{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;font-style:normal;font-size:11px;font-weight:700;background:var(--blue);color:#fff;box-shadow:0 1px 3px rgba(0,0,0,.5),0 0 0 1.5px rgba(255,255,255,.85)}
+.pl.a i{background:#f4f4f2;color:#141414}
+.pl span{max-width:64px;font-size:10px;line-height:1.15;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:0 1px 2px rgba(0,0,0,.85)}
+.pl:hover span,.pl:focus-visible span{text-decoration:underline}
+.lu-tm{display:flex;align-items:center;gap:7px;margin:0;font-size:13px;color:var(--ink)}
+.lu-tm.t{margin-bottom:6px}.lu-tm.b{margin-top:6px}
+.lu-tm b{font-weight:700;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lu-tm span{margin-left:auto;color:var(--mute);font-variant-numeric:tabular-nums;font-weight:600}
+.lu-tm .tlg{width:16px;height:16px;flex:none}
+.lu-big{position:absolute;right:8px;bottom:8px;z-index:2;display:inline-flex;align-items:center;gap:5px;min-height:30px;padding:0 10px;border-radius:8px;border:1px solid rgba(255,255,255,.5);background:rgba(0,0,0,.5);color:#fff;font-size:12.5px;font-weight:600;cursor:pointer}
+.lu-big:hover{background:rgba(0,0,0,.7)}
+.lu-big svg{width:14px;height:14px}
+dialog.lud{width:min(760px,94vw);height:70vh;max-height:70vh;padding:0;overflow:hidden;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:16px}
+dialog.lud[open]{display:flex;flex-direction:column}
+.lud-hd{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px 10px 18px;border-bottom:1px solid var(--line)}
+.lud-hd h3{font-size:17px;margin:0}
+#ludb{flex:1;min-height:0;overflow:auto;padding:14px 18px 18px}
+#ludb .pitch{height:max(420px,calc(70vh - 120px))}
+#ludb .pl{width:84px}#ludb .pl span{max-width:84px;font-size:11.5px}#ludb .pl i{width:30px;height:30px;font-size:12.5px}
+.lu-bench{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px;font-size:13.5px}
+.lu-bench h4{margin:0 0 6px;font-size:13px;color:var(--mute);display:flex;align-items:center;gap:6px}
+.lu-bench ul{margin:0;padding:0;list-style:none}
+.lu-bench li{padding:3px 0;border-bottom:1px solid var(--line)}
+.lu-bench li button{background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer;text-align:left}
+.lu-bench li button:hover{text-decoration:underline}
+.lu-bench small{color:var(--mute);display:inline-block;min-width:24px}
+.lu-in{color:var(--win);font-size:11px;margin-left:4px}
+@media(max-width:560px){.lu{padding:10px 14px 6px}.pitch{height:300px}.pl{width:54px}.pl span{max-width:54px;font-size:9.5px}.pl i{width:22px;height:22px;font-size:10.5px}#ludb{padding:10px 10px 14px}#ludb .pl{width:64px}#ludb .pl span{max-width:64px;font-size:10.5px}#ludb .pl i{width:26px;height:26px}dialog.lud{width:96vw}}
 </style>
 </head>
 <body>
@@ -796,6 +847,7 @@ footer h3{color:var(--ink);margin-bottom:12px}
   <div class="wrap copy"><span>© 2026 Sayonara Analiz</span><span>Sorumlu oyna.</span><button type="button" class="lk" id="priv-open">Gizlilik ve çerezler</button></div>
 </footer>
 
+<dialog id="lud" class="lud" aria-labelledby="lud-h"><div class="lud-hd"><h3 id="lud-h">Kadrolar</h3><button class="gear" type="button" id="lud-x" aria-label="Kadroları kapat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><div id="ludb"></div></dialog>
 <dialog id="set" class="doc" aria-labelledby="set-h">
   <form method="dialog" class="ax"><button aria-label="Kapat">×</button></form>
   <h2 id="set-h">Ayarlar</h2>
@@ -935,12 +987,84 @@ const dayTicket = () => {
   const sonuc = done.length < ks.length ? "bekliyor" : w === ks.length ? "tuttu" : w === 0 ? "yatti" : "karisik";
   return {tarih: ks[0].tarih, saat: maclar[0]?.saat || ks[0].saat, maclar, tekli: ks.length, tuttu: w, sonuc, kaynak: "https://t.me/" + CH};
 };
+/* Kadrolar: ESPN maç özetinden diziliş, ilk 11 ve yedekler. Maça dokununca küçük saha açılır; "Büyüt" %70'lik pencerede gösterir. */
+const SBC = {}, LUC = {};
+const sbFetch = (sl, ymd) => SBC[sl + ymd] || (SBC[sl + ymd] = fetch(`https://site.web.api.espn.com/apis/site/v2/sports/soccer/${sl}/scoreboard?dates=${ymd}`).then(r => r.ok ? r.json() : {}).then(d => d.events || []).catch(() => []));
+const luEventId = async (m, tarih) => {
+  if (m.ev?.id) return String(m.ev.id);
+  const sl = okSl(m.sl || SLUG[String(m.lig || "").toLocaleLowerCase("tr")] || "");
+  const ymd = String(tarih || "").replace(/-/g, "");
+  if (!/^\d{8}$/.test(ymd)) return "";
+  const evs = (await Promise.all((sl ? [sl] : ALL_SLUGS).map(s => sbFetch(s, ymd)))).flat();
+  const [hn, an] = String(m.mac).split(/\s*–\s*|\s+-\s+/);
+  const ev = evs.find(e => { const c = e.competitions?.[0]?.competitors || [];
+    const H = c.find(t => t.homeAway === "home"), A = c.find(t => t.homeAway === "away");
+    return H && A && an && same(hn, H.team.displayName) && same(an, A.team.displayName); });
+  return ev ? String(ev.id) : "";
+};
+const luSummary = id => LUC[id] || (LUC[id] = fetch(`https://site.web.api.espn.com/apis/site/v2/sports/soccer/all/summary?event=${encodeURIComponent(id)}`)
+  .then(r => r.ok ? r.json() : {}).catch(() => ({})).then(d => { const ok = (d.rosters || []).some(t => (t.roster || []).some(p => p.starter)); if (!ok) delete LUC[id]; return d; }));
+const POSR = p => { p = String(p || "").toUpperCase();
+  return p === "G" || p === "GK" ? 0 : /^(CD|CB|LB|RB|SW|LWB|RWB|D\b)/.test(p) ? 1 : /^DM/.test(p) ? 2 : /^(CM|M\b)/.test(p) ? 3 : /^(AM|LM|RM)/.test(p) ? 4 : 5; };
+const SIDE = p => { p = String(p || "").toUpperCase(); return /^L/.test(p) ? 0 : /-L$/.test(p) ? 1 : /^R/.test(p) ? 4 : /-R$/.test(p) ? 3 : 2; };
+const luLines = t => {
+  const st = (t.roster || []).filter(p => p.starter);
+  const f = String(t.formation || "").split("-").map(Number).filter(n => n > 0);
+  const by = st.slice().sort((a, b) => POSR(a.position?.abbreviation) - POSR(b.position?.abbreviation) || (+a.formationPlace || 0) - (+b.formationPlace || 0));
+  let counts = [1, ...f];
+  if (counts.reduce((a, b) => a + b, 0) !== by.length) {
+    const g = [0, 0, 0, 0]; by.forEach(p => { const r = POSR(p.position?.abbreviation); g[r === 0 ? 0 : r === 1 ? 1 : r === 5 ? 3 : 2]++; });
+    counts = g.filter(n => n > 0);
+  }
+  const lines = []; let i = 0;
+  counts.forEach(n => { lines.push(by.slice(i, i + n).sort((a, b) => SIDE(a.position?.abbreviation) - SIDE(b.position?.abbreviation))); i += n; });
+  return lines;
+};
+const shortN = a => { const n = String(a?.shortName || a?.displayName || "").trim(); const parts = n.split(/\s+/); return parts.length > 1 ? parts.slice(1).join(" ") : n; };
+const luSide = (t, away) => {
+  const lines = luLines(t), n = lines.length;
+  return lines.map((L, k) => L.map((p, j) => {
+    const x = (j + 1) / (L.length + 1) * 100, y = n > 1 ? k * (34 / (n - 1)) : 0;
+    const left = away ? 100 - x : x, top = away ? 8 + y : 92 - y;
+    return `<button type="button" class="pl${away ? " a" : ""}" data-player="${esc(p.athlete?.id || "")}" style="left:${left.toFixed(1)}%;top:${top.toFixed(1)}%" title="${esc(p.athlete?.displayName || "")}"><i>${esc(String(+p.jersey || ""))}</i><span>${esc(shortN(p.athlete))}</span></button>`;
+  }).join("")).join("");
+};
+const luTeam = (t, cls) => `<p class="lu-tm ${cls}">${tlogo(t.team?.id, 16)}<b>${esc(t.team?.displayName || "")}</b><span>${esc(t.formation || "")}</span></p>`;
+const luPitch = (H, A, big) => `${luTeam(A, "t")}<div class="pitch"><div class="pbx t"></div><div class="pbx b"></div>
+  ${luSide(A, true)}${luSide(H, false)}
+  ${big ? "" : `<button type="button" class="lu-big" aria-label="Kadroları büyüt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"/></svg>Büyüt</button>`}</div>${luTeam(H, "b")}`;
+const luBench = t => `<div><h4>${tlogo(t.team?.id, 16)}${esc(t.team?.displayName || "")} · Yedekler</h4><ul>${(t.roster || []).filter(p => !p.starter).map(p =>
+  `<li><small>${esc(String(+p.jersey || ""))}</small><button type="button" data-player="${esc(p.athlete?.id || "")}">${esc(p.athlete?.displayName || "")}</button>${p.subbedIn ? `<span class="lu-in">▲ girdi</span>` : ""}</li>`).join("") || "<li>—</li>"}</ul></div>`;
+const LUD = document.getElementById("lud"), LUDB = document.getElementById("ludb");
+const luOpen = (H, A) => {
+  document.getElementById("lud-h").textContent = `${H.team?.displayName || ""} – ${A.team?.displayName || ""} · Kadrolar`;
+  LUDB.innerHTML = luPitch(H, A, true) + `<div class="lu-bench">${luBench(H)}${luBench(A)}</div><p class="fm-src">Veri: ESPN</p>`;
+  LUD.showModal();
+};
+document.getElementById("lud-x").addEventListener("click", () => LUD.close());
+LUD.addEventListener("click", ev => { if (ev.target === LUD || ev.target.closest("[data-player]")) LUD.close(); });
+const luLoad = async (box, m, tarih) => {
+  if (!box || box.dataset.busy) return;
+  if (box.dataset.ok) return;
+  box.dataset.busy = 1;
+  box.innerHTML = `<p class="lu-h"><b>Kadrolar</b></p><p class="lu-msg">Kadrolar yükleniyor…</p>`;
+  const id = await luEventId(m, tarih);
+  const d = id ? await luSummary(id) : {};
+  delete box.dataset.busy;
+  const R = d.rosters || [], H = R.find(t => t.homeAway === "home"), A = R.find(t => t.homeAway === "away");
+  if (!id) { box.innerHTML = `<p class="lu-h"><b>Kadrolar</b></p><p class="lu-msg">Bu maç için kadro verisi bulunamadı.</p>`; box.dataset.ok = 1; return; }
+  if (!H || !A || !(H.roster || []).some(p => p.starter)) { box.innerHTML = `<p class="lu-h"><b>Kadrolar</b></p><p class="lu-msg">İlk 11'ler henüz açıklanmadı. Genelde maçtan yaklaşık 1 saat önce gelir.</p>`; return; }
+  box.dataset.ok = 1;
+  box.innerHTML = `<p class="lu-h"><b>Kadrolar</b><span>Oyuncuya dokun, profili açılsın</span></p><div class="lu-box">${luPitch(H, A, false)}</div>`;
+  box.querySelector(".lu-big").addEventListener("click", ev => { ev.preventDefault(); luOpen(H, A); });
+};
+
 const showTicket = k => {
   const [t, c] = LABEL[k.sonuc] || LABEL.bekliyor;
   document.getElementById("latest-label").textContent = dstr(k.tarih) + (k.saat ? " · " + k.saat : "");
   const detail = (d, mac) => `<div class="dt">${d.uyari ? `<p class="warn">${esc(d.uyari)}</p>` : ""}<ul>${(d.notlar || []).map(n => `<li>${esc(n)}</li>`).join("")}</ul>${srcLinks(d.kaynak, mac, k.tarih)}</div>`;
   latest.innerHTML = k.maclar.map((m, i) =>
-    `<details class="tmd"><summary class="tm"><span class="who"><b><i class="ld" data-dot="${i}" hidden></i>${esc(m.mac)}</b><small data-sub="${i}">${esc(m.lig || "")}</small></span><span class="pick${m.sonuc === "tuttu" ? " w" : m.sonuc === "yatti" ? " l" : ""}">${esc(m.tahmin)}</span><span class="odd">${fo(m.oran)}</span>${m.detay ? `<span class="more">Neden bu tahmin?</span>` : ""}</summary><div class="evs" data-ev="${i}" hidden></div>${m.detay ? detail(m.detay, m.mac) : ""}</details>`).join("") +
+    `<details class="tmd"><summary class="tm"><span class="who"><b><i class="ld" data-dot="${i}" hidden></i>${esc(m.mac)}</b><small data-sub="${i}">${esc(m.lig || "")}</small></span><span class="pick${m.sonuc === "tuttu" ? " w" : m.sonuc === "yatti" ? " l" : ""}">${esc(m.tahmin)}</span><span class="odd">${fo(m.oran)}</span>${m.detay ? `<span class="more">Neden bu tahmin?</span>` : ""}</summary><div class="evs" data-ev="${i}" hidden></div><div class="lu" data-lu="${i}"></div>${m.detay ? detail(m.detay, m.mac) : ""}</details>`).join("") +
     (k.tekli ? `<div class="perf" aria-hidden="true"></div><div class="sf"><div><span>Bugün ayrı ayrı oynanan</span><b>${k.tekli} kupon</b></div><span class="stamp anim ${k.sonuc === "karisik" ? "w" : c}">${k.sonuc === "karisik" ? `${k.tuttu}/${k.tekli} tuttu` : t}</span></div>`
     : `<div class="perf" aria-hidden="true"></div><div class="sf"><div><span>Toplam oran</span><b>${fo(total(k))}</b></div><span class="stamp anim ${c}">${t}</span></div>`);
   const src = /^https:\/\//.test(k.kaynak || "") ? k.kaynak : "https://t.me/" + CH;
@@ -948,6 +1072,7 @@ const showTicket = k => {
   below.innerHTML = `<span></span><a class="tg" href="${esc(src)}" target="_blank" rel="noopener">${k.tekli ? `Kuponları ${where} gör` : `Kuponu ${where} aç`} →</a>`;
   setShare(k);
   startLive(k);
+  latest.querySelectorAll(".tmd").forEach((d, i) => d.addEventListener("toggle", () => { if (d.open) luLoad(d.querySelector("[data-lu]"), k.maclar[i], k.tarih); }));
 };
 
 /* Paylaş: kupon özeti + site bağlantısı (tutar/kazanç yok) */
@@ -1346,11 +1471,12 @@ const renderGunun = async (g, kuponlar, day = trDay(new Date())) => {
     const H = m.ev && sideOf(m.ev, "home"), A = m.ev && sideOf(m.ev, "away");
     const qs = norm(`${m.mac} ${H?.team.displayName || ""} ${A?.team.displayName || ""} ${m.lig || ""} ${LIGEN[m.sl] || ""}`);
     return `<details class="mr" data-i="${i}" data-eid="${esc(m.ev?.id || "")}" data-q="${esc(qs)}"><summary><span class="t">${esc(m.saat || "")}<i class="ld" data-dot="${i}" hidden></i></span><span class="tn"><b>${H ? tlogo(H.team.id, 18) : ""}${esc(hn || m.mac)}</b><b>${A ? tlogo(A.team.id, 18) : ""}${esc(an || "")}</b>${m.tahmin ? `<em class="gpk">${esc(m.tahmin)}${Number(m.oran) > 0 ? " · " + fo(m.oran) : ""}</em>` : ""}</span><span class="st" data-sub="${i}"></span></summary>
-      <div class="mb"><div class="evs" data-ev="${i}" hidden></div>${m.detay ? `<div class="yorum"><span>Kupon analizi</span>${m.detay.uyari ? `<p>${esc(m.detay.uyari)}</p>` : ""}<ul>${(m.detay.notlar || []).map(n => `<li>${esc(n)}</li>`).join("")}</ul></div>` : ""}${(m.notlar || []).length ? `<ul>${m.notlar.map(n => `<li>${esc(n)}</li>`).join("")}</ul>` : ""}${m.yorum ? `<div class="yorum"><span>Bizim yorum</span>${esc(m.yorum)}</div>` : ""}<div class="fms" data-form></div>${srcLinks(m.kaynak, m.mac, "", m.pm ? today : "", m.pm)}</div></details>`; };
+      <div class="mb"><div class="evs" data-ev="${i}" hidden></div><div class="lu" data-lu="${i}"></div>${m.detay ? `<div class="yorum"><span>Kupon analizi</span>${m.detay.uyari ? `<p>${esc(m.detay.uyari)}</p>` : ""}<ul>${(m.detay.notlar || []).map(n => `<li>${esc(n)}</li>`).join("")}</ul></div>` : ""}${(m.notlar || []).length ? `<ul>${m.notlar.map(n => `<li>${esc(n)}</li>`).join("")}</ul>` : ""}${m.yorum ? `<div class="yorum"><span>Bizim yorum</span>${esc(m.yorum)}</div>` : ""}<div class="fms" data-form></div>${srcLinks(m.kaynak, m.mac, "", m.pm ? today : "", m.pm)}</div></details>`; };
   gm.innerHTML = groups.length ? groups.map((G, n) => `<details class="lg${G.k ? " k" : ""}${G.fav ? " fv" : ""}" open data-q="${esc(norm(G.t + " " + (LIGEN[G.sl] || "")))}"><summary><h3>${G.star ? '<span class="str">★</span> ' : ""}${esc(G.t)}</h3>${G.sl && !CUP.has(G.sl) ? `<button type="button" class="stb" data-st="${G.sl}" data-stn="${esc(G.t)}">Puan durumu</button>` : ""}<small>${G.ids.length} maç</small></summary>
     <div class="stt" data-stt="${G.sl || ""}" hidden></div><div class="rows">${G.ids.map(row).join("")}</div></details>`).join("")
     : `<p class="gm-empty">${isToday ? "Bugün" : "Bu tarihte"} takip ettiğimiz liglerde maç yok.</p>`;
   gm.querySelectorAll(".mr").forEach(d => d.addEventListener("toggle", async () => {
+    if (d.open) luLoad(d.querySelector("[data-lu]"), all[+d.dataset.i], day);
     const box = d.querySelector("[data-form]");
     if (!d.open || box.dataset.done) return;
     box.dataset.done = 1;
@@ -1803,6 +1929,21 @@ document.addEventListener("click", ev => {
 paintFavs();
 
 /* Üst arama: takım, oyuncu, lig */
+/* Telefonda sabit üst çubuk: yüksekliği ölç, aşağı kaydırınca küçült */
+{
+  const TOP = document.querySelector(".top"), MQ = matchMedia("(max-width:899px)"), R = document.documentElement.style;
+  let mini = null;
+  const hdr = () => {
+    if (!MQ.matches) { TOP.classList.remove("mini"); mini = null; return; }
+    const m = scrollY > 60;
+    if (m !== mini) { mini = m; TOP.classList.toggle("mini", m); }
+    if (!m) R.setProperty("--toph", TOP.offsetHeight + "px");
+    R.setProperty("--hdr", TOP.offsetHeight + "px");
+  };
+  addEventListener("scroll", hdr, {passive: true});
+  addEventListener("resize", () => { mini = null; TOP.classList.remove("mini"); hdr(); });
+  hdr();
+}
 const hs = document.getElementById("hs"), hq = document.getElementById("hq"), hqres = document.getElementById("hqres"), hsb = document.getElementById("hs-open");
 const hsShow = on => { hs.hidden = !on; hsb.setAttribute("aria-expanded", on); if (on) { hq.focus(); teamIndex(); } else hqres.hidden = true; };
 hsb.addEventListener("click", () => hsShow(hs.hidden));
