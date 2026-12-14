@@ -496,97 +496,82 @@
     }
   ],
   "gunun_maclari": {
-    "tarih": "2026-12-13",
-    "baslik": "Süper Lig · Premier Lig · La Liga",
+    "tarih": "2026-12-14",
+    "baslik": "Süper Lig · Serie A · Premier Lig · La Liga",
     "maclar": [
       {
-        "saat": "16:00",
-        "mac": "Başakşehir – Çaykur Rizespor",
+        "saat": "20:00",
+        "mac": "Gaziantep FK – Beşiktaş",
         "lig": "Süper Lig",
         "notlar": [
-          "Başakşehir son 5 lig maçında 18 gol attı, 8 yedi; son maçı Fenerbahçe ile 2-2.",
-          "Rizespor son 5 maçta 9 gol attı, 6 yedi; son maçı Galatasaray'a 2-3 deplasman yenilgisi.",
+          "Gaziantep son 5 lig maçında 1 gol attı, 9 yedi; 5 maçın hepsini kaybetti (son maç Konyaspor'a 0-2 deplasman).",
+          "Beşiktaş son 5 lig maçında 16 gol attı, 7 yedi; 3 galibiyet, 2 beraberlik (son maç Samsunspor'a 6-2).",
           "(Notlar ESPN'deki lig maçlarına dayanır; kupa maçları dahil olmayabilir.)"
         ],
-        "yorum": "Başakşehir'in gol üretimi yüksek, iki takımın da son maçları gollü bitti; gol beklentisi mantıklı, net taraf sayılarla belirgin değil.",
+        "yorum": "Beşiktaş'ın gol üretimi yüksek, Gaziantep son 5 maçta yalnızca 1 gol atabildi. Veriler deplasman tarafını öne çıkarıyor; yine de tek maç riski var.",
         "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/7914",
-          "https://www.espn.com/soccer/team/results/_/id/7656"
+          "https://www.espn.com/soccer/team/results/_/id/20070",
+          "https://www.espn.com/soccer/team/results/_/id/1895"
         ]
       },
       {
-        "saat": "16:00",
-        "mac": "Atlético Madrid – Valencia",
-        "lig": "La Liga",
+        "saat": "20:30",
+        "mac": "Atalanta – Genoa",
+        "lig": "Serie A",
         "notlar": [
-          "Atlético son 5 lig maçında 13 gol attı, 12 yedi; son maçı Betis ile 5-6 (iç saha).",
-          "Valencia son 5 maçta 6 gol attı, 4 yedi; son maçta Getafe'yi 3-0 yendi.",
+          "Atalanta son 5 lig maçında 9 gol attı, 10 yedi; son maçı Lazio ile 2-2.",
+          "Genoa son 5 lig maçında 7 gol attı, 9 yedi; son maçı Torino ile 2-2 (iç saha).",
           "(Notlar ESPN'deki lig maçlarına dayanır; kupa maçları dahil olmayabilir.)"
         ],
-        "yorum": "Atlético'nun maçları çok gollü bitiyor; Valencia savunması daha derli toplu. Gol beklentisi mantıklı, net taraf yok.",
+        "yorum": "İki takımın da savunması gol yiyor; gollü bir maç beklentisi sayılarla uyumlu, net taraf yok.",
         "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/1068",
-          "https://www.espn.com/soccer/team/results/_/id/94"
+          "https://www.espn.com/soccer/team/results/_/id/105",
+          "https://www.espn.com/soccer/team/results/_/id/3263"
         ]
       },
       {
-        "saat": "17:00",
-        "mac": "Arsenal – Bournemouth",
-        "lig": "Premier Lig",
+        "saat": "22:45",
+        "mac": "Juventus – Monza",
+        "lig": "Serie A",
         "notlar": [
-          "Arsenal son 5 maçta 7 gol attı, 6 yedi; son 4 maçının üçü beraberlik (2-2, 1-1, 1-1).",
-          "Bournemouth son 5 maçta 6 gol attı, 4 yedi; son maçta Hull'a 0-2 kaybetti.",
+          "Juventus son 5 lig maçında 12 gol attı, 5 yedi; son iç saha maçında Udinese'yi 4-0 yendi.",
+          "Monza son 5 lig maçında 6 gol attı, 7 yedi; son maçta Como'yu 2-0 yendi, öncesinde Roma'ya 0-4 kaybetti.",
           "(Notlar ESPN'deki lig maçlarına dayanır; kupa maçları dahil olmayabilir.)"
         ],
-        "yorum": "Arsenal'in beraberlik eğilimi ve Bournemouth'un düşük skorlu maçları dikkat çekiyor; net taraf yok.",
+        "yorum": "Juventus'un gol ve savunma sayıları daha iyi; ev sahibi tarafı sayılarla öne çıkıyor.",
         "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/359",
-          "https://www.espn.com/soccer/team/results/_/id/349"
-        ]
-      },
-      {
-        "saat": "19:00",
-        "mac": "Trabzonspor – Fenerbahçe",
-        "lig": "Süper Lig",
-        "notlar": [
-          "Trabzonspor son 5 lig maçında 9 gol attı, hiç yemedi; 5 maçın hepsini kazandı.",
-          "Fenerbahçe son 5 maçta 13 gol attı, 6 yedi; son iki maçı 3-0 galibiyet ve 2-2 beraberlikti.",
-          "(Notlar ESPN'deki lig maçlarına dayanır; kupa maçları dahil olmayabilir.)"
-        ],
-        "yorum": "Trabzonspor'un savunma serisi güçlü, Fenerbahçe'nin hücum üretimi yüksek. İki takım da gol yemeden ya da atmadan çıkma eğiliminde değil; net taraf yok.",
-        "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/997",
-          "https://www.espn.com/soccer/team/results/_/id/436"
-        ]
-      },
-      {
-        "saat": "22:00",
-        "mac": "Manchester United – Crystal Palace",
-        "lig": "Premier Lig",
-        "notlar": [
-          "Manchester United son 5 maçta 8 gol attı, 15 yedi; son maçı Coventry'ye 3-1 galibiyet.",
-          "Crystal Palace son 5 maçta 9 gol attı, 14 yedi; son 5 maçta galibiyeti yok (3 yenilgi, Aston Villa ile 3-3).",
-          "(Notlar ESPN'deki lig maçlarına dayanır; kupa maçları dahil olmayabilir.)"
-        ],
-        "yorum": "İki takım da çok gol yiyor; gollü maç beklentisi sayılarla destekleniyor, net taraf yok.",
-        "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/360",
-          "https://www.espn.com/soccer/team/results/_/id/384"
+          "https://www.espn.com/soccer/team/results/_/id/111",
+          "https://www.espn.com/soccer/team/results/_/id/4007"
         ]
       },
       {
         "saat": "23:00",
-        "mac": "Real Madrid – Osasuna",
-        "lig": "La Liga",
+        "mac": "Hull City – Tottenham Hotspur",
+        "lig": "Premier Lig",
         "notlar": [
-          "Real Madrid son 5 maçta 11 gol attı, 4 yedi; son maçı Athletic Club ile 1-1.",
-          "Osasuna son 5 maçta 6 gol attı, 4 yedi; son maçında Elche'yi 2-0 yendi.",
+          "Hull City son 5 lig maçında 8 gol attı, 4 yedi; son maçta Bournemouth'u 2-0 yendi.",
+          "Tottenham son 5 lig maçında 6 gol attı, 3 yedi; son iki maçı 1-1 (Fulham, Arsenal).",
           "(Notlar ESPN'deki lig maçlarına dayanır; kupa maçları dahil olmayabilir.)"
         ],
-        "yorum": "Real Madrid hücumda üstün görünüyor ancak son maçta beraberlik ve Alavés yenilgisi var; ev sahibi hafif öne çıkıyor ama net taraf denemez.",
+        "yorum": "İki takımın da yediği gol az; düşük skorlu bir maç mantıklı, net taraf yok.",
         "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/86",
-          "https://www.espn.com/soccer/team/results/_/id/97"
+          "https://www.espn.com/soccer/team/results/_/id/306",
+          "https://www.espn.com/soccer/team/results/_/id/367"
+        ]
+      },
+      {
+        "saat": "23:00",
+        "mac": "Espanyol – Celta Vigo",
+        "lig": "La Liga",
+        "notlar": [
+          "Espanyol son 5 lig maçında 4 gol attı, 2 yedi; son 5 maçta 3 beraberlik, son maç Alavés ile 2-2.",
+          "Celta Vigo son 5 lig maçında 3 gol attı, 11 yedi; son maçta Barcelona'ya 1-4 yenildi.",
+          "(Notlar ESPN'deki lig maçlarına dayanır; kupa maçları dahil olmayabilir.)"
+        ],
+        "yorum": "Celta savunmada zorlanıyor (5 maçta 11 gol yedi); Espanyol yenilgisizlik serisinde. Ev sahibi tarafı veriyle öne çıkıyor, tek maç riski var.",
+        "kaynak": [
+          "https://www.espn.com/soccer/team/results/_/id/88",
+          "https://www.espn.com/soccer/team/results/_/id/85"
         ]
       }
     ]
