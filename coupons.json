@@ -19,7 +19,10 @@
               "https://www.espn.com/soccer/team/results/_/id/20070",
               "https://www.espn.com/soccer/team/results/_/id/1895"
             ]
-          }
+          },
+          "sonuc": "tuttu",
+          "skor": "1-3 (İY 0-0)",
+          "sonuc_kaynak": "ESPN (otomatik)"
         },
         {
           "mac": "Hull City – Tottenham",
