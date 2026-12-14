@@ -10,6 +10,10 @@ GERCEK_API = "https://v3.football.api-sports.io"
 # Test sunucusu yalnızca bu bilgisayarın kendisi (localhost) olabilir; anahtar başka bir adrese asla gitmez.
 _TEST = os.environ.get("AF_TEST_API", "")
 API = _TEST if _TEST.startswith(("http://127.0.0.1:", "http://localhost:")) else GERCEK_API
+# Anahtar RapidAPI'den alındıysa yalnızca bu adreste çalışır; doğrudan adres anahtarı reddederse buna geçilir.
+RAPID_HOST = "api-football-v1.p.rapidapi.com"
+RAPID_API = "https://" + RAPID_HOST + "/v3"
+rapid = False
 KUPON = sys.argv[1] if len(sys.argv) > 1 else "coupons.json"
 CIKTI = sys.argv[2] if len(sys.argv) > 2 else "form.json"
 BEKLE = 0 if API != GERCEK_API else 7  # saniye; dakikada 10 isteği aşmamak için
@@ -18,6 +22,10 @@ istek = 0
 
 
 class Dur(Exception):
+    pass
+
+
+class AnahtarHata(Exception):
     pass
 
 
@@ -42,20 +50,38 @@ def metin(v, n=60):
 
 
 def get(yol, **q):
-    global istek
+    global istek, rapid
     if istek:
         time.sleep(BEKLE)
     istek += 1
-    url = API + yol + "?" + urllib.parse.urlencode(q)
-    if not url.startswith(API + "/"):
+    taban = RAPID_API if rapid else API
+    url = taban + yol + "?" + urllib.parse.urlencode(q)
+    if not url.startswith(taban + "/"):
         sys.exit("Geçersiz istek adresi.")
-    req = urllib.request.Request(url, headers={"x-apisports-key": KEY, "User-Agent": "SayonaraAnaliz"})
-    with ACICI.open(req, timeout=30) as r:
+    bas = {"x-rapidapi-key": KEY, "x-rapidapi-host": RAPID_HOST} if rapid else {"x-apisports-key": KEY}
+    req = urllib.request.Request(url, headers={**bas, "User-Agent": "SayonaraAnaliz"})
+    try:
+        r = ACICI.open(req, timeout=30)
+    except urllib.error.HTTPError as e:
+        if e.code in (401, 403):
+            if not rapid and API == GERCEK_API:
+                print("Doğrudan adres anahtarı kabul etmedi; RapidAPI adresi deneniyor.")
+                rapid = True
+                return get(yol, **q)
+            raise AnahtarHata()
+        raise
+    with r:
         kalan = r.headers.get("x-ratelimit-requests-remaining")
         d = json.load(r)
     hata = d.get("errors")
     if hata:
         m = json.dumps(hata, ensure_ascii=False)
+        if any(k in m.lower() for k in ("token", "application key", "api key")):
+            if not rapid and API == GERCEK_API:
+                print("Doğrudan adres anahtarı kabul etmedi; RapidAPI adresi deneniyor.")
+                rapid = True
+                return get(yol, **q)
+            raise AnahtarHata()
         print(f"API-Football hata verdi ({yol}): {m}")
         if any(k in m.lower() for k in ("plan", "season", "subscription")):
             print("Ücretsiz plan bu veriye izin vermiyor olabilir.")
@@ -183,6 +209,10 @@ def main():
     except Dur:
         for a, v in eski.items():
             yeni.setdefault(a, v)
+    except AnahtarHata:
+        print("API_FOOTBALL_KEY ne API-Football'da ne RapidAPI'de kabul edildi. Anahtarı kontrol edin "
+              "(dashboard.api-football.com > Account ya da RapidAPI > Apps). Dosya değiştirilmedi.")
+        sys.exit(1)
     yeni = {a: v for a, v in yeni.items() if a.split("|")[0] >= (datetime.date.today() - datetime.timedelta(days=3)).isoformat()}
     sade = lambda d: {a: {k: v for k, v in x.items() if k != "eksik_saat"} for a, x in d.items()}
     if sade(yeni) == sade(eski):
