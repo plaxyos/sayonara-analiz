@@ -2,7 +2,7 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-MPhFmGNfvKAgNdtRvhLebf7LEpzD8H86yiut+nsrmD0=' 'sha256-UxDfQgDdhgk2lwGG3D9Du7EHMgXNevHQ+VCQlXhFwtY=' 'sha256-n9EwkKSXN5JboF7t5QVKSvO6lakm4+9GwqLNkovsAcY=' https://telegram.org; style-src 'self' 'unsafe-inline'; font-src data:; img-src 'self' data: https://a.espncdn.com https://commons.wikimedia.org https://upload.wikimedia.org https://thumb.wikimedia.org; connect-src 'self' https://site.web.api.espn.com https://sports.core.api.espn.com https://www.wikidata.org https://commons.wikimedia.org https://plaxyos.github.io; frame-src https://t.me; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-MPhFmGNfvKAgNdtRvhLebf7LEpzD8H86yiut+nsrmD0=' 'sha256-UxDfQgDdhgk2lwGG3D9Du7EHMgXNevHQ+VCQlXhFwtY=' 'sha256-JXeyVNrd54cajsBMsW2HZgi+QL8+CEPQdspRoVCpgsc=' https://telegram.org; style-src 'self' 'unsafe-inline'; font-src data:; img-src 'self' data: https://a.espncdn.com https://commons.wikimedia.org https://upload.wikimedia.org https://thumb.wikimedia.org; connect-src 'self' https://site.web.api.espn.com https://sports.core.api.espn.com https://www.wikidata.org https://commons.wikimedia.org https://plaxyos.github.io; frame-src https://t.me; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Sayonara Analiz</title>
 <meta name="description" content="Sayonara Analiz: maç analizleri, günlük kupon tahminleri, canlı skorlar, geçmiş kupon sonuçları ve istatistikler. Ücretsiz Telegram kanalına katıl.">
@@ -611,6 +611,14 @@ dialog.lud[open]{display:flex;flex-direction:column}
 .lu-bench small{color:var(--mute);display:inline-block;min-width:24px}
 .lu-in{color:var(--win);font-size:11px;margin-left:4px}
 @media(max-width:560px){.lu{padding:10px 14px 6px}.pitch{height:300px}.pl{width:54px}.pl span{max-width:54px;font-size:9.5px}.pl i{width:22px;height:22px;font-size:10.5px}#ludb{padding:10px 10px 14px}#ludb .pl{width:64px}#ludb .pl span{max-width:64px;font-size:10.5px}#ludb .pl i{width:26px;height:26px}dialog.lud{width:96vw}}
+.eks{margin:10px 0 4px;display:grid;gap:8px}
+.eks-h{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.7}
+.eks b{display:block;font-size:13px;margin-bottom:4px}
+.eks ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.eks li{display:flex;justify-content:space-between;gap:8px;font-size:13px}
+.eks p{margin:0;font-size:12px;opacity:.7}
+.ek{font-style:normal;font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;background:rgba(255,255,255,.08)}
+.ek.c{color:#ff6b6b}.ek.s{color:#f5b942}.ek.q{color:#9fb4c8}
 </style>
 </head>
 <body>
@@ -1066,8 +1074,14 @@ const afForm = () => AFF || (AFF = fetch("form.json?v=" + Math.floor(Date.now() 
   .then(d => { const N = v => Math.max(0, Math.floor(+v || 0)), out = {};
     const side = x => ({ad: String(x?.ad || ""), son: (Array.isArray(x?.son) ? x.son : []).slice(0, 5).map(y => ({r: ["G", "B", "M"].includes(y?.r) ? y.r : "B",
       g: N(y?.g), y: N(y?.y), op: String(y?.op || ""), ev: !!y?.ev, d: String(y?.d || "")}))});
-    for (const [key, v] of Object.entries(d?.maclar || {})) out[key] = {ev: side(v?.ev), dep: side(v?.dep)};
+    const eks = x => (Array.isArray(x) ? x : []).slice(0, 15).map(y => ({ad: String(y?.ad || ""), durum: ["cezalı", "sakat", "şüpheli"].includes(y?.durum) ? y.durum : ""})).filter(y => y.ad && y.durum);
+    for (const [key, v] of Object.entries(d?.maclar || {})) out[key] = {ev: side(v?.ev), dep: side(v?.dep), eksik: v?.eksik ? {ev: eks(v.eksik.ev), dep: eks(v.eksik.dep)} : null};
     return out; }));
+const eksHtml = af => {
+  if (!af.eksik) return "";
+  const side = (ad, l) => `<div><b>${esc(ad)}</b>${l.length ? `<ul>${l.map(x => `<li><span>${esc(x.ad)}</span><i class="ek ${x.durum === "cezalı" ? "c" : x.durum === "şüpheli" ? "q" : "s"}">${esc(x.durum)}</i></li>`).join("")}</ul>` : `<p>Bildirilen eksik yok.</p>`}</div>`;
+  return `<div class="eks"><span class="eks-h">Eksikler</span>${side(af.ev.ad, af.eksik.ev)}${side(af.dep.ad, af.eksik.dep)}</div>`;
+};
 const showTicket = k => {
   const [t, c] = LABEL[k.sonuc] || LABEL.bekliyor;
   document.getElementById("latest-label").textContent = dstr(k.tarih) + (k.saat ? " · " + k.saat : "");
@@ -1090,7 +1104,7 @@ const showTicket = k => {
     box.dataset.done = 1;
     const af = (await afForm())[`${k.tarih}|${m.mac}`];
     if (af && (af.ev.son.length || af.dep.son.length)) {
-      box.innerHTML = formHtml(af.ev.ad, af.ev.son) + formHtml(af.dep.ad, af.dep.son) + `<p class="fm-src">Veri: API-Football</p>`;
+      box.innerHTML = eksHtml(af) + formHtml(af.ev.ad, af.ev.son) + formHtml(af.dep.ad, af.dep.son) + `<p class="fm-src">Veri: API-Football</p>`;
       return;
     }
     const ev = await luEvent(m, k.tarih);

@@ -1,7 +1,8 @@
-# Bekleyen kupon maçlarındaki iki takımın son 5 maçını API-Football'dan çekip form.json'a yazar.
+# Bekleyen kupon maçlarındaki iki takımın son 5 maçını ve eksik oyuncularını (sakat/cezalı)
+# API-Football'dan çekip form.json'a yazar. Form günde bir kez, eksikler her çalışmada yenilenir.
 # Site "Günün kuponu" kartında bu veriyi gösterir; günlük bulut görevi de analizi buna dayandırır.
 # Anahtar GitHub Secrets'taki API_FOOTBALL_KEY'den gelir; dosyaya ya da çıktıya hiç yazılmaz.
-# Ücretsiz plan: günde 100, dakikada 10 istek. Bir çalışma: gün başına 1 + takım başına 1 istek.
+# Ücretsiz plan: günde 100, dakikada 10 istek. Bir çalışma: gün başına 1 + takım başına 1 + maç başına 1 istek.
 import json, os, sys, time, datetime, unicodedata, re, urllib.request, urllib.parse, urllib.error
 
 KEY = os.environ.get("API_FOOTBALL_KEY", "").strip()
@@ -118,6 +119,27 @@ def son5(tid, once):
     return out[:5]
 
 
+def durum(oy):
+    # API metnini Türkçe kısa duruma çevir: cezalı / sakat / şüpheli
+    tur, neden = str(oy.get("type") or "").lower(), str(oy.get("reason") or "").lower()
+    if any(k in neden for k in ("suspen", "card", "ban")):
+        return "cezalı"
+    if "question" in tur or "doubt" in tur:
+        return "şüpheli"
+    return "sakat" if neden or tur else ""
+
+
+def eksikler(fid, ev_id, dep_id):
+    out = {"ev": [], "dep": []}
+    for x in get("/injuries", fixture=fid, timezone=TZ).get("response", []):
+        oy, tid = x.get("player") or {}, sayi((x.get("team") or {}).get("id"))
+        taraf = "ev" if tid == ev_id else "dep" if tid == dep_id else None
+        ad, d = metin(oy.get("name")), durum(oy)
+        if taraf and ad and d and not any(e["ad"] == ad for e in out[taraf]):
+            out[taraf].append({"ad": ad, "durum": d, "neden": metin(oy.get("reason"), 40)})
+    return out
+
+
 def main():
     if not KEY:
         print("API_FOOTBALL_KEY bulunamadı. GitHub > Settings > Secrets and variables > Actions bölümüne ekleyin.")
@@ -135,8 +157,11 @@ def main():
     try:
         for tarih, mac, ev_ad, dep_ad in istenen:
             anahtar = f"{tarih}|{mac}"
-            if eski.get(anahtar, {}).get("alindi") == bugun:
-                yeni[anahtar] = eski[anahtar]
+            e = eski.get(anahtar, {})
+            if e.get("alindi") == bugun and e.get("fid"):
+                yeni[anahtar] = dict(e)
+                yeni[anahtar]["eksik"] = eksikler(e["fid"], e["ev"].get("id"), e["dep"].get("id"))
+                yeni[anahtar]["eksik_saat"] = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ")
                 continue
             if tarih not in gunler:
                 gunler[tarih] = get("/fixtures", date=tarih, timezone=TZ).get("response", [])
@@ -147,15 +172,20 @@ def main():
                 continue
             H, A = fx["teams"]["home"], fx["teams"]["away"]
             once = (fx.get("fixture") or {}).get("date", "")
-            yeni[anahtar] = {"lig": metin((fx.get("league") or {}).get("name")), "saat": metin(once, 30), "alindi": bugun,
-                             "ev": {"ad": metin(H.get("name")), "son": son5(sayi(H.get("id")), once)},
-                             "dep": {"ad": metin(A.get("name")), "son": son5(sayi(A.get("id")), once)}}
+            fid, hid, aid = sayi((fx.get("fixture") or {}).get("id")), sayi(H.get("id")), sayi(A.get("id"))
+            yeni[anahtar] = {"lig": metin((fx.get("league") or {}).get("name")), "saat": metin(once, 30), "alindi": bugun, "fid": fid,
+                             "ev": {"id": hid, "ad": metin(H.get("name")), "son": son5(hid, once)},
+                             "dep": {"id": aid, "ad": metin(A.get("name")), "son": son5(aid, once)}}
+            if fid:
+                yeni[anahtar]["eksik"] = eksikler(fid, hid, aid)
+                yeni[anahtar]["eksik_saat"] = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ")
             print(f"Alındı: {mac}")
     except Dur:
         for a, v in eski.items():
             yeni.setdefault(a, v)
     yeni = {a: v for a, v in yeni.items() if a.split("|")[0] >= (datetime.date.today() - datetime.timedelta(days=3)).isoformat()}
-    if yeni == eski:
+    sade = lambda d: {a: {k: v for k, v in x.items() if k != "eksik_saat"} for a, x in d.items()}
+    if sade(yeni) == sade(eski):
         print(f"Değişiklik yok ({istek} istek).")
         return
     with open(CIKTI, "w", encoding="utf-8") as f:
