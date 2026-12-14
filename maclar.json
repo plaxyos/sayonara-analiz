@@ -1,6 +1,86 @@
 {
   "maclar": [
     {
+      "tarih": "2026-12-14",
+      "saat": "23:00",
+      "mac": "Hull City – Tottenham Hotspur",
+      "lig": "Premier Lig",
+      "notlar": [
+        "Hull City son 5 lig maçında 8 gol attı, 4 yedi; son maçta Bournemouth'u 2-0 yendi.",
+        "Tottenham son 5 lig maçında 6 gol attı, 3 yedi; son iki maçı 1-1 (Fulham, Arsenal).",
+        "(Notlar ESPN'deki lig maçlarına dayanır; kupa maçları dahil olmayabilir.)"
+      ],
+      "yorum": "İki takımın da yediği gol az; düşük skorlu bir maç mantıklı, net taraf yok.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/306",
+        "https://www.espn.com/soccer/team/results/_/id/367"
+      ]
+    },
+    {
+      "tarih": "2026-12-14",
+      "saat": "23:00",
+      "mac": "Espanyol – Celta Vigo",
+      "lig": "La Liga",
+      "notlar": [
+        "Espanyol son 5 lig maçında 4 gol attı, 2 yedi; son 5 maçta 3 beraberlik, son maç Alavés ile 2-2.",
+        "Celta Vigo son 5 lig maçında 3 gol attı, 11 yedi; son maçta Barcelona'ya 1-4 yenildi.",
+        "(Notlar ESPN'deki lig maçlarına dayanır; kupa maçları dahil olmayabilir.)"
+      ],
+      "yorum": "Celta savunmada zorlanıyor (5 maçta 11 gol yedi); Espanyol yenilgisizlik serisinde. Ev sahibi tarafı veriyle öne çıkıyor, tek maç riski var.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/88",
+        "https://www.espn.com/soccer/team/results/_/id/85"
+      ]
+    },
+    {
+      "tarih": "2026-12-14",
+      "saat": "22:45",
+      "mac": "Juventus – Monza",
+      "lig": "Serie A",
+      "notlar": [
+        "Juventus son 5 lig maçında 12 gol attı, 5 yedi; son iç saha maçında Udinese'yi 4-0 yendi.",
+        "Monza son 5 lig maçında 6 gol attı, 7 yedi; son maçta Como'yu 2-0 yendi, öncesinde Roma'ya 0-4 kaybetti.",
+        "(Notlar ESPN'deki lig maçlarına dayanır; kupa maçları dahil olmayabilir.)"
+      ],
+      "yorum": "Juventus'un gol ve savunma sayıları daha iyi; ev sahibi tarafı sayılarla öne çıkıyor.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/111",
+        "https://www.espn.com/soccer/team/results/_/id/4007"
+      ]
+    },
+    {
+      "tarih": "2026-12-14",
+      "saat": "20:30",
+      "mac": "Atalanta – Genoa",
+      "lig": "Serie A",
+      "notlar": [
+        "Atalanta son 5 lig maçında 9 gol attı, 10 yedi; son maçı Lazio ile 2-2.",
+        "Genoa son 5 lig maçında 7 gol attı, 9 yedi; son maçı Torino ile 2-2 (iç saha).",
+        "(Notlar ESPN'deki lig maçlarına dayanır; kupa maçları dahil olmayabilir.)"
+      ],
+      "yorum": "İki takımın da savunması gol yiyor; gollü bir maç beklentisi sayılarla uyumlu, net taraf yok.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/105",
+        "https://www.espn.com/soccer/team/results/_/id/3263"
+      ]
+    },
+    {
+      "tarih": "2026-12-14",
+      "saat": "20:00",
+      "mac": "Gaziantep FK – Beşiktaş",
+      "lig": "Süper Lig",
+      "notlar": [
+        "Gaziantep son 5 lig maçında 1 gol attı, 9 yedi; 5 maçın hepsini kaybetti (son maç Konyaspor'a 0-2 deplasman).",
+        "Beşiktaş son 5 lig maçında 16 gol attı, 7 yedi; 3 galibiyet, 2 beraberlik (son maç Samsunspor'a 6-2).",
+        "(Notlar ESPN'deki lig maçlarına dayanır; kupa maçları dahil olmayabilir.)"
+      ],
+      "yorum": "Beşiktaş'ın gol üretimi yüksek, Gaziantep son 5 maçta yalnızca 1 gol atabildi. Veriler deplasman tarafını öne çıkarıyor; yine de tek maç riski var.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/20070",
+        "https://www.espn.com/soccer/team/results/_/id/1895"
+      ]
+    },
+    {
       "tarih": "2026-12-13",
       "saat": "23:00",
       "mac": "Real Madrid – Osasuna",
