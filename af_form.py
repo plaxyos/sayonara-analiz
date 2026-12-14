@@ -125,8 +125,9 @@ def bekleyenler(kup):
                 yield k["tarih"], m["mac"], parca[0], parca[1]
 
 
-def son5(tid, once):
-    d = get("/fixtures", team=tid, last=10, timezone=TZ)
+def son5(tid, once, sezon):
+    # Ücretsiz plan "last" parametresine izin vermiyor: takımın sezondaki tüm maçları tek istekte alınır, en yeni 5'i seçilir.
+    d = get("/fixtures", team=tid, season=sezon, timezone=TZ)
     out = []
     for f in d.get("response", []):
         fx, te, go = f.get("fixture") or {}, f.get("teams") or {}, f.get("goals") or {}
@@ -199,9 +200,10 @@ def main():
             H, A = fx["teams"]["home"], fx["teams"]["away"]
             once = (fx.get("fixture") or {}).get("date", "")
             fid, hid, aid = sayi((fx.get("fixture") or {}).get("id")), sayi(H.get("id")), sayi(A.get("id"))
+            sezon = sayi((fx.get("league") or {}).get("season")) or (datetime.date.today().year if datetime.date.today().month >= 7 else datetime.date.today().year - 1)
             yeni[anahtar] = {"lig": metin((fx.get("league") or {}).get("name")), "saat": metin(once, 30), "alindi": bugun, "fid": fid,
-                             "ev": {"id": hid, "ad": metin(H.get("name")), "son": son5(hid, once)},
-                             "dep": {"id": aid, "ad": metin(A.get("name")), "son": son5(aid, once)}}
+                             "ev": {"id": hid, "ad": metin(H.get("name")), "son": son5(hid, once, sezon)},
+                             "dep": {"id": aid, "ad": metin(A.get("name")), "son": son5(aid, once, sezon)}}
             if fid:
                 yeni[anahtar]["eksik"] = eksikler(fid, hid, aid)
                 yeni[anahtar]["eksik_saat"] = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%MZ")
