@@ -2,52 +2,6 @@
   "kuponlar": [
     {
       "tarih": "2026-12-14",
-      "saat": "22:45",
-      "maclar": [
-        {
-          "mac": "Latina – Livorno",
-          "lig": "",
-          "tahmin": "MS 1 & 2,5 Alt",
-          "oran": 3.43,
-          "detay": {
-            "notlar": [
-              "Tercih: Latina kazanır ve maçta en fazla 2 gol olur (MS 1 & 2,5 Alt, 3,43).",
-              "Neden: Takımların son 3 hafta içindeki maç sonuçları güvenilir kaynakta bulunamadı (ESPN kayıtları Ağustos-Ekim 2026'da kalıyor); güncel form sayılarıyla gerekçe yazılamadı.",
-              "Risk: Güncel form, eksik oyuncu ve cezalı bilgisi doğrulanamadı; bu tercih güncel veriye dayanmıyor."
-            ]
-          }
-        }
-      ],
-      "sonuc": "bekliyor",
-      "kaynak": "https://t.me/SayonaraAnaliz/212"
-    },
-    {
-      "tarih": "2026-12-14",
-      "saat": "22:30",
-      "maclar": [
-        {
-          "mac": "Eldense – Andorra",
-          "lig": "Segunda División",
-          "tahmin": "İki Yarıda da 1,5 Üst",
-          "oran": 5.96,
-          "detay": {
-            "notlar": [
-              "Tercih: Maçın her iki yarısında da en az 2 gol olur (İki Yarıda da 1,5 Üst, 5,96).",
-              "Neden: Takımların son 3 hafta içindeki maç sonuçları güvenilir kaynakta bulunamadı (ESPN kayıtları Ağustos-Ekim 2026'da kalıyor); güncel form sayılarıyla gerekçe yazılamadı.",
-              "Risk: Güncel form, eksik oyuncu ve cezalı bilgisi doğrulanamadı; bu tercih güncel veriye dayanmıyor."
-            ],
-            "kaynak": [
-              "https://www.espn.com/soccer/team/results/_/id/7320",
-              "https://www.espn.com/soccer/team/results/_/id/20179"
-            ]
-          }
-        }
-      ],
-      "sonuc": "bekliyor",
-      "kaynak": "https://t.me/SayonaraAnaliz/213"
-    },
-    {
-      "tarih": "2026-12-14",
       "saat": "20:00",
       "maclar": [
         {
@@ -69,7 +23,7 @@
         },
         {
           "mac": "Hull City – Tottenham",
-          "lig": "",
+          "lig": "Premier Lig",
           "saat": "23:00",
           "tahmin": "KG Var",
           "oran": 1.65,
@@ -83,7 +37,7 @@
         },
         {
           "mac": "Latina – Livorno",
-          "lig": "",
+          "lig": "Serie C",
           "saat": "22:45",
           "tahmin": "MS 1",
           "oran": 1.56,
@@ -98,27 +52,6 @@
       ],
       "sonuc": "bekliyor",
       "kaynak": "https://t.me/SayonaraAnaliz/214"
-    },
-    {
-      "tarih": "2026-12-14",
-      "saat": "19:00",
-      "maclar": [
-        {
-          "mac": "Al-Sadd – Al-Rayyan",
-          "lig": "",
-          "tahmin": "İY KG Var",
-          "oran": 2.5,
-          "detay": {
-            "notlar": [
-              "Tercih: İlk yarıda iki takım da gol atar (İY KG Var, 2,50).",
-              "Neden: Takımların son 3 hafta içindeki maç sonuçları güvenilir kaynakta bulunamadı (ESPN kayıtları Ağustos-Ekim 2026'da kalıyor); güncel form sayılarıyla gerekçe yazılamadı.",
-              "Risk: Güncel form, eksik oyuncu ve cezalı bilgisi doğrulanamadı; bu tercih güncel veriye dayanmıyor."
-            ]
-          }
-        }
-      ],
-      "sonuc": "bekliyor",
-      "kaynak": "https://t.me/SayonaraAnaliz/209"
     },
     {
       "tarih": "2026-12-12",
