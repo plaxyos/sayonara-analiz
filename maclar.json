@@ -1,6 +1,108 @@
 {
   "maclar": [
     {
+      "tarih": "2026-12-15",
+      "saat": "23:00",
+      "mac": "Zaragoza – Barcelona",
+      "lig": "Copa del Rey",
+      "notlar": [
+        "Barcelona son 5 maçında 19 gol attı, 5 yedi; 5 maçın hepsini kazandı (son maç Málaga'ya 6-0, deplasman).",
+        "Zaragoza ESPN'de kupada Tudelano'yu 4-0, Burgos'u 5-0 yendi; 2 maçta 9 gol attı, yemedi.",
+        "Barcelona son maçlarında Manchester City'yi 2-1 yendi.",
+        "(Notlar ESPN'deki maç sonuçlarına dayanır; kupa maçları dahil olmayabilir. Eksik oyuncu verisi bulunamadı.)"
+      ],
+      "yorum": "Barcelona'nın form ve gol üretimi çok yüksek; Zaragoza'nın 9 golü alt lig rakiplerine karşıydı. Taraf Barcelona, gol beklentisi yüksek.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/91",
+        "https://www.espn.com/soccer/team/results/_/id/83"
+      ]
+    },
+    {
+      "tarih": "2026-12-15",
+      "saat": "23:00",
+      "mac": "Sevilla – Cartagena",
+      "lig": "Copa del Rey",
+      "notlar": [
+        "Sevilla son 5 maçında 11 gol attı, 4 yedi; 3 galibiyet, 2 beraberlik (son maç Elche 0-0, deplasman).",
+        "Sevilla kupada Atlético Paso'yu 8-1 yendi.",
+        "Cartagena ESPN'de kupada CD Minera'yı 2-1, Elche'yi 4-3 yendi (2 maçta 6 gol attı, 4 yedi).",
+        "(Notlar ESPN'deki maç sonuçlarına dayanır; kupa maçları dahil olmayabilir. Eksik oyuncu verisi bulunamadı.)"
+      ],
+      "yorum": "Sevilla'nın form ve seviye üstünlüğü belirgin; Cartagena savunmada gol yiyor, maçta gol beklentisi var.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/243",
+        "https://www.espn.com/soccer/team/results/_/id/5419"
+      ]
+    },
+    {
+      "tarih": "2026-12-15",
+      "saat": "23:00",
+      "mac": "Bologna – Palermo",
+      "lig": "İtalya Kupası",
+      "notlar": [
+        "Bologna son 5 Serie A maçında 5 gol attı, 4 yedi; 2 galibiyet, 2 beraberlik, 1 yenilgi (son maç Como'ya 1-2).",
+        "Palermo (Serie B) son 5 maçında 12 gol attı, 5 yedi; 3 galibiyet, 2 beraberlik (son maç Cesena'ya 1-0 deplasman).",
+        "Bologna'nın gol üretimi düşük, Palermo formda.",
+        "(Notlar ESPN'deki maç sonuçlarına dayanır; kupa maçları dahil olmayabilir. Eksik oyuncu verisi bulunamadı.)"
+      ],
+      "yorum": "Bologna lig farkıyla favori ama gol üretimi düşük ve Palermo formda; net taraf yok.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/107",
+        "https://www.espn.com/soccer/team/results/_/id/2923"
+      ]
+    },
+    {
+      "tarih": "2026-12-15",
+      "saat": "23:00",
+      "mac": "Antequera – Villarreal",
+      "lig": "Copa del Rey",
+      "notlar": [
+        "Villarreal son 5 maçında 13 gol attı, 5 yedi; 5 maçın hepsini kazandı (son maç Rayo'ya 2-0).",
+        "Antequera ESPN'de kupada Águilas'ı 2-0, Levante'yi 2-0 yendi.",
+        "Villarreal deplasmanda da kazanıyor (Celta 2-1, Sestao 2-1).",
+        "(Notlar ESPN'deki maç sonuçlarına dayanır; kupa maçları dahil olmayabilir. Eksik oyuncu verisi bulunamadı.)"
+      ],
+      "yorum": "Villarreal'in 5 maçlık galibiyet serisi var; Antequera kupada Levante'yi eledi ama Villarreal öne çıkıyor.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/9449",
+        "https://www.espn.com/soccer/team/results/_/id/102"
+      ]
+    },
+    {
+      "tarih": "2026-12-15",
+      "saat": "23:00",
+      "mac": "Manchester City – Bradford City",
+      "lig": "İngiltere Lig Kupası",
+      "notlar": [
+        "Manchester City son 5 maçta 9 gol attı, 9 yedi; 1 galibiyet, 3 beraberlik, 1 yenilgi (son maç Chelsea 3-3).",
+        "Bradford (League One) son 5 maçında 11 gol attı, 7 yedi; 3 galibiyet, 2 beraberlik (son maç AFC Wimbledon'a 2-1).",
+        "City son 5 maçta 9 gol yedi.",
+        "(Notlar ESPN'deki maç sonuçlarına dayanır; kupa maçları dahil olmayabilir. Eksik oyuncu verisi bulunamadı.)"
+      ],
+      "yorum": "City'nin kalitesi ve iç saha avantajı belirgin, ancak savunmada çok gol yiyor; Bradford'un gol bulma ihtimali var. Taraf City, gol beklentisi yüksek.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/382",
+        "https://www.espn.com/soccer/team/results/_/id/387"
+      ]
+    },
+    {
+      "tarih": "2026-12-15",
+      "saat": "21:00",
+      "mac": "Zamora – Real Betis",
+      "lig": "Copa del Rey",
+      "notlar": [
+        "Betis son 5 maçta 11 gol attı, 8 yedi; 1 galibiyet (Atlético'ya 6-5 deplasman), 1 kupa galibiyeti, 1 yenilgi, 2 beraberlik (son maç Racing'e 1-1).",
+        "Zamora ESPN'de yalnızca 2 kupa maçı görünüyor: Coruxo'ya 2-0 deplasman, Valladolid'i 1-0 (iç saha).",
+        "Betis son 5 maçta 8 gol yedi.",
+        "(Notlar ESPN'deki maç sonuçlarına dayanır; kupa maçları dahil olmayabilir. Eksik oyuncu verisi bulunamadı.)"
+      ],
+      "yorum": "Betis seviye olarak favori; ancak son 5 maçta 8 gol yemesi ve son iki maçta kazanamaması riski artırıyor.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/17565",
+        "https://www.espn.com/soccer/team/results/_/id/244"
+      ]
+    },
+    {
       "tarih": "2026-12-14",
       "saat": "23:00",
       "mac": "Hull City – Tottenham Hotspur",
