@@ -1,6 +1,85 @@
 {
   "maclar": [
     {
+      "tarih": "2026-12-16",
+      "saat": "23:00",
+      "mac": "Napoli – Fiorentina",
+      "lig": "İtalya Kupası",
+      "notlar": [
+        "Napoli son 5 maçta 5 gol attı, 5 yedi (1 G, 3 B, 1 M); son maçı Milan ile 1-1.",
+        "Fiorentina son 5 maçta 5 gol attı, 8 yedi; son maçı Parma deplasmanında 0-1 mağlubiyet.",
+        "Fiorentina son 3 deplasman maçının üçünde de gol atamadı.",
+        "Napoli son 5 maçta 3 beraberlik aldı."
+      ],
+      "yorum": "Fiorentina'nın deplasman golsüzlüğü Napoli lehine, ama Napoli'nin beraberlik eğilimi var; düşük skorlu bir maç beklenebilir.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/114",
+        "https://www.espn.com/soccer/team/results/_/id/109"
+      ]
+    },
+    {
+      "tarih": "2026-12-16",
+      "saat": "23:00",
+      "mac": "Liverpool – Bournemouth",
+      "lig": "Lig Kupası",
+      "notlar": [
+        "Liverpool son 5 maçta 4 gol attı, 7 yedi; son maçı Leeds ile 0-0, Porto'ya evinde 1-2 kaybetti.",
+        "Bournemouth son 5 maçta 5 gol attı, 10 yedi; son maçı Arsenal deplasmanında 1-4 yenilgi.",
+        "Bournemouth son 5 maçın 3'ünü kaybetti ve hepsinde 2+ gol yedi.",
+        "Liverpool formda değil (son 5'te 1 galibiyet) ama evinde rakibinin savunma verisi daha zayıf."
+      ],
+      "yorum": "Bournemouth'un yediği gol sayısı Liverpool lehine, fakat Liverpool'un da son 5 maçta 1 galibiyeti var; ev sahibi hafif önde, net taraf yok.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/364",
+        "https://www.espn.com/soccer/team/results/_/id/349"
+      ]
+    },
+    {
+      "tarih": "2026-12-16",
+      "saat": "23:00",
+      "mac": "Arosa – Atlético Madrid",
+      "lig": "İspanya Kral Kupası",
+      "notlar": [
+        "Maç önü güvenilir veri bulunamadı."
+      ],
+      "yorum": "Veri az. Yorum yazmıyoruz.",
+      "kaynak": ""
+    },
+    {
+      "tarih": "2026-12-16",
+      "saat": "22:30",
+      "mac": "Crystal Palace – Sunderland",
+      "lig": "Lig Kupası",
+      "notlar": [
+        "Palace son 5 maçta 10 gol attı, 11 yedi; son maçta Manchester United'ı 2-1 yendi.",
+        "Sunderland son 5 maçta 4 gol attı, 9 yedi; son maçı Nottingham Forest ile 2-2.",
+        "Sunderland son 5 maçın 2'sinde gol atamadı; Palace son 5 maçın hepsinde en az 1 gol yedi.",
+        "Palace son 5 maçta 2 mağlubiyet, 2 beraberlik, 1 galibiyet aldı."
+      ],
+      "yorum": "Palace'ın hücum üretimi Sunderland'den belirgin yüksek; ev sahibi tarafı hafif önde, ancak Palace'ın yediği gol sayısı yüksek.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/384",
+        "https://www.espn.com/soccer/team/results/_/id/366"
+      ]
+    },
+    {
+      "tarih": "2026-12-16",
+      "saat": "21:00",
+      "mac": "Girona – Alavés",
+      "lig": "İspanya Kral Kupası",
+      "notlar": [
+        "Girona (2. Lig) son 5 maçta 9 gol attı, 6 yedi; son maçı Granada deplasmanında 0-0.",
+        "Alavés son 5 maçta 12 gol attı, 7 yedi; son maçı Levante deplasmanında 3-3.",
+        "Alavés son 5 maçın 4'ünde 2+ gol attı; Girona son 3 deplasmanın ikisinde gol yedi.",
+        "Alavés La Liga'dan, Girona ise ikinci ligden geliyor."
+      ],
+      "yorum": "Alavés'in üst ligden olması ve gol ortalaması öne çıkıyor; iki takımın da gol bulması mantıklı görünüyor ama net taraf yok.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/9812",
+        "https://www.espn.com/soccer/team/results/_/id/96"
+      ]
+    },
+    {
       "tarih": "2026-12-15",
       "saat": "23:00",
       "mac": "Zaragoza – Barcelona",
