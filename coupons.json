@@ -561,104 +561,82 @@
     }
   ],
   "gunun_maclari": {
-    "tarih": "2026-12-15",
-    "baslik": "Copa del Rey · İtalya Kupası · İngiltere Lig Kupası",
+    "tarih": "2026-12-16",
+    "baslik": "Lig Kupası · Kral Kupası · İtalya Kupası",
     "maclar": [
       {
         "saat": "21:00",
-        "mac": "Zamora – Real Betis",
-        "lig": "Copa del Rey",
+        "mac": "Girona – Alavés",
+        "lig": "İspanya Kral Kupası",
         "notlar": [
-          "Betis son 5 maçta 11 gol attı, 8 yedi; 1 galibiyet (Atlético'ya 6-5 deplasman), 1 kupa galibiyeti, 1 yenilgi, 2 beraberlik (son maç Racing'e 1-1).",
-          "Zamora ESPN'de yalnızca 2 kupa maçı görünüyor: Coruxo'ya 2-0 deplasman, Valladolid'i 1-0 (iç saha).",
-          "Betis son 5 maçta 8 gol yedi.",
-          "(Notlar ESPN'deki maç sonuçlarına dayanır; kupa maçları dahil olmayabilir. Eksik oyuncu verisi bulunamadı.)"
+          "Girona (2. Lig) son 5 maçta 9 gol attı, 6 yedi; son maçı Granada deplasmanında 0-0.",
+          "Alavés son 5 maçta 12 gol attı, 7 yedi; son maçı Levante deplasmanında 3-3.",
+          "Alavés son 5 maçın 4'ünde 2+ gol attı; Girona son 3 deplasmanın ikisinde gol yedi.",
+          "Alavés La Liga'dan, Girona ise ikinci ligden geliyor."
         ],
-        "yorum": "Betis seviye olarak favori; ancak son 5 maçta 8 gol yemesi ve son iki maçta kazanamaması riski artırıyor.",
+        "yorum": "Alavés'in üst ligden olması ve gol ortalaması öne çıkıyor; iki takımın da gol bulması mantıklı görünüyor ama net taraf yok.",
         "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/17565",
-          "https://www.espn.com/soccer/team/results/_/id/244"
+          "https://www.espn.com/soccer/team/results/_/id/9812",
+          "https://www.espn.com/soccer/team/results/_/id/96"
+        ]
+      },
+      {
+        "saat": "22:30",
+        "mac": "Crystal Palace – Sunderland",
+        "lig": "Lig Kupası",
+        "notlar": [
+          "Palace son 5 maçta 10 gol attı, 11 yedi; son maçta Manchester United'ı 2-1 yendi.",
+          "Sunderland son 5 maçta 4 gol attı, 9 yedi; son maçı Nottingham Forest ile 2-2.",
+          "Sunderland son 5 maçın 2'sinde gol atamadı; Palace son 5 maçın hepsinde en az 1 gol yedi.",
+          "Palace son 5 maçta 2 mağlubiyet, 2 beraberlik, 1 galibiyet aldı."
+        ],
+        "yorum": "Palace'ın hücum üretimi Sunderland'den belirgin yüksek; ev sahibi tarafı hafif önde, ancak Palace'ın yediği gol sayısı yüksek.",
+        "kaynak": [
+          "https://www.espn.com/soccer/team/results/_/id/384",
+          "https://www.espn.com/soccer/team/results/_/id/366"
         ]
       },
       {
         "saat": "23:00",
-        "mac": "Zaragoza – Barcelona",
-        "lig": "Copa del Rey",
-        "notlar": [
-          "Barcelona son 5 maçında 19 gol attı, 5 yedi; 5 maçın hepsini kazandı (son maç Málaga'ya 6-0, deplasman).",
-          "Zaragoza ESPN'de kupada Tudelano'yu 4-0, Burgos'u 5-0 yendi; 2 maçta 9 gol attı, yemedi.",
-          "Barcelona son maçlarında Manchester City'yi 2-1 yendi.",
-          "(Notlar ESPN'deki maç sonuçlarına dayanır; kupa maçları dahil olmayabilir. Eksik oyuncu verisi bulunamadı.)"
-        ],
-        "yorum": "Barcelona'nın form ve gol üretimi çok yüksek; Zaragoza'nın 9 golü alt lig rakiplerine karşıydı. Taraf Barcelona, gol beklentisi yüksek.",
-        "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/91",
-          "https://www.espn.com/soccer/team/results/_/id/83"
-        ]
-      },
-      {
-        "saat": "23:00",
-        "mac": "Sevilla – Cartagena",
-        "lig": "Copa del Rey",
-        "notlar": [
-          "Sevilla son 5 maçında 11 gol attı, 4 yedi; 3 galibiyet, 2 beraberlik (son maç Elche 0-0, deplasman).",
-          "Sevilla kupada Atlético Paso'yu 8-1 yendi.",
-          "Cartagena ESPN'de kupada CD Minera'yı 2-1, Elche'yi 4-3 yendi (2 maçta 6 gol attı, 4 yedi).",
-          "(Notlar ESPN'deki maç sonuçlarına dayanır; kupa maçları dahil olmayabilir. Eksik oyuncu verisi bulunamadı.)"
-        ],
-        "yorum": "Sevilla'nın form ve seviye üstünlüğü belirgin; Cartagena savunmada gol yiyor, maçta gol beklentisi var.",
-        "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/243",
-          "https://www.espn.com/soccer/team/results/_/id/5419"
-        ]
-      },
-      {
-        "saat": "23:00",
-        "mac": "Bologna – Palermo",
+        "mac": "Napoli – Fiorentina",
         "lig": "İtalya Kupası",
         "notlar": [
-          "Bologna son 5 Serie A maçında 5 gol attı, 4 yedi; 2 galibiyet, 2 beraberlik, 1 yenilgi (son maç Como'ya 1-2).",
-          "Palermo (Serie B) son 5 maçında 12 gol attı, 5 yedi; 3 galibiyet, 2 beraberlik (son maç Cesena'ya 1-0 deplasman).",
-          "Bologna'nın gol üretimi düşük, Palermo formda.",
-          "(Notlar ESPN'deki maç sonuçlarına dayanır; kupa maçları dahil olmayabilir. Eksik oyuncu verisi bulunamadı.)"
+          "Napoli son 5 maçta 5 gol attı, 5 yedi (1 G, 3 B, 1 M); son maçı Milan ile 1-1.",
+          "Fiorentina son 5 maçta 5 gol attı, 8 yedi; son maçı Parma deplasmanında 0-1 mağlubiyet.",
+          "Fiorentina son 3 deplasman maçının üçünde de gol atamadı.",
+          "Napoli son 5 maçta 3 beraberlik aldı."
         ],
-        "yorum": "Bologna lig farkıyla favori ama gol üretimi düşük ve Palermo formda; net taraf yok.",
+        "yorum": "Fiorentina'nın deplasman golsüzlüğü Napoli lehine, ama Napoli'nin beraberlik eğilimi var; düşük skorlu bir maç beklenebilir.",
         "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/107",
-          "https://www.espn.com/soccer/team/results/_/id/2923"
+          "https://www.espn.com/soccer/team/results/_/id/114",
+          "https://www.espn.com/soccer/team/results/_/id/109"
         ]
       },
       {
         "saat": "23:00",
-        "mac": "Antequera – Villarreal",
-        "lig": "Copa del Rey",
+        "mac": "Liverpool – Bournemouth",
+        "lig": "Lig Kupası",
         "notlar": [
-          "Villarreal son 5 maçında 13 gol attı, 5 yedi; 5 maçın hepsini kazandı (son maç Rayo'ya 2-0).",
-          "Antequera ESPN'de kupada Águilas'ı 2-0, Levante'yi 2-0 yendi.",
-          "Villarreal deplasmanda da kazanıyor (Celta 2-1, Sestao 2-1).",
-          "(Notlar ESPN'deki maç sonuçlarına dayanır; kupa maçları dahil olmayabilir. Eksik oyuncu verisi bulunamadı.)"
+          "Liverpool son 5 maçta 4 gol attı, 7 yedi; son maçı Leeds ile 0-0, Porto'ya evinde 1-2 kaybetti.",
+          "Bournemouth son 5 maçta 5 gol attı, 10 yedi; son maçı Arsenal deplasmanında 1-4 yenilgi.",
+          "Bournemouth son 5 maçın 3'ünü kaybetti ve hepsinde 2+ gol yedi.",
+          "Liverpool formda değil (son 5'te 1 galibiyet) ama evinde rakibinin savunma verisi daha zayıf."
         ],
-        "yorum": "Villarreal'in 5 maçlık galibiyet serisi var; Antequera kupada Levante'yi eledi ama Villarreal öne çıkıyor.",
+        "yorum": "Bournemouth'un yediği gol sayısı Liverpool lehine, fakat Liverpool'un da son 5 maçta 1 galibiyeti var; ev sahibi hafif önde, net taraf yok.",
         "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/9449",
-          "https://www.espn.com/soccer/team/results/_/id/102"
+          "https://www.espn.com/soccer/team/results/_/id/364",
+          "https://www.espn.com/soccer/team/results/_/id/349"
         ]
       },
       {
         "saat": "23:00",
-        "mac": "Manchester City – Bradford City",
-        "lig": "İngiltere Lig Kupası",
+        "mac": "Arosa – Atlético Madrid",
+        "lig": "İspanya Kral Kupası",
         "notlar": [
-          "Manchester City son 5 maçta 9 gol attı, 9 yedi; 1 galibiyet, 3 beraberlik, 1 yenilgi (son maç Chelsea 3-3).",
-          "Bradford (League One) son 5 maçında 11 gol attı, 7 yedi; 3 galibiyet, 2 beraberlik (son maç AFC Wimbledon'a 2-1).",
-          "City son 5 maçta 9 gol yedi.",
-          "(Notlar ESPN'deki maç sonuçlarına dayanır; kupa maçları dahil olmayabilir. Eksik oyuncu verisi bulunamadı.)"
+          "Maç önü güvenilir veri bulunamadı."
         ],
-        "yorum": "City'nin kalitesi ve iç saha avantajı belirgin, ancak savunmada çok gol yiyor; Bradford'un gol bulma ihtimali var. Taraf City, gol beklentisi yüksek.",
-        "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/382",
-          "https://www.espn.com/soccer/team/results/_/id/387"
-        ]
+        "yorum": "Veri az. Yorum yazmıyoruz.",
+        "kaynak": ""
       }
     ]
   },
