@@ -561,82 +561,80 @@
     }
   ],
   "gunun_maclari": {
-    "tarih": "2026-12-16",
-    "baslik": "Lig Kupası · Kral Kupası · İtalya Kupası",
+    "tarih": "2026-12-17",
+    "baslik": "Konferans Ligi · Lig aşaması 6. hafta",
     "maclar": [
       {
-        "saat": "21:00",
-        "mac": "Girona – Alavés",
-        "lig": "İspanya Kral Kupası",
+        "saat": "23:00",
+        "mac": "Red Star Belgrade – Trabzonspor",
+        "lig": "Konferans Ligi",
         "notlar": [
-          "Girona (2. Lig) son 5 maçta 9 gol attı, 6 yedi; son maçı Granada deplasmanında 0-0.",
-          "Alavés son 5 maçta 12 gol attı, 7 yedi; son maçı Levante deplasmanında 3-3.",
-          "Alavés son 5 maçın 4'ünde 2+ gol attı; Girona son 3 deplasmanın ikisinde gol yedi.",
-          "Alavés La Liga'dan, Girona ise ikinci ligden geliyor."
+          "Red Star son 5 maçta 8 gol attı, 7 yedi; Gent'te 1-1, Iberia'da 1-0.",
+          "Trabzonspor son 5 maçta 9 gol attı, 4 yedi; Jablonec'i 2-0 yendi, Fenerbahçe'ye 1-3 kaybetti.",
+          "Trabzonspor son 2 deplasmanında (CSKA Sofia 2-1, Göztepe 1-0) kazandı."
         ],
-        "yorum": "Alavés'in üst ligden olması ve gol ortalaması öne çıkıyor; iki takımın da gol bulması mantıklı görünüyor ama net taraf yok.",
+        "yorum": "Trabzonspor'un savunma sayıları daha iyi, ancak Red Star evinde gol buluyor. Net taraf yok; gol beklentisi orta.",
         "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/9812",
-          "https://www.espn.com/soccer/team/results/_/id/96"
-        ]
-      },
-      {
-        "saat": "22:30",
-        "mac": "Crystal Palace – Sunderland",
-        "lig": "Lig Kupası",
-        "notlar": [
-          "Palace son 5 maçta 10 gol attı, 11 yedi; son maçta Manchester United'ı 2-1 yendi.",
-          "Sunderland son 5 maçta 4 gol attı, 9 yedi; son maçı Nottingham Forest ile 2-2.",
-          "Sunderland son 5 maçın 2'sinde gol atamadı; Palace son 5 maçın hepsinde en az 1 gol yedi.",
-          "Palace son 5 maçta 2 mağlubiyet, 2 beraberlik, 1 galibiyet aldı."
-        ],
-        "yorum": "Palace'ın hücum üretimi Sunderland'den belirgin yüksek; ev sahibi tarafı hafif önde, ancak Palace'ın yediği gol sayısı yüksek.",
-        "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/384",
-          "https://www.espn.com/soccer/team/results/_/id/366"
+          "https://www.espn.com/soccer/team/fixtures/_/id/2290",
+          "https://www.espn.com/soccer/team/fixtures/_/id/997"
         ]
       },
       {
         "saat": "23:00",
-        "mac": "Napoli – Fiorentina",
-        "lig": "İtalya Kupası",
+        "mac": "Panathinaikos – Brighton",
+        "lig": "Konferans Ligi",
         "notlar": [
-          "Napoli son 5 maçta 5 gol attı, 5 yedi (1 G, 3 B, 1 M); son maçı Milan ile 1-1.",
-          "Fiorentina son 5 maçta 5 gol attı, 8 yedi; son maçı Parma deplasmanında 0-1 mağlubiyet.",
-          "Fiorentina son 3 deplasman maçının üçünde de gol atamadı.",
-          "Napoli son 5 maçta 3 beraberlik aldı."
+          "Panathinaikos son 5 maçta 11 gol attı, 6 yedi; Freiburg'a 1-2 yenildi, PAOK'u 2-1 geçti.",
+          "Brighton son 5 maçta 4 gol attı, 4 yedi; Monaco ile 2-2, Everton'a 2-1 galip.",
+          "Brighton son 5 maçın 3'ünde 0 gol attı."
         ],
-        "yorum": "Fiorentina'nın deplasman golsüzlüğü Napoli lehine, ama Napoli'nin beraberlik eğilimi var; düşük skorlu bir maç beklenebilir.",
+        "yorum": "Panathinaikos'un gol üretimi belirgin yüksek; Brighton'ın hücum verimi düşük. Ev sahibi lehine hafif eğilim var, ama net taraf yok.",
         "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/114",
-          "https://www.espn.com/soccer/team/results/_/id/109"
+          "https://www.espn.com/soccer/team/fixtures/_/id/443",
+          "https://www.espn.com/soccer/team/fixtures/_/id/331"
         ]
       },
       {
         "saat": "23:00",
-        "mac": "Liverpool – Bournemouth",
-        "lig": "Lig Kupası",
+        "mac": "Atalanta – Mjällby",
+        "lig": "Konferans Ligi",
         "notlar": [
-          "Liverpool son 5 maçta 4 gol attı, 7 yedi; son maçı Leeds ile 0-0, Porto'ya evinde 1-2 kaybetti.",
-          "Bournemouth son 5 maçta 5 gol attı, 10 yedi; son maçı Arsenal deplasmanında 1-4 yenilgi.",
-          "Bournemouth son 5 maçın 3'ünü kaybetti ve hepsinde 2+ gol yedi.",
-          "Liverpool formda değil (son 5'te 1 galibiyet) ama evinde rakibinin savunma verisi daha zayıf."
+          "Atalanta son 5 maçta 16 gol attı, 6 yedi; Riga'yı 6-1, Genoa'yı 3-0 yendi.",
+          "Mjällby son 5 maçta 2 gol attı, 5 yedi; son 2 maçını 0-1 kaybetti."
         ],
-        "yorum": "Bournemouth'un yediği gol sayısı Liverpool lehine, fakat Liverpool'un da son 5 maçta 1 galibiyeti var; ev sahibi hafif önde, net taraf yok.",
+        "yorum": "Atalanta'nın hücum sayıları belirgin üstün; ev sahibi tarafı mantıklı görünüyor.",
         "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/364",
-          "https://www.espn.com/soccer/team/results/_/id/349"
+          "https://www.espn.com/soccer/team/fixtures/_/id/105",
+          "https://www.espn.com/soccer/team/fixtures/_/id/20301"
         ]
       },
       {
         "saat": "23:00",
-        "mac": "Arosa – Atlético Madrid",
-        "lig": "İspanya Kral Kupası",
+        "mac": "AS Monaco – Lincoln Red Imps",
+        "lig": "Konferans Ligi",
         "notlar": [
-          "Maç önü güvenilir veri bulunamadı."
+          "Monaco son 5 maçta 12 gol attı, 10 yedi; Rennes'e 2-4 yenildi.",
+          "Lincoln Red Imps son 5 maçta 4 gol attı, 12 yedi; son maçta Midtjylland'a 0-4 kaybetti."
         ],
-        "yorum": "Veri az. Yorum yazmıyoruz.",
-        "kaynak": ""
+        "yorum": "Monaco'nun hücumu üstün, savunması ise gol yiyor; ev sahibi galibiyeti ve gol beklentisi mantıklı.",
+        "kaynak": [
+          "https://www.espn.com/soccer/team/fixtures/_/id/174",
+          "https://www.espn.com/soccer/team/fixtures/_/id/17856"
+        ]
+      },
+      {
+        "saat": "23:00",
+        "mac": "Braga – Egnatia",
+        "lig": "Konferans Ligi",
+        "notlar": [
+          "Braga son 5 maçta 10 gol attı, 7 yedi; Benfica'ya 2-3, Brann'a 0-1 kaybetti.",
+          "Egnatia son 5 maçta 7 gol attı, 6 yedi; Kauno Zalgiris'i 3-1 yendi."
+        ],
+        "yorum": "Braga son iki maçını kaybetti, Egnatia formda. Net taraf yok; iki tarafın da gol bulma ihtimali var.",
+        "kaynak": [
+          "https://www.espn.com/soccer/team/fixtures/_/id/2994",
+          "https://www.espn.com/soccer/team/fixtures/_/id/21943"
+        ]
       }
     ]
   },
