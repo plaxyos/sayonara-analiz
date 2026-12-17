@@ -1,6 +1,83 @@
 {
   "maclar": [
     {
+      "tarih": "2026-12-17",
+      "saat": "23:00",
+      "mac": "Red Star Belgrade – Trabzonspor",
+      "lig": "Konferans Ligi",
+      "notlar": [
+        "Red Star son 5 maçta 8 gol attı, 7 yedi; Gent'te 1-1, Iberia'da 1-0.",
+        "Trabzonspor son 5 maçta 9 gol attı, 4 yedi; Jablonec'i 2-0 yendi, Fenerbahçe'ye 1-3 kaybetti.",
+        "Trabzonspor son 2 deplasmanında (CSKA Sofia 2-1, Göztepe 1-0) kazandı."
+      ],
+      "yorum": "Trabzonspor'un savunma sayıları daha iyi, ancak Red Star evinde gol buluyor. Net taraf yok; gol beklentisi orta.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/fixtures/_/id/2290",
+        "https://www.espn.com/soccer/team/fixtures/_/id/997"
+      ]
+    },
+    {
+      "tarih": "2026-12-17",
+      "saat": "23:00",
+      "mac": "Panathinaikos – Brighton",
+      "lig": "Konferans Ligi",
+      "notlar": [
+        "Panathinaikos son 5 maçta 11 gol attı, 6 yedi; Freiburg'a 1-2 yenildi, PAOK'u 2-1 geçti.",
+        "Brighton son 5 maçta 4 gol attı, 4 yedi; Monaco ile 2-2, Everton'a 2-1 galip.",
+        "Brighton son 5 maçın 3'ünde 0 gol attı."
+      ],
+      "yorum": "Panathinaikos'un gol üretimi belirgin yüksek; Brighton'ın hücum verimi düşük. Ev sahibi lehine hafif eğilim var, ama net taraf yok.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/fixtures/_/id/443",
+        "https://www.espn.com/soccer/team/fixtures/_/id/331"
+      ]
+    },
+    {
+      "tarih": "2026-12-17",
+      "saat": "23:00",
+      "mac": "Atalanta – Mjällby",
+      "lig": "Konferans Ligi",
+      "notlar": [
+        "Atalanta son 5 maçta 16 gol attı, 6 yedi; Riga'yı 6-1, Genoa'yı 3-0 yendi.",
+        "Mjällby son 5 maçta 2 gol attı, 5 yedi; son 2 maçını 0-1 kaybetti."
+      ],
+      "yorum": "Atalanta'nın hücum sayıları belirgin üstün; ev sahibi tarafı mantıklı görünüyor.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/fixtures/_/id/105",
+        "https://www.espn.com/soccer/team/fixtures/_/id/20301"
+      ]
+    },
+    {
+      "tarih": "2026-12-17",
+      "saat": "23:00",
+      "mac": "AS Monaco – Lincoln Red Imps",
+      "lig": "Konferans Ligi",
+      "notlar": [
+        "Monaco son 5 maçta 12 gol attı, 10 yedi; Rennes'e 2-4 yenildi.",
+        "Lincoln Red Imps son 5 maçta 4 gol attı, 12 yedi; son maçta Midtjylland'a 0-4 kaybetti."
+      ],
+      "yorum": "Monaco'nun hücumu üstün, savunması ise gol yiyor; ev sahibi galibiyeti ve gol beklentisi mantıklı.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/fixtures/_/id/174",
+        "https://www.espn.com/soccer/team/fixtures/_/id/17856"
+      ]
+    },
+    {
+      "tarih": "2026-12-17",
+      "saat": "23:00",
+      "mac": "Braga – Egnatia",
+      "lig": "Konferans Ligi",
+      "notlar": [
+        "Braga son 5 maçta 10 gol attı, 7 yedi; Benfica'ya 2-3, Brann'a 0-1 kaybetti.",
+        "Egnatia son 5 maçta 7 gol attı, 6 yedi; Kauno Zalgiris'i 3-1 yendi."
+      ],
+      "yorum": "Braga son iki maçını kaybetti, Egnatia formda. Net taraf yok; iki tarafın da gol bulma ihtimali var.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/fixtures/_/id/2994",
+        "https://www.espn.com/soccer/team/fixtures/_/id/21943"
+      ]
+    },
+    {
       "tarih": "2026-12-16",
       "saat": "23:00",
       "mac": "Napoli – Fiorentina",
