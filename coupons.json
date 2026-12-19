@@ -561,87 +561,135 @@
     }
   ],
   "gunun_maclari": {
-    "tarih": "2026-12-18",
-    "baslik": "Süper Lig · Serie A · Bundesliga",
+    "tarih": "2026-12-19",
+    "baslik": "Süper Lig · Premier Lig · Serie A · Bundesliga · La Liga",
     "maclar": [
       {
-        "saat": "20:00",
-        "mac": "Amed SFK – Göztepe",
+        "saat": "13:30",
+        "mac": "Konyaspor – Eyüpspor",
         "lig": "Süper Lig",
         "notlar": [
-          "Amed SFK son 5 maçta 10 gol attı, 8 yedi; Çorum FK'yi deplasmanda 4-0, Gaziantep'i 2-1 yendi, Çaykur Rizespor'a 0-2 kaybetti.",
-          "Göztepe son 5 maçta 6 gol attı, 5 yedi; Konyaspor'u 3-1 yendi, Trabzonspor'a 0-1 kaybetti.",
-          "Amed son 5 maçın 4'ünde, Göztepe 5 maçın 3'ünde gol yedi.",
+          "Konyaspor son 5 maçta 7 gol attı, 9 yedi; Gaziantep'i 2-0 yendi, Göztepe'ye 1-3, Beşiktaş'a 2-4 kaybetti.",
+          "Eyüpspor son 5 maçta 1 gol attı, 12 yedi; İstanbul Başakşehir'e 1-5, Galatasaray'a 0-4 kaybetti, Gençlerbirliği ile 0-0 berabere kaldı.",
+          "Eyüpspor son 5 maçın hiçbirini kazanamadı.",
           "Eksik oyuncu verisi bulunamadı."
         ],
-        "yorum": "Amed SFK'nın gol sayıları yüksek, Göztepe'nin son maçı da iyi geçti. Net taraf yok; gol olması makul görünüyor.",
+        "yorum": "Eyüpspor'un hücumu ve savunması çok zayıf seyrediyor; Konyaspor'un da savunması kırılgan ama rakip gol bulamıyor. Konyaspor lehine eğilim var.",
         "kaynak": [
-          "https://www.espn.com/soccer/team/fixtures/_/id/132335",
-          "https://www.espn.com/soccer/team/fixtures/_/id/789"
+          "https://www.espn.com/soccer/team/fixtures/_/id/7648",
+          "https://www.espn.com/soccer/team/fixtures/_/id/20729"
+        ]
+      },
+      {
+        "saat": "16:00",
+        "mac": "İstanbul Başakşehir – Erzurum BB",
+        "lig": "Süper Lig",
+        "notlar": [
+          "Başakşehir son 5 maçta 13 gol attı, 8 yedi; Eyüpspor'u 5-1, Çorum FK'yi 4-2 yendi, Rizespor'a 0-2 kaybetti.",
+          "Erzurum BB son 5 maçta 3 gol attı, 9 yedi; Kasımpaşa'ya 0-1, Fenerbahçe'ye 0-3 kaybetti, Kocaelispor ile 2-2 berabere kaldı.",
+          "Erzurum BB son 5 maçın 3'ünde gol atamadı.",
+          "Eksik oyuncu verisi bulunamadı."
+        ],
+        "yorum": "Başakşehir'in gol üretimi yüksek, Erzurum'un hücumu zayıf. Başakşehir lehine eğilim var.",
+        "kaynak": [
+          "https://www.espn.com/soccer/team/fixtures/_/id/7914",
+          "https://www.espn.com/soccer/team/fixtures/_/id/19267"
+        ]
+      },
+      {
+        "saat": "19:00",
+        "mac": "Galatasaray – Alanyaspor",
+        "lig": "Süper Lig",
+        "notlar": [
+          "Galatasaray son 5 maçta 12 gol attı, 6 yedi; Eyüpspor'u deplasmanda 4-0, Rizespor'u 3-2, Aston Villa'yı 1-0 yendi; AEK ile 3-3 berabere kaldı.",
+          "Alanyaspor son 5 maçta 4 gol attı, 9 yedi; Samsunspor'a 1-2, Konyaspor'a 1-2, Kasımpaşa'ya 1-2 kaybetti.",
+          "Galatasaray son 5 maçın 4'ünde gol yedi.",
+          "Eksik oyuncu verisi bulunamadı."
+        ],
+        "yorum": "Galatasaray'ın formu belirgin biçimde daha iyi, Alanyaspor'un son 5 maçta galibiyeti yok. Galatasaray lehine eğilim var; Galatasaray'ın gol yemesi de mümkün.",
+        "kaynak": [
+          "https://www.espn.com/soccer/team/fixtures/_/id/432",
+          "https://www.espn.com/soccer/team/fixtures/_/id/9078"
         ]
       },
       {
         "saat": "20:00",
-        "mac": "Kasımpaşa – Fenerbahçe",
-        "lig": "Süper Lig",
+        "mac": "AC Milan – Como",
+        "lig": "Serie A",
         "notlar": [
-          "Kasımpaşa son 5 maçta 8 gol attı, 5 yedi; Erzurum BB'yi 1-0, Alanyaspor'u 2-1 yendi, Rizespor'a 2-3 kaybetti.",
-          "Fenerbahçe son 5 maçta 11 gol attı, 5 yedi; Trabzonspor'u 3-1, Erzurum BB'yi 3-0 yendi, LASK ile 2-2 berabere kaldı.",
-          "Fenerbahçe son 5 maçın 2'sinde (Başakşehir, LASK) 2-2 ile berabere kaldı.",
+          "Milan son 5 maçta 10 gol attı, 3 yedi; Cagliari'yi 1-0, Parma'yı 1-0, Sunderland'i 3-0 yendi, Napoli ile 1-1 berabere kaldı.",
+          "Como son 5 maçta 5 gol attı, 5 yedi; Juventus'u 3-0, Bologna'yı 2-1 yendi, Monza'ya 0-2 kaybetti.",
+          "Como son 5 maçın 2'sinde gol atamadı.",
           "Eksik oyuncu verisi bulunamadı."
         ],
-        "yorum": "Fenerbahçe'nin gol üretimi ve son iki iç saha galibiyeti öne çıkıyor; Kasımpaşa evinde de gol bulabiliyor. Fenerbahçe lehine hafif eğilim var, ama net taraf yok.",
+        "yorum": "Milan'ın savunma verisi iyi, Como da Juventus'u 3-0 yenmiş durumda. Net taraf yok; düşük skor ihtimali öne çıkıyor.",
         "kaynak": [
-          "https://www.espn.com/soccer/team/fixtures/_/id/6870",
-          "https://www.espn.com/soccer/team/fixtures/_/id/436"
+          "https://www.espn.com/soccer/team/fixtures/_/id/103",
+          "https://www.espn.com/soccer/team/fixtures/_/id/2572"
         ]
       },
       {
         "saat": "20:30",
-        "mac": "Frosinone – Lazio",
-        "lig": "Serie A",
+        "mac": "Liverpool – Tottenham",
+        "lig": "Premier Lig",
         "notlar": [
-          "Frosinone son 5 maçta 11 gol attı, 12 yedi; Inter ile 4-4, Udinese'yi 3-2 yendi, Milan'a 1-5 kaybetti.",
-          "Lazio son 5 maçta 10 gol attı, 5 yedi; Roma'yı 2-1, Lecce'yi 3-0 yendi, Atalanta ile 2-2 berabere kaldı.",
-          "Frosinone'nin son 5 maçında toplam 23 gol atıldı.",
+          "Liverpool son 5 maçta 7 gol attı, 8 yedi; Sunderland'i 2-1, Bournemouth'u (Lig Kupası) 4-2 yendi, Chelsea'ye 0-3, Porto'ya 1-2 kaybetti, Leeds ile 0-0 berabere kaldı.",
+          "Tottenham son 5 maçta 6 gol attı, 4 yedi; Ipswich'i 2-0, Sunderland'i 2-0 yendi, Arsenal ve Fulham ile 1-1 berabere kaldı, Hull City'ye 0-2 kaybetti.",
+          "Tottenham son maçında gol atamadı.",
           "Eksik oyuncu verisi bulunamadı."
         ],
-        "yorum": "Frosinone'nin maçları gollü geçiyor, Lazio'nun savunması daha sağlam. Lazio lehine hafif eğilim ve gol beklentisi yüksek, net taraf yok.",
+        "yorum": "İki takımın da son maçları dalgalı. Liverpool evinde ama savunması gol veriyor. Net taraf yok.",
         "kaynak": [
-          "https://www.espn.com/soccer/team/fixtures/_/id/4057",
-          "https://www.espn.com/soccer/team/fixtures/_/id/112"
+          "https://www.espn.com/soccer/team/fixtures/_/id/364",
+          "https://www.espn.com/soccer/team/fixtures/_/id/367"
         ]
       },
       {
-        "saat": "22:30",
-        "mac": "Bayern Münih – Werder Bremen",
+        "saat": "20:30",
+        "mac": "RB Leipzig – Borussia Dortmund",
         "lig": "Bundesliga",
         "notlar": [
-          "Bayern son 5 maçta 11 gol attı, 9 yedi; Hoffenheim'a deplasmanda 1-3 kaybetti, Slavia Prag'a 3-5 yenildi.",
-          "Werder Bremen son 5 maçta 8 gol attı, 9 yedi; Hamburg'u 4-0 yendi, Leverkusen'e 0-3 kaybetti.",
-          "Bayern son 2 maçta 8 gol yedi; Werder son 5 maçın 3'ünde en az 2 gol yedi.",
+          "Leipzig son 5 maçta 10 gol attı, 14 yedi; Köln'e 1-4, Mainz'e 1-3 kaybetti, Freiburg ile 2-2 berabere kaldı.",
+          "Dortmund son 5 maçta 10 gol attı, 10 yedi; Augsburg'u 4-2, Inter'i 2-1, Schalke'yi 1-0 yendi, Leverkusen'e 1-2 kaybetti.",
+          "İki takım da son 5 maçın 4'ünde gol yedi.",
           "Eksik oyuncu verisi bulunamadı."
         ],
-        "yorum": "Bayern'in son maçlardaki savunma sorunları dikkat çekiyor, ancak ev sahibi hücumda güçlü. Net taraf yok; gol beklentisi yüksek.",
+        "yorum": "İki takımın da savunması gol veriyor, gol beklentisi yüksek. Dortmund'un son maçlardaki sonuçları daha iyi; hafif Dortmund eğilimi var, net taraf yok.",
         "kaynak": [
-          "https://www.espn.com/soccer/team/fixtures/_/id/132",
-          "https://www.espn.com/soccer/team/fixtures/_/id/137"
+          "https://www.espn.com/soccer/team/fixtures/_/id/11420",
+          "https://www.espn.com/soccer/team/fixtures/_/id/124"
         ]
       },
       {
         "saat": "22:45",
-        "mac": "Lecce – Inter",
+        "mac": "AS Roma – Juventus",
         "lig": "Serie A",
         "notlar": [
-          "Lecce son 5 maçta 3 gol attı, 7 yedi; Napoli'yi 1-0 yendi, Lazio'ya 0-3, Sassuolo'ya 0-1 kaybetti.",
-          "Inter son 5 maçta 13 gol attı, 9 yedi; Genoa'yı 4-0 yendi, Frosinone ile 4-4, Torino ile 3-3 berabere kaldı.",
-          "Inter son 5 maçın 4'ünde gol yedi.",
+          "Roma son 5 maçta 7 gol attı, 5 yedi; Monza'yı 4-0 yendi, Lazio'ya 1-2, Bologna'ya 0-1 kaybetti, PSG ile 2-2, Sporting ile 0-0 berabere kaldı.",
+          "Juventus son 5 maçta 12 gol attı, 7 yedi; Udinese'yi 4-0, Hapoel Be'er Şeva'yı 5-1 yendi, Como'ya 0-3, Monza'ya 1-2 kaybetti.",
+          "Roma son 5 maçın 2'sinde gol atamadı.",
           "Eksik oyuncu verisi bulunamadı."
         ],
-        "yorum": "Inter'in gol üretimi yüksek, Lecce'nin hücumu zayıf. Inter lehine eğilim var, ama Inter'in gol yemesi de mümkün; net taraf yok.",
+        "yorum": "İki takımın formu dengesiz; Juventus'un gol sayısı yüksek, Roma ise evinde Monza'ya 4 gol attı. Net taraf yok.",
         "kaynak": [
-          "https://www.espn.com/soccer/team/fixtures/_/id/113",
-          "https://www.espn.com/soccer/team/fixtures/_/id/110"
+          "https://www.espn.com/soccer/team/fixtures/_/id/104",
+          "https://www.espn.com/soccer/team/fixtures/_/id/111"
+        ]
+      },
+      {
+        "saat": "23:00",
+        "mac": "Barcelona – Real Sociedad",
+        "lig": "La Liga",
+        "notlar": [
+          "Barcelona son 5 maçta 17 gol attı, 3 yedi; Málaga'yı 6-0, Celta Vigo'yu 4-1, Atlético Madrid'i 2-1, Manchester City'yi 2-1 yendi.",
+          "Real Sociedad son 5 maçta 8 gol attı, 10 yedi; Real Madrid'e 0-4, Villarreal'e 1-3 kaybetti, Getafe'yi 2-0 yendi.",
+          "Barcelona sezonda 16 galibiyet, 1 mağlubiyet kaydetti (ESPN toplam kaydı 16-0-1).",
+          "Eksik oyuncu verisi bulunamadı."
+        ],
+        "yorum": "Barcelona'nın gol üretimi çok yüksek, Real Sociedad'ın savunması son maçlarda 10 gol verdi. Barcelona lehine eğilim güçlü.",
+        "kaynak": [
+          "https://www.espn.com/soccer/team/fixtures/_/id/83",
+          "https://www.espn.com/soccer/team/fixtures/_/id/89"
         ]
       }
     ]
