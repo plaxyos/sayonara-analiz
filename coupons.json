@@ -561,135 +561,135 @@
     }
   ],
   "gunun_maclari": {
-    "tarih": "2026-12-19",
-    "baslik": "Süper Lig · Premier Lig · Serie A · Bundesliga · La Liga",
+    "tarih": "2026-12-20",
+    "baslik": "Bundesliga · La Liga · Süper Lig · Premier Lig · Serie A",
     "maclar": [
       {
-        "saat": "13:30",
-        "mac": "Konyaspor – Eyüpspor",
-        "lig": "Süper Lig",
+        "saat": "17:30",
+        "mac": "Freiburg – Stuttgart",
+        "lig": "Bundesliga",
         "notlar": [
-          "Konyaspor son 5 maçta 7 gol attı, 9 yedi; Gaziantep'i 2-0 yendi, Göztepe'ye 1-3, Beşiktaş'a 2-4 kaybetti.",
-          "Eyüpspor son 5 maçta 1 gol attı, 12 yedi; İstanbul Başakşehir'e 1-5, Galatasaray'a 0-4 kaybetti, Gençlerbirliği ile 0-0 berabere kaldı.",
-          "Eyüpspor son 5 maçın hiçbirini kazanamadı.",
-          "Eksik oyuncu verisi bulunamadı."
+          "Freiburg son 5 maçta 12 gol attı, 4 yedi; son 2 maçı Mainz (deplasman) 4-1 ve Kauno Zalgiris 3-0.",
+          "Stuttgart son 5 maçta 8 gol attı, 10 yedi; SV Elversberg'e 2-5 yenildi, Lille'e 0-1 kaybetti.",
+          "Stuttgart son maçında Union Berlin'i 2-1 yendi.",
+          "Eksik oyuncu bilgisi kaynakta bulunamadı."
         ],
-        "yorum": "Eyüpspor'un hücumu ve savunması çok zayıf seyrediyor; Konyaspor'un da savunması kırılgan ama rakip gol bulamıyor. Konyaspor lehine eğilim var.",
+        "yorum": "Freiburg'un gol ortalaması ve savunma sayıları daha iyi; Stuttgart'ın 5 maçta 10 gol yemesi Freiburg tarafını destekliyor. Yine de Stuttgart son maçını kazandı, fark küçük olabilir.",
         "kaynak": [
-          "https://www.espn.com/soccer/team/fixtures/_/id/7648",
-          "https://www.espn.com/soccer/team/fixtures/_/id/20729"
+          "https://www.espn.com/soccer/team/results/_/id/126",
+          "https://www.espn.com/soccer/team/results/_/id/134"
         ]
       },
       {
-        "saat": "16:00",
-        "mac": "İstanbul Başakşehir – Erzurum BB",
-        "lig": "Süper Lig",
+        "saat": "18:15",
+        "mac": "Celta Vigo – Atlético Madrid",
+        "lig": "La Liga",
         "notlar": [
-          "Başakşehir son 5 maçta 13 gol attı, 8 yedi; Eyüpspor'u 5-1, Çorum FK'yi 4-2 yendi, Rizespor'a 0-2 kaybetti.",
-          "Erzurum BB son 5 maçta 3 gol attı, 9 yedi; Kasımpaşa'ya 0-1, Fenerbahçe'ye 0-3 kaybetti, Kocaelispor ile 2-2 berabere kaldı.",
-          "Erzurum BB son 5 maçın 3'ünde gol atamadı.",
-          "Eksik oyuncu verisi bulunamadı."
+          "Celta son 5 maçta 4 gol attı, 9 yedi; son 3 maçında hiç kazanamadı (Barcelona 1-4, Marseille 1-1, Espanyol 1-1).",
+          "Atlético son 5 maçta 14 gol attı, 11 yedi; Betis'e 5-6, Arosa'ya 5-0 oynadı.",
+          "Atlético'nun savunması da açık veriyor: son 5 maçın 4'ünde gol yedi.",
+          "Eksik oyuncu bilgisi kaynakta bulunamadı."
         ],
-        "yorum": "Başakşehir'in gol üretimi yüksek, Erzurum'un hücumu zayıf. Başakşehir lehine eğilim var.",
+        "yorum": "Atlético'nun hücum sayıları Celta'nın hücum sayılarından belirgin iyi; Celta'nın savunmada gol yemesi Atlético tarafını destekliyor. Atlético'nun da gol yemesi nedeniyle gollü bir maç olması mantıklı.",
         "kaynak": [
-          "https://www.espn.com/soccer/team/fixtures/_/id/7914",
-          "https://www.espn.com/soccer/team/fixtures/_/id/19267"
+          "https://www.espn.com/soccer/team/results/_/id/85",
+          "https://www.espn.com/soccer/team/results/_/id/1068"
         ]
       },
       {
         "saat": "19:00",
-        "mac": "Galatasaray – Alanyaspor",
+        "mac": "Beşiktaş – Çaykur Rizespor",
         "lig": "Süper Lig",
         "notlar": [
-          "Galatasaray son 5 maçta 12 gol attı, 6 yedi; Eyüpspor'u deplasmanda 4-0, Rizespor'u 3-2, Aston Villa'yı 1-0 yendi; AEK ile 3-3 berabere kaldı.",
-          "Alanyaspor son 5 maçta 4 gol attı, 9 yedi; Samsunspor'a 1-2, Konyaspor'a 1-2, Kasımpaşa'ya 1-2 kaybetti.",
-          "Galatasaray son 5 maçın 4'ünde gol yedi.",
-          "Eksik oyuncu verisi bulunamadı."
+          "Beşiktaş son 5 maçta 12 gol attı, 9 yedi; Samsunspor'u 6-2, son maçta Gaziantep'i deplasmanda 3-1 yendi.",
+          "Rizespor son 5 maçta 11 gol attı, 6 yedi; son maçta Başakşehir'i 2-0 yendi, 5 maçın 5'inde 2+ gol attı.",
+          "Beşiktaş Leverkusen'e 0-4 kaybetti, savunması son 5 maçın 5'inde gol yedi.",
+          "Eksik oyuncu bilgisi kaynakta bulunamadı."
         ],
-        "yorum": "Galatasaray'ın formu belirgin biçimde daha iyi, Alanyaspor'un son 5 maçta galibiyeti yok. Galatasaray lehine eğilim var; Galatasaray'ın gol yemesi de mümkün.",
+        "yorum": "İki takım da düzenli gol atıyor ve Beşiktaş savunmada sürekli gol yiyor; net taraf yok, gollü maç ihtimali öne çıkıyor.",
         "kaynak": [
-          "https://www.espn.com/soccer/team/fixtures/_/id/432",
-          "https://www.espn.com/soccer/team/fixtures/_/id/9078"
+          "https://www.espn.com/soccer/team/results/_/id/1895",
+          "https://www.espn.com/soccer/team/results/_/id/7656"
         ]
       },
       {
-        "saat": "20:00",
-        "mac": "AC Milan – Como",
-        "lig": "Serie A",
-        "notlar": [
-          "Milan son 5 maçta 10 gol attı, 3 yedi; Cagliari'yi 1-0, Parma'yı 1-0, Sunderland'i 3-0 yendi, Napoli ile 1-1 berabere kaldı.",
-          "Como son 5 maçta 5 gol attı, 5 yedi; Juventus'u 3-0, Bologna'yı 2-1 yendi, Monza'ya 0-2 kaybetti.",
-          "Como son 5 maçın 2'sinde gol atamadı.",
-          "Eksik oyuncu verisi bulunamadı."
-        ],
-        "yorum": "Milan'ın savunma verisi iyi, Como da Juventus'u 3-0 yenmiş durumda. Net taraf yok; düşük skor ihtimali öne çıkıyor.",
-        "kaynak": [
-          "https://www.espn.com/soccer/team/fixtures/_/id/103",
-          "https://www.espn.com/soccer/team/fixtures/_/id/2572"
-        ]
-      },
-      {
-        "saat": "20:30",
-        "mac": "Liverpool – Tottenham",
+        "saat": "19:30",
+        "mac": "Arsenal – Manchester United",
         "lig": "Premier Lig",
         "notlar": [
-          "Liverpool son 5 maçta 7 gol attı, 8 yedi; Sunderland'i 2-1, Bournemouth'u (Lig Kupası) 4-2 yendi, Chelsea'ye 0-3, Porto'ya 1-2 kaybetti, Leeds ile 0-0 berabere kaldı.",
-          "Tottenham son 5 maçta 6 gol attı, 4 yedi; Ipswich'i 2-0, Sunderland'i 2-0 yendi, Arsenal ve Fulham ile 1-1 berabere kaldı, Hull City'ye 0-2 kaybetti.",
-          "Tottenham son maçında gol atamadı.",
-          "Eksik oyuncu verisi bulunamadı."
+          "Arsenal son 5 maçta 10 gol attı, 9 yedi; son maçta Bournemouth'u 4-1 yendi, ondan önce Real Madrid'e 2-4 yenildi.",
+          "Manchester United son 5 maçta 6 gol attı, 10 yedi; son maçta Crystal Palace'a deplasmanda 1-2 yenildi.",
+          "Arsenal son 5 maçın 5'inde gol yedi; United son 5 maçın 5'inde gol yedi.",
+          "Eksik oyuncu bilgisi kaynakta bulunamadı."
         ],
-        "yorum": "İki takımın da son maçları dalgalı. Liverpool evinde ama savunması gol veriyor. Net taraf yok.",
+        "yorum": "Arsenal'in iç sahada hücum sayıları daha iyi, United'ın savunma sayıları zayıf; Arsenal yönü mantıklı. Ancak Arsenal'in de gol yemesi var.",
         "kaynak": [
-          "https://www.espn.com/soccer/team/fixtures/_/id/364",
-          "https://www.espn.com/soccer/team/fixtures/_/id/367"
+          "https://www.espn.com/soccer/team/results/_/id/359",
+          "https://www.espn.com/soccer/team/results/_/id/360"
         ]
       },
       {
-        "saat": "20:30",
-        "mac": "RB Leipzig – Borussia Dortmund",
+        "saat": "19:30",
+        "mac": "Union Berlin – Hoffenheim",
         "lig": "Bundesliga",
         "notlar": [
-          "Leipzig son 5 maçta 10 gol attı, 14 yedi; Köln'e 1-4, Mainz'e 1-3 kaybetti, Freiburg ile 2-2 berabere kaldı.",
-          "Dortmund son 5 maçta 10 gol attı, 10 yedi; Augsburg'u 4-2, Inter'i 2-1, Schalke'yi 1-0 yendi, Leverkusen'e 1-2 kaybetti.",
-          "İki takım da son 5 maçın 4'ünde gol yedi.",
-          "Eksik oyuncu verisi bulunamadı."
+          "Union son 5 maçta 4 gol attı, 13 yedi; son 5 maçın 5'ini de gol yiyerek bitirdi, hiç kazanamadı.",
+          "Hoffenheim son 5 maçta 11 gol attı, 8 yedi; son maçta Bayern Münih'i 3-1 yendi.",
+          "Union son maçında Stuttgart'a 1-2 kaybetti.",
+          "Eksik oyuncu bilgisi kaynakta bulunamadı."
         ],
-        "yorum": "İki takımın da savunması gol veriyor, gol beklentisi yüksek. Dortmund'un son maçlardaki sonuçları daha iyi; hafif Dortmund eğilimi var, net taraf yok.",
+        "yorum": "Union'un 5 maçta 13 gol yemesi ve hiç kazanamaması, Hoffenheim'ın formuna karşı belirgin bir dezavantaj; Hoffenheim yönü sayılarla destekleniyor.",
         "kaynak": [
-          "https://www.espn.com/soccer/team/fixtures/_/id/11420",
-          "https://www.espn.com/soccer/team/fixtures/_/id/124"
+          "https://www.espn.com/soccer/team/results/_/id/598",
+          "https://www.espn.com/soccer/team/results/_/id/7911"
+        ]
+      },
+      {
+        "saat": "21:30",
+        "mac": "Schalke 04 – Mönchengladbach",
+        "lig": "Bundesliga",
+        "notlar": [
+          "Schalke son 5 maçta 5 gol attı, 12 yedi; Paderborn'a 1-8 yenildi, son maçta Hamburg'u deplasmanda 3-1 yendi.",
+          "Gladbach son 5 maçta 7 gol attı, 11 yedi; son 5 maçta galibiyeti yok (Frankfurt 2-2, Leverkusen 1-3).",
+          "Gladbach'ın son 5 maçın 5'inde yediği gol var.",
+          "Eksik oyuncu bilgisi kaynakta bulunamadı."
+        ],
+        "yorum": "İki takımın da savunması açık veriyor ve ikisi de form arıyor; net taraf yok, gol beklentisi yüksek.",
+        "kaynak": [
+          "https://www.espn.com/soccer/team/results/_/id/133",
+          "https://www.espn.com/soccer/team/results/_/id/268"
         ]
       },
       {
         "saat": "22:45",
-        "mac": "AS Roma – Juventus",
+        "mac": "Atalanta – Napoli",
         "lig": "Serie A",
         "notlar": [
-          "Roma son 5 maçta 7 gol attı, 5 yedi; Monza'yı 4-0 yendi, Lazio'ya 1-2, Bologna'ya 0-1 kaybetti, PSG ile 2-2, Sporting ile 0-0 berabere kaldı.",
-          "Juventus son 5 maçta 12 gol attı, 7 yedi; Udinese'yi 4-0, Hapoel Be'er Şeva'yı 5-1 yendi, Como'ya 0-3, Monza'ya 1-2 kaybetti.",
-          "Roma son 5 maçın 2'sinde gol atamadı.",
-          "Eksik oyuncu verisi bulunamadı."
+          "Atalanta son 5 maçta 17 gol attı, 4 yedi; son 3 maçta Riga'yı 6-1, Genoa'yı 3-0, Mjällby'yi 4-0 yendi.",
+          "Napoli son 5 maçta 4 gol attı, 4 yedi; son 5 maçta tek galibiyeti Brugge'e karşı (2-1), son iki maçı Milan ve Fiorentina ile 1-1 bitti.",
+          "Napoli son 5 maçın 3'ünde 1 gol ya da daha az attı.",
+          "Eksik oyuncu bilgisi kaynakta bulunamadı."
         ],
-        "yorum": "İki takımın formu dengesiz; Juventus'un gol sayısı yüksek, Roma ise evinde Monza'ya 4 gol attı. Net taraf yok.",
+        "yorum": "Atalanta formda ve gol sayıları çok yüksek; Napoli'nin hücumu zayıf. Atalanta tarafı sayılarla destekleniyor, ama Napoli savunması sağlam (5 maçta 4 gol).",
         "kaynak": [
-          "https://www.espn.com/soccer/team/fixtures/_/id/104",
-          "https://www.espn.com/soccer/team/fixtures/_/id/111"
+          "https://www.espn.com/soccer/team/results/_/id/105",
+          "https://www.espn.com/soccer/team/results/_/id/114"
         ]
       },
       {
         "saat": "23:00",
-        "mac": "Barcelona – Real Sociedad",
+        "mac": "Deportivo – Real Madrid",
         "lig": "La Liga",
         "notlar": [
-          "Barcelona son 5 maçta 17 gol attı, 3 yedi; Málaga'yı 6-0, Celta Vigo'yu 4-1, Atlético Madrid'i 2-1, Manchester City'yi 2-1 yendi.",
-          "Real Sociedad son 5 maçta 8 gol attı, 10 yedi; Real Madrid'e 0-4, Villarreal'e 1-3 kaybetti, Getafe'yi 2-0 yendi.",
-          "Barcelona sezonda 16 galibiyet, 1 mağlubiyet kaydetti (ESPN toplam kaydı 16-0-1).",
-          "Eksik oyuncu verisi bulunamadı."
+          "Deportivo son 5 maçta 9 gol attı, 10 yedi; son maçta Mirandés'i deplasmanda 2-1 yendi, Athletic ile 1-1 berabere kaldı.",
+          "Real Madrid son 5 maçta 17 gol attı, 4 yedi; Osasuna'yı 5-0, Real Ávila'yı 3-1 yendi.",
+          "Real Madrid son maçlarında Arsenal'e 4-2 attı, Real Sociedad'ı 4-0 yendi.",
+          "Eksik oyuncu bilgisi kaynakta bulunamadı."
         ],
-        "yorum": "Barcelona'nın gol üretimi çok yüksek, Real Sociedad'ın savunması son maçlarda 10 gol verdi. Barcelona lehine eğilim güçlü.",
+        "yorum": "Real Madrid'in hücum ve savunma sayıları açık farkla önde; deplasman tarafı sayılarla destekleniyor. Deportivo'nun da gol atabilmesi nedeniyle skor farkı değişebilir.",
         "kaynak": [
-          "https://www.espn.com/soccer/team/fixtures/_/id/83",
-          "https://www.espn.com/soccer/team/fixtures/_/id/89"
+          "https://www.espn.com/soccer/team/results/_/id/90",
+          "https://www.espn.com/soccer/team/results/_/id/86"
         ]
       }
     ]
