@@ -1,6 +1,142 @@
 {
   "maclar": [
     {
+      "tarih": "2026-12-20",
+      "saat": "23:00",
+      "mac": "Deportivo – Real Madrid",
+      "lig": "La Liga",
+      "notlar": [
+        "Deportivo son 5 maçta 9 gol attı, 10 yedi; son maçta Mirandés'i deplasmanda 2-1 yendi, Athletic ile 1-1 berabere kaldı.",
+        "Real Madrid son 5 maçta 17 gol attı, 4 yedi; Osasuna'yı 5-0, Real Ávila'yı 3-1 yendi.",
+        "Real Madrid son maçlarında Arsenal'e 4-2 attı, Real Sociedad'ı 4-0 yendi.",
+        "Eksik oyuncu bilgisi kaynakta bulunamadı."
+      ],
+      "yorum": "Real Madrid'in hücum ve savunma sayıları açık farkla önde; deplasman tarafı sayılarla destekleniyor. Deportivo'nun da gol atabilmesi nedeniyle skor farkı değişebilir.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/90",
+        "https://www.espn.com/soccer/team/results/_/id/86"
+      ]
+    },
+    {
+      "tarih": "2026-12-20",
+      "saat": "22:45",
+      "mac": "Atalanta – Napoli",
+      "lig": "Serie A",
+      "notlar": [
+        "Atalanta son 5 maçta 17 gol attı, 4 yedi; son 3 maçta Riga'yı 6-1, Genoa'yı 3-0, Mjällby'yi 4-0 yendi.",
+        "Napoli son 5 maçta 4 gol attı, 4 yedi; son 5 maçta tek galibiyeti Brugge'e karşı (2-1), son iki maçı Milan ve Fiorentina ile 1-1 bitti.",
+        "Napoli son 5 maçın 3'ünde 1 gol ya da daha az attı.",
+        "Eksik oyuncu bilgisi kaynakta bulunamadı."
+      ],
+      "yorum": "Atalanta formda ve gol sayıları çok yüksek; Napoli'nin hücumu zayıf. Atalanta tarafı sayılarla destekleniyor, ama Napoli savunması sağlam (5 maçta 4 gol).",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/105",
+        "https://www.espn.com/soccer/team/results/_/id/114"
+      ]
+    },
+    {
+      "tarih": "2026-12-20",
+      "saat": "21:30",
+      "mac": "Schalke 04 – Mönchengladbach",
+      "lig": "Bundesliga",
+      "notlar": [
+        "Schalke son 5 maçta 5 gol attı, 12 yedi; Paderborn'a 1-8 yenildi, son maçta Hamburg'u deplasmanda 3-1 yendi.",
+        "Gladbach son 5 maçta 7 gol attı, 11 yedi; son 5 maçta galibiyeti yok (Frankfurt 2-2, Leverkusen 1-3).",
+        "Gladbach'ın son 5 maçın 5'inde yediği gol var.",
+        "Eksik oyuncu bilgisi kaynakta bulunamadı."
+      ],
+      "yorum": "İki takımın da savunması açık veriyor ve ikisi de form arıyor; net taraf yok, gol beklentisi yüksek.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/133",
+        "https://www.espn.com/soccer/team/results/_/id/268"
+      ]
+    },
+    {
+      "tarih": "2026-12-20",
+      "saat": "19:30",
+      "mac": "Arsenal – Manchester United",
+      "lig": "Premier Lig",
+      "notlar": [
+        "Arsenal son 5 maçta 10 gol attı, 9 yedi; son maçta Bournemouth'u 4-1 yendi, ondan önce Real Madrid'e 2-4 yenildi.",
+        "Manchester United son 5 maçta 6 gol attı, 10 yedi; son maçta Crystal Palace'a deplasmanda 1-2 yenildi.",
+        "Arsenal son 5 maçın 5'inde gol yedi; United son 5 maçın 5'inde gol yedi.",
+        "Eksik oyuncu bilgisi kaynakta bulunamadı."
+      ],
+      "yorum": "Arsenal'in iç sahada hücum sayıları daha iyi, United'ın savunma sayıları zayıf; Arsenal yönü mantıklı. Ancak Arsenal'in de gol yemesi var.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/359",
+        "https://www.espn.com/soccer/team/results/_/id/360"
+      ]
+    },
+    {
+      "tarih": "2026-12-20",
+      "saat": "19:30",
+      "mac": "Union Berlin – Hoffenheim",
+      "lig": "Bundesliga",
+      "notlar": [
+        "Union son 5 maçta 4 gol attı, 13 yedi; son 5 maçın 5'ini de gol yiyerek bitirdi, hiç kazanamadı.",
+        "Hoffenheim son 5 maçta 11 gol attı, 8 yedi; son maçta Bayern Münih'i 3-1 yendi.",
+        "Union son maçında Stuttgart'a 1-2 kaybetti.",
+        "Eksik oyuncu bilgisi kaynakta bulunamadı."
+      ],
+      "yorum": "Union'un 5 maçta 13 gol yemesi ve hiç kazanamaması, Hoffenheim'ın formuna karşı belirgin bir dezavantaj; Hoffenheim yönü sayılarla destekleniyor.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/598",
+        "https://www.espn.com/soccer/team/results/_/id/7911"
+      ]
+    },
+    {
+      "tarih": "2026-12-20",
+      "saat": "19:00",
+      "mac": "Beşiktaş – Çaykur Rizespor",
+      "lig": "Süper Lig",
+      "notlar": [
+        "Beşiktaş son 5 maçta 12 gol attı, 9 yedi; Samsunspor'u 6-2, son maçta Gaziantep'i deplasmanda 3-1 yendi.",
+        "Rizespor son 5 maçta 11 gol attı, 6 yedi; son maçta Başakşehir'i 2-0 yendi, 5 maçın 5'inde 2+ gol attı.",
+        "Beşiktaş Leverkusen'e 0-4 kaybetti, savunması son 5 maçın 5'inde gol yedi.",
+        "Eksik oyuncu bilgisi kaynakta bulunamadı."
+      ],
+      "yorum": "İki takım da düzenli gol atıyor ve Beşiktaş savunmada sürekli gol yiyor; net taraf yok, gollü maç ihtimali öne çıkıyor.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/1895",
+        "https://www.espn.com/soccer/team/results/_/id/7656"
+      ]
+    },
+    {
+      "tarih": "2026-12-20",
+      "saat": "18:15",
+      "mac": "Celta Vigo – Atlético Madrid",
+      "lig": "La Liga",
+      "notlar": [
+        "Celta son 5 maçta 4 gol attı, 9 yedi; son 3 maçında hiç kazanamadı (Barcelona 1-4, Marseille 1-1, Espanyol 1-1).",
+        "Atlético son 5 maçta 14 gol attı, 11 yedi; Betis'e 5-6, Arosa'ya 5-0 oynadı.",
+        "Atlético'nun savunması da açık veriyor: son 5 maçın 4'ünde gol yedi.",
+        "Eksik oyuncu bilgisi kaynakta bulunamadı."
+      ],
+      "yorum": "Atlético'nun hücum sayıları Celta'nın hücum sayılarından belirgin iyi; Celta'nın savunmada gol yemesi Atlético tarafını destekliyor. Atlético'nun da gol yemesi nedeniyle gollü bir maç olması mantıklı.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/85",
+        "https://www.espn.com/soccer/team/results/_/id/1068"
+      ]
+    },
+    {
+      "tarih": "2026-12-20",
+      "saat": "17:30",
+      "mac": "Freiburg – Stuttgart",
+      "lig": "Bundesliga",
+      "notlar": [
+        "Freiburg son 5 maçta 12 gol attı, 4 yedi; son 2 maçı Mainz (deplasman) 4-1 ve Kauno Zalgiris 3-0.",
+        "Stuttgart son 5 maçta 8 gol attı, 10 yedi; SV Elversberg'e 2-5 yenildi, Lille'e 0-1 kaybetti.",
+        "Stuttgart son maçında Union Berlin'i 2-1 yendi.",
+        "Eksik oyuncu bilgisi kaynakta bulunamadı."
+      ],
+      "yorum": "Freiburg'un gol ortalaması ve savunma sayıları daha iyi; Stuttgart'ın 5 maçta 10 gol yemesi Freiburg tarafını destekliyor. Yine de Stuttgart son maçını kazandı, fark küçük olabilir.",
+      "kaynak": [
+        "https://www.espn.com/soccer/team/results/_/id/126",
+        "https://www.espn.com/soccer/team/results/_/id/134"
+      ]
+    },
+    {
       "tarih": "2026-12-19",
       "saat": "23:00",
       "mac": "Barcelona – Real Sociedad",
