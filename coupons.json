@@ -561,87 +561,37 @@
     }
   ],
   "gunun_maclari": {
-    "tarih": "2026-12-21",
-    "baslik": "Süper Lig · Premier Lig · La Liga · Liga Portugal",
+    "tarih": "2026-12-22",
+    "baslik": "Liga Portugal · 15. hafta",
     "maclar": [
       {
-        "saat": "20:00",
-        "mac": "Trabzonspor – Kocaelispor",
-        "lig": "Süper Lig",
-        "notlar": [
-          "Trabzonspor son 5 maçta 8 gol attı, 5 yedi; son maçlarında Fenerbahçe'ye 1-3 ve Kızılyıldız'a (deplasman) 1-2 yenildi.",
-          "Kocaelispor son 5 maçta 9 gol attı, 5 yedi; Gençlerbirliği'ni 2-1 yendi, Fenerbahçe ile 2-2 berabere kaldı.",
-          "Kocaelispor son 5 maçın 4'ünde gol attı ve 3'ünde yenilmedi (2 beraberlik dahil).",
-          "Eksik oyuncu bilgisi kaynakta bulunamadı."
-        ],
-        "yorum": "Trabzonspor iç sahada ama son iki maçını kaybetti; Kocaelispor'un gol sayıları daha iyi. Net taraf yok, iki tarafın da gol bulması mantıklı.",
-        "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/997",
-          "https://www.espn.com/soccer/team/results/_/id/995"
-        ]
-      },
-      {
         "saat": "21:45",
-        "mac": "Rio Ave – Benfica",
+        "mac": "Braga – Académico de Viseu",
         "lig": "Liga Portugal",
         "notlar": [
-          "Rio Ave son 5 maçta 4 gol attı, 5 yedi; Casa Pia ile 2-2 berabere kaldı, Marítimo'yu 2-1 yendi.",
-          "Benfica son 5 maçta 20 gol attı, 4 yedi; Braga'yı 3-2, Tondela'yı 3-1 yendi.",
-          "Benfica son 5 maçın hepsini kazandı.",
-          "Eksik oyuncu bilgisi kaynakta bulunamadı."
+          "Braga son 5 maçta 10 gol attı, 9 yedi: Casa Pia 1-1, Arouca 3-2, Brann 0-1, Benfica 2-3, Egnatia 4-2.",
+          "Académico de Viseu son 5 maçta 5 gol attı, 8 yedi: Rio Ave'yi 2-1 yendi, ardından Nacional 0-1, Alverca 1-2, Famalicão 1-3 yenildi, Arouca ile 1-1 berabere kaldı.",
+          "Braga'nın son 5 maçının 4'ü toplamda 4+ gollü bitti; Viseu son 5 maçın 4'ünde gol yedi."
         ],
-        "yorum": "Benfica'nın 5 maçta 20 gol atması ve 5/5 galibiyeti, Rio Ave'nin düşük gol sayısına karşı Benfica tarafını destekliyor.",
+        "yorum": "Braga hücumda üretken ama savunmada da gol yiyor (son 5 maçta 9). Viseu son 5 maçta 1 galibiyet aldı; ev sahibi tarafı ve gollü bir maç sayılara göre daha mantıklı görünüyor.",
         "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/3822",
-          "https://www.espn.com/soccer/team/results/_/id/1929"
-        ]
-      },
-      {
-        "saat": "23:00",
-        "mac": "Chelsea – Aston Villa",
-        "lig": "Premier Lig",
-        "notlar": [
-          "Chelsea son 5 maçta 11 gol attı, 11 yedi; Manchester City ile 3-3 berabere kaldı, Liverpool'u 3-0 yendi.",
-          "Aston Villa son 5 maçta 14 gol attı, 7 yedi; son maçta Coventry'yi 6-0 yendi.",
-          "Chelsea'nin son 5 maçında 4 maçta gol yedi; Villa'nın 4 maçında gol attı.",
-          "Eksik oyuncu bilgisi kaynakta bulunamadı."
-        ],
-        "yorum": "İki takımın da gol sayıları yüksek; Chelsea'nin 11 gol yemesi gollü bir maç ihtimalini destekliyor. Net taraf yok.",
-        "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/363",
-          "https://www.espn.com/soccer/team/results/_/id/362"
-        ]
-      },
-      {
-        "saat": "23:00",
-        "mac": "Athletic Club – Real Betis",
-        "lig": "La Liga",
-        "notlar": [
-          "Athletic son 5 maçta 15 gol attı, 2 yedi; Rayo'yu 5-0, Granada'yı (Copa del Rey) 6-0 yendi.",
-          "Real Betis son 5 maçta 13 gol attı, 7 yedi; Atlético'ya 6-5 yenildi, Racing Santander ile 1-1 berabere kaldı.",
-          "Athletic Real Madrid ile 1-1 berabere kaldı; Betis Como ile Şampiyonlar Ligi'nde 0-0 oynadı.",
-          "Eksik oyuncu bilgisi kaynakta bulunamadı."
-        ],
-        "yorum": "Athletic'in 5 maçta sadece 2 gol yemesi ve 15 gol atması ev sahibi tarafını destekliyor; Betis'in gol yeme eğilimi de var.",
-        "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/93",
-          "https://www.espn.com/soccer/team/results/_/id/244"
+          "https://www.espn.com/soccer/team/results/_/id/2994",
+          "https://www.espn.com/soccer/team/results/_/id/21607"
         ]
       },
       {
         "saat": "23:45",
-        "mac": "Famalicão – Porto",
+        "mac": "Sporting CP – Estoril",
         "lig": "Liga Portugal",
         "notlar": [
-          "Famalicão son 5 maçta 6 gol attı, 10 yedi; Benfica'ya 0-4 yenildi, Moreirense ile 2-2 berabere kaldı.",
-          "Porto son 5 maçta 11 gol attı, 5 yedi; Sporting'i 2-0, Estrela'yı 3-2 yendi.",
-          "Porto son 5 maçta 4 galibiyet aldı, 1 beraberlik yaşadı.",
-          "Eksik oyuncu bilgisi kaynakta bulunamadı."
+          "Sporting son 5 maçta 14 gol attı, 5 yedi: Porto'ya 0-2 yenildi; Maritimo 3-2, Roma 0-0, Gil Vicente 4-0 (deplasman), Atlético CP 7-1 (Portekiz Kupası).",
+          "Estoril son 5 maçta 5 gol attı, 11 yedi: Porto 0-4, Felgueiras 2-3 (kupa), Gil Vicente 1-4 yenilgileri; Guimarães 0-0, Santa Clara 2-0.",
+          "Sporting 14 maçta 30 puanla 3. sırada; ligde Porto 43, Benfica 40 puanda."
         ],
-        "yorum": "Porto'nun skor ve savunma sayıları Famalicão'dan belirgin iyi; Porto tarafı mantıklı.",
+        "yorum": "Sporting'in son 5 maçtaki gol üretimi (14) ile Estoril'in son 5 maçta yediği gol (11) ev sahibi lehine işaret ediyor; net taraf Sporting, ancak son iki Estoril maçında gol yememe/atma dengesi tek yönlü değil.",
         "kaynak": [
-          "https://www.espn.com/soccer/team/results/_/id/12698",
-          "https://www.espn.com/soccer/team/results/_/id/437"
+          "https://www.espn.com/soccer/team/results/_/id/2250",
+          "https://www.espn.com/soccer/team/results/_/id/12216"
         ]
       }
     ]
